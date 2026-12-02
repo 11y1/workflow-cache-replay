@@ -1,0 +1,16 @@
+{
+  "captured_utc": "2026-11-25T14:15:05.608068+00:00",
+  "phase": "formal",
+  "variant": "numerical",
+  "repeat": 0,
+  "mode": "audit",
+  "call": "numerical_0_audit_1795615751800204777",
+  "worker_pid": 44708,
+  "cli_pid": 42241,
+  "blocked_task": "CONSUME (case10)",
+  "last_submission_local": "2026-11-25T22:09:41.192+08:00",
+  "kernel_stack": "[<0>] p9_client_rpc+0x11b/0x390\n[<0>] p9_client_getattr_dotl+0x5d/0x130\n[<0>] v9fs_vfs_getattr_dotl+0x62/0x150\n[<0>] vfs_getattr_nosec+0xbf/0xf0\n[<0>] vfs_statx+0xb9/0x170\n[<0>] vfs_fstatat+0x8d/0xc0\n[<0>] __do_sys_newfstatat+0x2b/0x60\n[<0>] __x64_sys_newfstatat+0x20/0x30\n[<0>] x64_sys_call+0x1adf/0x2020\n[<0>] do_syscall_64+0x5a/0xb0\n[<0>] entry_SYSCALL_64_after_hwframe+0x78/0xe2\n",
+  "kernel_wait": "p9_client_rpc",
+  "syscall": "262 0xffffff9c 0x71601e513200 0x7fff009dccf0 0x100 0x0 0x0 0x7fff009dcc68 0x71602c31764e\n",
+  "stat_path": "/mnt/d"
+}

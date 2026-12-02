@@ -1,0 +1,21 @@
+{
+  "input": "case00",
+  "registration_interventions_verified": true,
+  "binding_full": {
+    "request_binding": "violated",
+    "input_identity": "satisfied",
+    "structure": "satisfied",
+    "numerical_tolerance": "satisfied"
+  },
+  "binding_short_circuit": {
+    "request_binding": "violated"
+  },
+  "missing_invocation_assertions": {
+    "request_binding": "unavailable",
+    "input_identity": "satisfied",
+    "structure": "unavailable",
+    "numerical_tolerance": "unavailable"
+  },
+  "missing_invocation_decision": "defer",
+  "missing_invocation_delivery": "native"
+}

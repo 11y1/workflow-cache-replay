@@ -1,0 +1,38 @@
+{
+  "seed": 20261126,
+  "smoke": false,
+  "system": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "python": "3.12.13 (main, Mar 10 2026, 18:15:39) [MSC v.1944 64 bit (AMD64)]",
+  "implementation": {
+    "algorithm": "numpy.convolve/full/float64",
+    "numpy": "1.26.4",
+    "python": "3.12.13",
+    "core_binary_sha256": "5d4f44389d1b4e9aa62af63b716a0d4266dbb56fefa9bf27831f85b695994da5",
+    "builder_sha256": "ad61ac0fcfa89b2ccb9d3bbb8a111cf01ba64da334db88263485b5a735cdd2ee",
+    "schema": "direct-lowpass-reference-v1"
+  },
+  "scipy": "1.13.1",
+  "threadpoolctl": "3.8.0",
+  "numpy_threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libopenblas",
+      "version": "0.3.23.dev",
+      "threading_layer": "pthreads",
+      "architecture": "Cooperlake"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libopenblas",
+      "version": "0.3.27",
+      "threading_layer": "pthreads",
+      "architecture": "Cooperlake"
+    }
+  ],
+  "cases_sha256": "e58712215e0aac7fdae07c7aacd0b82255d614f6e7907f4814eb514c30825130"
+}

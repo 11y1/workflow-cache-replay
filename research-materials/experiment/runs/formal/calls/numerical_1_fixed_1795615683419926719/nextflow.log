@@ -1,0 +1,115 @@
+Nov-25 22:08:04.527 [main] DEBUG nextflow.cli.Launcher - $> nextflow -log /mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/calls/numerical_1_fixed_1795615683419926719/nextflow.log run -name acc_formal_numerical_1_fixed_1795615683419926719 -with-trace /mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/calls/numerical_1_fixed_1795615683419926719/trace.tsv -w /mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work -resume 272e110a-4b4e-4225-85df-9ff941d5274e /mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/code/main.nf --mode fixed --variant numerical --keys case00,case01,case02,case03,case04,case05,case06,case07,case08,case09,case10,case11 --input_dir /mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/inputs --worker /mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/code/paper/scripts/native_cache_worker.py --python /opt/fgcs/worker/bin/python
+Nov-25 22:08:04.613 [main] INFO  nextflow.cli.CmdRun - N E X T F L O W  ~  version 25.10.2
+Nov-25 22:08:04.630 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/nxf/plugins; core-plugins: nf-amazon@3.4.2,nf-azure@1.20.2,nf-cloudcache@0.5.0,nf-codecommit@0.5.0,nf-console@1.3.0,nf-google@1.23.3,nf-k8s@1.2.2,nf-tower@1.17.3,nf-wave@1.16.1
+Nov-25 22:08:04.672 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Nov-25 22:08:04.673 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Nov-25 22:08:04.675 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.12.0 in 'deployment' mode
+Nov-25 22:08:04.686 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Nov-25 22:08:04.711 [main] DEBUG nextflow.config.ConfigBuilder - Found config base: /mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/code/nextflow.config
+Nov-25 22:08:04.714 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/code/nextflow.config
+Nov-25 22:08:04.736 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `standard`
+Nov-25 22:08:05.096 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Nov-25 22:08:05.097 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+Nov-25 22:08:05.111 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/nxf/secrets/store.json
+Nov-25 22:08:05.114 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@352c44a8] - activable => nextflow.secret.LocalSecretsProvider@352c44a8
+Nov-25 22:08:05.116 [main] DEBUG nextflow.cli.CmdRun - Applied DSL=2 from script declaration
+Nov-25 22:08:05.129 [main] INFO  nextflow.cli.CmdRun - Launching `/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/code/main.nf` [acc_formal_numerical_1_fixed_1795615683419926719] DSL2 - revision: f7fcc75c3c
+Nov-25 22:08:05.176 [main] DEBUG nextflow.Session - Session UUID: 272e110a-4b4e-4225-85df-9ff941d5274e
+Nov-25 22:08:05.176 [main] DEBUG nextflow.Session - Run name: acc_formal_numerical_1_fixed_1795615683419926719
+Nov-25 22:08:05.176 [main] DEBUG nextflow.Session - Executor pool size: 2
+Nov-25 22:08:05.185 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Nov-25 22:08:05.191 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=10; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Nov-25 22:08:05.217 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 25.10.2 build 10555
+  Created: 28-11-2025 19:24 UTC (29-11-2025 03:24 CDT)
+  System: Linux 6.6.87.2-microsoft-standard-WSL2
+  Runtime: Groovy 4.0.28 on OpenJDK 64-Bit Server VM 17.0.21.1+2-1-24.04.1-Ubuntu
+  Encoding: UTF-8 (UTF-8)
+  Process: 35543@WY [127.0.1.1]
+  CPUs: 2 - Mem: 7.3 GB (3.4 GB) - Swap: 2 GB (2 GB)
+Nov-25 22:08:05.252 [main] DEBUG nextflow.Session - Work-dir: /mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work [tmpfs]
+Nov-25 22:08:05.253 [main] DEBUG nextflow.Session - Script base path does not exist or is not a directory: /mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/code/bin
+Nov-25 22:08:05.260 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+Nov-25 22:08:05.267 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+Nov-25 22:08:05.269 [main] DEBUG nextflow.Session - Observer factory (v2): DefaultObserverFactory
+Nov-25 22:08:05.302 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Nov-25 22:08:05.309 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 3; maxThreads: 1000
+Nov-25 22:08:05.369 [main] DEBUG nextflow.Session - Session start
+Nov-25 22:08:05.372 [main] DEBUG nextflow.trace.TraceFileObserver - Workflow started -- trace file: /mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/calls/numerical_1_fixed_1795615683419926719/trace.tsv
+Nov-25 22:08:05.630 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+Nov-25 22:08:05.782 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Nov-25 22:08:05.783 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Nov-25 22:08:05.793 [main] DEBUG nextflow.executor.Executor - [warm up] executor > local
+Nov-25 22:08:05.800 [main] DEBUG n.processor.LocalPollingMonitor - Creating local task monitor for executor 'local' > cpus=2; memory=7.3 GB; capacity=1; pollInterval=100ms; dumpInterval=5m
+Nov-25 22:08:05.803 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: local)
+Nov-25 22:08:05.852 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'PRODUCE': maxForks=1; fair=false; array=0
+Nov-25 22:08:05.889 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Nov-25 22:08:05.890 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Nov-25 22:08:05.891 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'CONSUME': maxForks=1; fair=false; array=0
+Nov-25 22:08:05.894 [main] DEBUG nextflow.Session - Workflow process names [dsl2]: PRODUCE, CONSUME
+Nov-25 22:08:05.896 [main] DEBUG nextflow.Session - Igniting dataflow network (3)
+Nov-25 22:08:05.898 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > PRODUCE
+Nov-25 22:08:05.899 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > CONSUME
+Nov-25 22:08:05.899 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  Script_41a7d7f5b2b27334: /mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/code/main.nf
+Nov-25 22:08:05.899 [main] DEBUG nextflow.script.ScriptRunner - > Awaiting termination 
+Nov-25 22:08:05.899 [main] DEBUG nextflow.Session - Session await
+Nov-25 22:08:06.140 [Actor Thread 4] INFO  nextflow.processor.TaskProcessor - [6c/6ef648] Cached process > PRODUCE (case01)
+Nov-25 22:08:06.140 [Actor Thread 3] INFO  nextflow.processor.TaskProcessor - [dc/3d48d5] Cached process > PRODUCE (case00)
+Nov-25 22:08:06.166 [Actor Thread 4] INFO  nextflow.processor.TaskProcessor - [d9/536cce] Cached process > PRODUCE (case02)
+Nov-25 22:08:06.167 [Actor Thread 1] INFO  nextflow.processor.TaskProcessor - [75/a973d4] Cached process > PRODUCE (case03)
+Nov-25 22:08:06.177 [Actor Thread 4] INFO  nextflow.processor.TaskProcessor - [c6/63576d] Cached process > PRODUCE (case04)
+Nov-25 22:08:06.200 [Actor Thread 7] INFO  nextflow.processor.TaskProcessor - [ff/483b0b] Cached process > PRODUCE (case05)
+Nov-25 22:08:06.209 [Actor Thread 7] INFO  nextflow.processor.TaskProcessor - [8d/e6a137] Cached process > PRODUCE (case07)
+Nov-25 22:08:06.210 [Actor Thread 4] INFO  nextflow.processor.TaskProcessor - [09/d98124] Cached process > PRODUCE (case06)
+Nov-25 22:08:06.218 [Actor Thread 4] INFO  nextflow.processor.TaskProcessor - [81/2b1389] Cached process > PRODUCE (case09)
+Nov-25 22:08:06.219 [Actor Thread 7] INFO  nextflow.processor.TaskProcessor - [5e/a83343] Cached process > PRODUCE (case08)
+Nov-25 22:08:06.229 [Actor Thread 4] INFO  nextflow.processor.TaskProcessor - [0e/579745] Cached process > PRODUCE (case11)
+Nov-25 22:08:06.229 [Actor Thread 7] INFO  nextflow.processor.TaskProcessor - [32/014e50] Cached process > PRODUCE (case10)
+Nov-25 22:08:06.263 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 22:08:06.265 [Task submitter] INFO  nextflow.Session - [5f/828aab] Submitted process > CONSUME (case00)
+Nov-25 22:08:07.899 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 5; name: CONSUME (case00); status: COMPLETED; exit: 0; error: -; workDir: /mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/5f/828aabc8ebb266847a8d9f9c4de2c0]
+Nov-25 22:08:07.901 [Task monitor] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'TaskFinalizer' minSize=10; maxSize=10; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Nov-25 22:08:07.906 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 22:08:07.907 [Task submitter] INFO  nextflow.Session - [8a/613e87] Submitted process > CONSUME (case01)
+Nov-25 22:08:07.126 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 4; name: CONSUME (case01); status: COMPLETED; exit: 0; error: -; workDir: /mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/8a/613e870f4d8553d5c6ed83c3cbf059]
+Nov-25 22:08:07.131 [Actor Thread 5] DEBUG nextflow.trace.TraceRecord - Not a valid trace value -- field: 'duration'; value: '-780'; format: 'null'
+Nov-25 22:08:07.132 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 22:08:07.133 [Task submitter] INFO  nextflow.Session - [8b/b26e5f] Submitted process > CONSUME (case02)
+Nov-25 22:08:08.894 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 8; name: CONSUME (case02); status: COMPLETED; exit: 0; error: -; workDir: /mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/8b/b26e5f267e1ce2b3b109c3aabd19e7]
+Nov-25 22:08:08.902 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 22:08:08.903 [Task submitter] INFO  nextflow.Session - [81/601575] Submitted process > CONSUME (case03)
+Nov-25 22:08:10.698 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 16; name: CONSUME (case03); status: COMPLETED; exit: 0; error: -; workDir: /mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/81/60157571a9222061b842727968931f]
+Nov-25 22:08:10.704 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 22:08:10.704 [Task submitter] INFO  nextflow.Session - [a2/1a2707] Submitted process > CONSUME (case04)
+Nov-25 22:08:12.774 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 17; name: CONSUME (case04); status: COMPLETED; exit: 0; error: -; workDir: /mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/a2/1a270794c9aaa668e1e435a064fb2c]
+Nov-25 22:08:12.778 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 22:08:12.779 [Task submitter] INFO  nextflow.Session - [8b/377fd9] Submitted process > CONSUME (case05)
+Nov-25 22:08:14.616 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 18; name: CONSUME (case05); status: COMPLETED; exit: 0; error: -; workDir: /mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/8b/377fd90d27c5c44436b01ae63560f0]
+Nov-25 22:08:14.622 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 22:08:14.622 [Task submitter] INFO  nextflow.Session - [8e/7ff486] Submitted process > CONSUME (case07)
+Nov-25 22:08:16.292 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 19; name: CONSUME (case07); status: COMPLETED; exit: 0; error: -; workDir: /mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/8e/7ff4866156c7bcce75b3d9296bf42a]
+Nov-25 22:08:16.297 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 22:08:16.298 [Task submitter] INFO  nextflow.Session - [c7/57a0f9] Submitted process > CONSUME (case06)
+Nov-25 22:08:17.691 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 20; name: CONSUME (case06); status: COMPLETED; exit: 0; error: -; workDir: /mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/c7/57a0f9f623d4f59f739c4b2deac798]
+Nov-25 22:08:17.696 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 22:08:17.696 [Task submitter] INFO  nextflow.Session - [22/1146f4] Submitted process > CONSUME (case08)
+Nov-25 22:08:19.046 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 21; name: CONSUME (case08); status: COMPLETED; exit: 0; error: -; workDir: /mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/22/1146f4858bd00bca132febbbd5a81f]
+Nov-25 22:08:19.051 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 22:08:19.052 [Task submitter] INFO  nextflow.Session - [a7/cec530] Submitted process > CONSUME (case09)
+Nov-25 22:08:20.794 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 22; name: CONSUME (case09); status: COMPLETED; exit: 0; error: -; workDir: /mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/a7/cec5302d8963e7832cc83a25caa612]
+Nov-25 22:08:20.818 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 22:08:20.819 [Task submitter] INFO  nextflow.Session - [f7/2aba8b] Submitted process > CONSUME (case10)
+Nov-25 22:08:22.670 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 23; name: CONSUME (case10); status: COMPLETED; exit: 0; error: -; workDir: /mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/f7/2aba8b436eff7c5e329c29627586b5]
+Nov-25 22:08:22.674 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-25 22:08:22.675 [Task submitter] INFO  nextflow.Session - [e3/6a6287] Submitted process > CONSUME (case11)
+Nov-25 22:08:24.755 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 24; name: CONSUME (case11); status: COMPLETED; exit: 0; error: -; workDir: /mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/e3/6a6287621f16a418dcea7a3f71b214]
+Nov-25 22:08:24.756 [main] DEBUG nextflow.Session - Session await > all processes finished
+Nov-25 22:08:24.859 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: local) - terminating tasks monitor poll loop
+Nov-25 22:08:24.860 [main] DEBUG nextflow.Session - Session await > all barriers passed
+Nov-25 22:08:24.863 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'TaskFinalizer' shutdown completed (hard=false)
+Nov-25 22:08:24.871 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=12; failedCount=0; ignoredCount=0; cachedCount=12; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=17.7s; failedDuration=0ms; cachedDuration=8.3s;loadCpus=0; loadMemory=0; peakRunning=1; peakCpus=1; peakMemory=0; ]
+Nov-25 22:08:24.871 [main] DEBUG nextflow.trace.TraceFileObserver - Workflow completed -- saving trace file
+Nov-25 22:08:24.875 [main] DEBUG nextflow.cache.CacheDB - Closing CacheDB done
+Nov-25 22:08:24.885 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'FileTransfer' shutdown completed (hard=false)
+Nov-25 22:08:24.885 [main] DEBUG nextflow.script.ScriptRunner - > Execution complete -- Goodbye

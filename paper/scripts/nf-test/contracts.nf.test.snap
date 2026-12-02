@@ -1,0 +1,3706 @@
+{
+    "lowpass/evaluate/n2048-f8-s209/fft_single": {
+        "content": [
+            [
+                "filtered.npy:md5,4696513feda64efd8546ba1c7847cbeb"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:01:44.613166395",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s205/pointwise_double": {
+        "content": [
+            [
+                "filtered.npy:md5,e768a8cb8114d1612f02f4155332052a"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:55:32.583745968",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s206": {
+        "content": [
+            [
+                "filtered.npy:md5,e11e13347545a6acb48840f29aaede52"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:44:43.07899552",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s207": {
+        "content": [
+            [
+                "filtered.npy:md5,f7f5f8d1bc1670e7b9208a9f5ac5a6aa"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:45:01.777597888",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s205/fft_single": {
+        "content": [
+            [
+                "filtered.npy:md5,c6641a52cab6645ce558499aab459ba6"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:56:50.228304638",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s209/pointwise_double": {
+        "content": [
+            [
+                "filtered.npy:md5,66ceab8d2dda9a2b26c402cf30ccf532"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:01:06.643170474",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s204": {
+        "content": [
+            [
+                "filtered.npy:md5,751d8c8daf814eed42770230da916ede"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:43:51.598598465",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s205": {
+        "content": [
+            [
+                "filtered.npy:md5,e768a8cb8114d1612f02f4155332052a"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:44:17.403370497",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "SAMD00019011/clean": {
+        "content": [
+            [
+                "DRR021772.trimmed.1P.fq:md5,8df90571f8842b401643a802bfb217ca",
+                "DRR021772.trimmed.1U.fq:md5,aa9092f666cead45da15ce5837da7059",
+                "DRR021772.trimmed.2P.fq:md5,134c5523b221ae6b33e96f8c33a91295",
+                "DRR021772.trimmed.2U.fq:md5,4315cffc614e56d31034825efbf299be",
+                "DRR021772_1_fastqc.html:md5,c3e7dbe61230a3d8c5e310d1e4debf50",
+                "DRR021772_2_fastqc.html:md5,0dab3e65889f9226e50c50b95314d8a9"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:49:32.891791462",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s207/pointwise_double": {
+        "content": [
+            [
+                "filtered.npy:md5,f7f5f8d1bc1670e7b9208a9f5ac5a6aa"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:58:06.350475414",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s204/pointwise_double": {
+        "content": [
+            [
+                "filtered.npy:md5,751d8c8daf814eed42770230da916ede"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:54:20.595362994",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s201/fft_single": {
+        "content": [
+            [
+                "filtered.npy:md5,25f121be63f9f1d6a9e574e1615e32a0"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:52:01.397331908",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s201": {
+        "content": [
+            [
+                "filtered.npy:md5,ffc5e874f9bf17d9da3b63a94cbe3752"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:41:56.691811215",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s200": {
+        "content": [
+            [
+                "filtered.npy:md5,e39c8638d3283e288e9e8aeaa7f0fa77"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:41:36.132831396",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s202/fft_double": {
+        "content": [
+            [
+                "filtered.npy:md5,cf1ee4ab27df1f609f11afde93426c49"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:52:34.665458288",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s210/pointwise_single": {
+        "content": [
+            [
+                "filtered.npy:md5,7600e7333dfdca5933072c0205f7d018"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:02:09.239137324",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s211/fft_double": {
+        "content": [
+            [
+                "filtered.npy:md5,09e3b1e18ebdc24b3872963427be7970"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:05:19.406755315",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s200/pointwise_single": {
+        "content": [
+            [
+                "filtered.npy:md5,f01720b103e88b59bc66e7c6056225e8"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:50:51.105373806",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s201/fft_double": {
+        "content": [
+            [
+                "filtered.npy:md5,3ba463bf723545aeae017056c33710ff"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:51:50.023472998",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s208/pointwise_single": {
+        "content": [
+            [
+                "filtered.npy:md5,7a810ea21c9f8925546309dbe4ad15e9"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:59:28.258499834",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s211/pointwise_double": {
+        "content": [
+            [
+                "filtered.npy:md5,fd94ab30a5bd2036f36561ee3f58bd0b"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:03:26.031714668",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s211": {
+        "content": [
+            [
+                "filtered.npy:md5,fd94ab30a5bd2036f36561ee3f58bd0b"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:46:29.312118196",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s208/fft_double": {
+        "content": [
+            [
+                "filtered.npy:md5,737477066bf6cd5d2c22729737013b9b"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:59:57.629709849",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s202/pointwise_single": {
+        "content": [
+            [
+                "filtered.npy:md5,f9a8693fae7f0adc571465d638ce23b4"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:52:22.888195893",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s206/pointwise_single": {
+        "content": [
+            [
+                "filtered.npy:md5,0e579e70ee69ef079b88e28b7e97524a"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:57:21.39993202",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "SAMD00027195/clean": {
+        "content": [
+            [
+                "DRR031243.trimmed.1P.fq:md5,f76dc1109ab1d395684fe99f42e0391f",
+                "DRR031243.trimmed.1U.fq:md5,864076a0cf83c217445d3d04ba708135",
+                "DRR031243.trimmed.2P.fq:md5,6693eddee66d569697a9ac0cb54ef7e2",
+                "DRR031243.trimmed.2U.fq:md5,b3535d9be605b696b027926eca80679f",
+                "DRR031243_1_fastqc.html:md5,4e3b20eeeae00ff4ef073b02bf9172ee",
+                "DRR031243_2_fastqc.html:md5,b475fd3e150fd755718aed0d693079e8"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:49:51.758507329",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "SAMD00027198/clean": {
+        "content": [
+            [
+                "DRR031246.trimmed.1P.fq:md5,df9ef040c1235b02e121dd3755807350",
+                "DRR031246.trimmed.1U.fq:md5,1122fb1b8de6404b614265d18018130f",
+                "DRR031246.trimmed.2P.fq:md5,292ef3230371ff85ca1b0e903ec14ce0",
+                "DRR031246.trimmed.2U.fq:md5,68bcc66655d8b82bd26fa38e42093a19",
+                "DRR031246_1_fastqc.html:md5,1738d06c8e3cd25e78ce05a8a7f2ab7f",
+                "DRR031246_2_fastqc.html:md5,0c5f9a1745056105e27646e07e409a05"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:50:05.287274719",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s204/pointwise_single": {
+        "content": [
+            [
+                "filtered.npy:md5,ba6fb2caf1d33ed7ffdfbcb24985d85f"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:54:32.872311396",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s206/fft_single": {
+        "content": [
+            [
+                "filtered.npy:md5,10bb2bc521c4319ad1a08d1d97ac6911"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:57:51.731924055",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "SAMD00013344/clean": {
+        "content": [
+            [
+                "DRR018436.trimmed.1P.fq:md5,bf8762bd9325ae1dc10630567d3e33c1",
+                "DRR018436.trimmed.1U.fq:md5,f35556ebffa52d9de8c092a1b1c50e2f",
+                "DRR018436.trimmed.2P.fq:md5,b289e8432d0a29375ba96df9075ef19d",
+                "DRR018436.trimmed.2U.fq:md5,b677971440e66f0eb77a12555977db66",
+                "DRR018436_1_fastqc.html:md5,9cd2b1a5948062a1345cff6462385638",
+                "DRR018436_2_fastqc.html:md5,1011ff4ccf67d3c826859a6959d11d30"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:49:17.134563296",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "SAMD00013359/clean": {
+        "content": [
+            [
+                "DRR018440.trimmed.1P.fq:md5,8de3e2a47de39b48dd762c869b14e1bf",
+                "DRR018440.trimmed.1U.fq:md5,40bc76ff7e0d428bb63729d5379209f4",
+                "DRR018440.trimmed.2P.fq:md5,dc2516a8be85585b62d99ab01453f13d",
+                "DRR018440.trimmed.2U.fq:md5,a7db9485ef9f6642b5ede7587dbd47d5",
+                "DRR018440_1_fastqc.html:md5,dedee8986565d0f10280b7cc2af2ce1e",
+                "DRR018440_2_fastqc.html:md5,8eea35392fb7b77e1b5743dd47e70e68"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:49:23.369185273",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s208": {
+        "content": [
+            [
+                "filtered.npy:md5,b4533a758170a4a6258b44d5e808b2af"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:45:26.613260755",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s200/fft_single": {
+        "content": [
+            [
+                "filtered.npy:md5,c220b45acc3ac58bed6283101acf54e1"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:51:13.379550966",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s210/fft_double": {
+        "content": [
+            [
+                "filtered.npy:md5,b78b4a8f4a29c6b99bfebc23db96b5e0"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:02:25.040989118",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s209": {
+        "content": [
+            [
+                "filtered.npy:md5,66ceab8d2dda9a2b26c402cf30ccf532"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:45:48.68038161",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s210": {
+        "content": [
+            [
+                "filtered.npy:md5,b5de9a61283afbe7379fc4b0f00a133d"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:46:05.745064915",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s207/fft_single": {
+        "content": [
+            [
+                "filtered.npy:md5,47f5c78863ca17a804f62d7d8d9e8f40"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:58:56.176598399",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "SAMD00013344": {
+        "content": [
+            [
+                "DRR018436.trimmed.1P.fq:md5,bf8762bd9325ae1dc10630567d3e33c1",
+                "DRR018436.trimmed.1U.fq:md5,f35556ebffa52d9de8c092a1b1c50e2f",
+                "DRR018436.trimmed.2P.fq:md5,b289e8432d0a29375ba96df9075ef19d",
+                "DRR018436.trimmed.2U.fq:md5,b677971440e66f0eb77a12555977db66",
+                "DRR018436_1_fastqc.html:md5,9cd2b1a5948062a1345cff6462385638",
+                "DRR018436_2_fastqc.html:md5,1011ff4ccf67d3c826859a6959d11d30"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:40:15.042549523",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "SAMD00027195": {
+        "content": [
+            [
+                "DRR031243.trimmed.1P.fq:md5,f76dc1109ab1d395684fe99f42e0391f",
+                "DRR031243.trimmed.1U.fq:md5,864076a0cf83c217445d3d04ba708135",
+                "DRR031243.trimmed.2P.fq:md5,6693eddee66d569697a9ac0cb54ef7e2",
+                "DRR031243.trimmed.2U.fq:md5,b3535d9be605b696b027926eca80679f",
+                "DRR031243_1_fastqc.html:md5,4e3b20eeeae00ff4ef073b02bf9172ee",
+                "DRR031243_2_fastqc.html:md5,b475fd3e150fd755718aed0d693079e8"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:40:54.620455568",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "SAMD00019023/clean": {
+        "content": [
+            [
+                "DRR021784.trimmed.1P.fq:md5,ec5b2a3aff2f249f43f6c5d6cb707023",
+                "DRR021784.trimmed.1U.fq:md5,d5c21059c3791687b78fdcf038978413",
+                "DRR021784.trimmed.2P.fq:md5,c89e1e1555125e950e985cb3deaf5ee1",
+                "DRR021784.trimmed.2U.fq:md5,3ee933dc6f0a489a066b8eed825b3146",
+                "DRR021784_1_fastqc.html:md5,0d15b66452804d33819b070e6cb728c1",
+                "DRR021784_2_fastqc.html:md5,564c659ba7481cc152f19f5336e6ba14"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:49:41.846098261",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s201/pointwise_double": {
+        "content": [
+            [
+                "filtered.npy:md5,ffc5e874f9bf17d9da3b63a94cbe3752"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:51:24.639188308",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s200/fft_double": {
+        "content": [
+            [
+                "filtered.npy:md5,753cf960187482367115a7e096297f0e"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:51:00.827046242",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s203/pointwise_double": {
+        "content": [
+            [
+                "filtered.npy:md5,b5d9484fa62a545e08d0e2d932bfb7d0"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:53:25.793394956",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s210/pointwise_double": {
+        "content": [
+            [
+                "filtered.npy:md5,b5de9a61283afbe7379fc4b0f00a133d"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:01:56.967547193",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s200/pointwise_double": {
+        "content": [
+            [
+                "filtered.npy:md5,e39c8638d3283e288e9e8aeaa7f0fa77"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:50:37.335769429",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s204/fft_single": {
+        "content": [
+            [
+                "filtered.npy:md5,6f3efa046fa57cef9978d23cf0811aab"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:54:58.831739906",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s209/pointwise_single": {
+        "content": [
+            [
+                "filtered.npy:md5,1e067653f5209bbcb35e9b300fa01501"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:01:19.038728691",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s209/fft_double": {
+        "content": [
+            [
+                "filtered.npy:md5,cd4bc4471fda6e415016c3e403c6bd91"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:01:31.808172058",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s203/fft_single": {
+        "content": [
+            [
+                "filtered.npy:md5,e67549bf0f3eda3cecdc3a4c8a3f8d11"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:54:05.463332137",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "SAMD00019011": {
+        "content": [
+            [
+                "DRR021772.trimmed.1P.fq:md5,8df90571f8842b401643a802bfb217ca",
+                "DRR021772.trimmed.1U.fq:md5,aa9092f666cead45da15ce5837da7059",
+                "DRR021772.trimmed.2P.fq:md5,134c5523b221ae6b33e96f8c33a91295",
+                "DRR021772.trimmed.2U.fq:md5,4315cffc614e56d31034825efbf299be",
+                "DRR021772_1_fastqc.html:md5,c3e7dbe61230a3d8c5e310d1e4debf50",
+                "DRR021772_2_fastqc.html:md5,0dab3e65889f9226e50c50b95314d8a9"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:40:30.036671918",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s207/pointwise_single": {
+        "content": [
+            [
+                "filtered.npy:md5,88fce929c81ae6b0556ee41ba58b3486"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:58:20.892246922",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s202/pointwise_double": {
+        "content": [
+            [
+                "filtered.npy:md5,b93295218be7f4f7493b1579d56a8e11"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:52:12.117488908",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s204/fft_double": {
+        "content": [
+            [
+                "filtered.npy:md5,7e3774ca4199d9c145457012030f5854"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:54:46.788011166",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s206/fft_double": {
+        "content": [
+            [
+                "filtered.npy:md5,fbc5ca46d6f72a354567a6f913bf0d9d"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:57:36.976081787",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s206/pointwise_double": {
+        "content": [
+            [
+                "filtered.npy:md5,e11e13347545a6acb48840f29aaede52"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:57:04.96671269",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s203": {
+        "content": [
+            [
+                "filtered.npy:md5,b5d9484fa62a545e08d0e2d932bfb7d0"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:43:14.010949697",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s202": {
+        "content": [
+            [
+                "filtered.npy:md5,b93295218be7f4f7493b1579d56a8e11"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:42:36.664243637",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s202/fft_single": {
+        "content": [
+            [
+                "filtered.npy:md5,d338b72089b323f9decda4989cafbcfc"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:52:47.185484021",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s211/pointwise_single": {
+        "content": [
+            [
+                "filtered.npy:md5,72623bd60d0e42cce8f59f174faa0618"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:04:14.452329737",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s211/fft_single": {
+        "content": [
+            [
+                "filtered.npy:md5,95d2f8b7ea39d4071851c2f07cad99ae"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:06:25.125822268",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "SAMD00013359": {
+        "content": [
+            [
+                "DRR018440.trimmed.1P.fq:md5,8de3e2a47de39b48dd762c869b14e1bf",
+                "DRR018440.trimmed.1U.fq:md5,40bc76ff7e0d428bb63729d5379209f4",
+                "DRR018440.trimmed.2P.fq:md5,dc2516a8be85585b62d99ab01453f13d",
+                "DRR018440.trimmed.2U.fq:md5,a7db9485ef9f6642b5ede7587dbd47d5",
+                "DRR018440_1_fastqc.html:md5,dedee8986565d0f10280b7cc2af2ce1e",
+                "DRR018440_2_fastqc.html:md5,8eea35392fb7b77e1b5743dd47e70e68"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:40:18.392539605",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s203/fft_double": {
+        "content": [
+            [
+                "filtered.npy:md5,7447288f423f472333e051fa0629d5ae"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:53:54.319446424",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s207/fft_double": {
+        "content": [
+            [
+                "filtered.npy:md5,d7dd3212dfe9fb600faea1180b4dc5fe"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:58:40.259802042",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s201/pointwise_single": {
+        "content": [
+            [
+                "filtered.npy:md5,5493989e3093c53752ad3d5d3f94c2ee"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:51:38.900992118",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "SAMD00027198": {
+        "content": [
+            [
+                "DRR031246.trimmed.1P.fq:md5,df9ef040c1235b02e121dd3755807350",
+                "DRR031246.trimmed.1U.fq:md5,1122fb1b8de6404b614265d18018130f",
+                "DRR031246.trimmed.2P.fq:md5,292ef3230371ff85ca1b0e903ec14ce0",
+                "DRR031246.trimmed.2U.fq:md5,68bcc66655d8b82bd26fa38e42093a19",
+                "DRR031246_1_fastqc.html:md5,1738d06c8e3cd25e78ce05a8a7f2ab7f",
+                "DRR031246_2_fastqc.html:md5,0c5f9a1745056105e27646e07e409a05"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:41:12.004847278",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s203/pointwise_single": {
+        "content": [
+            [
+                "filtered.npy:md5,a32302989ff0c08a5a6e05d345864d7f"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:53:39.456835133",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "SAMD00019023": {
+        "content": [
+            [
+                "DRR021784.trimmed.1P.fq:md5,ec5b2a3aff2f249f43f6c5d6cb707023",
+                "DRR021784.trimmed.1U.fq:md5,d5c21059c3791687b78fdcf038978413",
+                "DRR021784.trimmed.2P.fq:md5,c89e1e1555125e950e985cb3deaf5ee1",
+                "DRR021784.trimmed.2U.fq:md5,3ee933dc6f0a489a066b8eed825b3146",
+                "DRR021784_1_fastqc.html:md5,0d15b66452804d33819b070e6cb728c1",
+                "DRR021784_2_fastqc.html:md5,564c659ba7481cc152f19f5336e6ba14"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:40:45.424102117",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s208/pointwise_double": {
+        "content": [
+            [
+                "filtered.npy:md5,b4533a758170a4a6258b44d5e808b2af"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:59:11.266389447",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s210/fft_single": {
+        "content": [
+            [
+                "filtered.npy:md5,b89fd24b3df62fa491eb42599fc6f034"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:02:56.053477692",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s205/pointwise_single": {
+        "content": [
+            [
+                "filtered.npy:md5,aaf6228af3f055c7001b895e7570d687"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:56:06.897291849",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s205/fft_double": {
+        "content": [
+            [
+                "filtered.npy:md5,07738d89bedb1dd30ee26c99d7ce91d3"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:56:35.45729994",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s208/fft_single": {
+        "content": [
+            [
+                "filtered.npy:md5,599a85303e6e693281da9b093f9901ee"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:00:54.678547901",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "DRR018436/clean/snapshot/native": {
+        "content": [
+            [
+                "DRR018436.trimmed.1P.fq:md5,bf8762bd9325ae1dc10630567d3e33c1",
+                "DRR018436.trimmed.1U.fq:md5,f35556ebffa52d9de8c092a1b1c50e2f",
+                "DRR018436.trimmed.2P.fq:md5,b289e8432d0a29375ba96df9075ef19d",
+                "DRR018436.trimmed.2U.fq:md5,b677971440e66f0eb77a12555977db66",
+                "DRR018436_1_fastqc.html:md5,9cd2b1a5948062a1345cff6462385638",
+                "DRR018436_2_fastqc.html:md5,1011ff4ccf67d3c826859a6959d11d30"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:40:15.042549523",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "DRR018436/clean/snapshot/configuration": {
+        "content": [
+            [
+                "DRR018436.trimmed.1P.fq:md5,bf8762bd9325ae1dc10630567d3e33c1",
+                "DRR018436.trimmed.1U.fq:md5,f35556ebffa52d9de8c092a1b1c50e2f",
+                "DRR018436.trimmed.2P.fq:md5,b289e8432d0a29375ba96df9075ef19d",
+                "DRR018436.trimmed.2U.fq:md5,b677971440e66f0eb77a12555977db66",
+                "DRR018436_1_fastqc.html:md5,9cd2b1a5948062a1345cff6462385638",
+                "DRR018436_2_fastqc.html:md5,1011ff4ccf67d3c826859a6959d11d30"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:49:17.134563296",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "DRR018436/bad_binding/snapshot/native": {
+        "content": [
+            [
+                "DRR018436.trimmed.1P.fq:md5,bf8762bd9325ae1dc10630567d3e33c1",
+                "DRR018436.trimmed.1U.fq:md5,f35556ebffa52d9de8c092a1b1c50e2f",
+                "DRR018436.trimmed.2P.fq:md5,b289e8432d0a29375ba96df9075ef19d",
+                "DRR018436.trimmed.2U.fq:md5,b677971440e66f0eb77a12555977db66",
+                "DRR018436_1_fastqc.html:md5,9cd2b1a5948062a1345cff6462385638",
+                "DRR018436_2_fastqc.html:md5,1011ff4ccf67d3c826859a6959d11d30"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:40:15.042549523",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "DRR018436/bad_binding/snapshot/configuration": {
+        "content": [
+            [
+                "DRR018436.trimmed.1P.fq:md5,bf8762bd9325ae1dc10630567d3e33c1",
+                "DRR018436.trimmed.1U.fq:md5,f35556ebffa52d9de8c092a1b1c50e2f",
+                "DRR018436.trimmed.2P.fq:md5,b289e8432d0a29375ba96df9075ef19d",
+                "DRR018436.trimmed.2U.fq:md5,b677971440e66f0eb77a12555977db66",
+                "DRR018436_1_fastqc.html:md5,9cd2b1a5948062a1345cff6462385638",
+                "DRR018436_2_fastqc.html:md5,1011ff4ccf67d3c826859a6959d11d30"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:49:17.134563296",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "DRR018440/clean/snapshot/native": {
+        "content": [
+            [
+                "DRR018440.trimmed.1P.fq:md5,8de3e2a47de39b48dd762c869b14e1bf",
+                "DRR018440.trimmed.1U.fq:md5,40bc76ff7e0d428bb63729d5379209f4",
+                "DRR018440.trimmed.2P.fq:md5,dc2516a8be85585b62d99ab01453f13d",
+                "DRR018440.trimmed.2U.fq:md5,a7db9485ef9f6642b5ede7587dbd47d5",
+                "DRR018440_1_fastqc.html:md5,dedee8986565d0f10280b7cc2af2ce1e",
+                "DRR018440_2_fastqc.html:md5,8eea35392fb7b77e1b5743dd47e70e68"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:40:18.392539605",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "DRR018440/clean/snapshot/configuration": {
+        "content": [
+            [
+                "DRR018440.trimmed.1P.fq:md5,8de3e2a47de39b48dd762c869b14e1bf",
+                "DRR018440.trimmed.1U.fq:md5,40bc76ff7e0d428bb63729d5379209f4",
+                "DRR018440.trimmed.2P.fq:md5,dc2516a8be85585b62d99ab01453f13d",
+                "DRR018440.trimmed.2U.fq:md5,a7db9485ef9f6642b5ede7587dbd47d5",
+                "DRR018440_1_fastqc.html:md5,dedee8986565d0f10280b7cc2af2ce1e",
+                "DRR018440_2_fastqc.html:md5,8eea35392fb7b77e1b5743dd47e70e68"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:49:23.369185273",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "DRR018440/bad_binding/snapshot/native": {
+        "content": [
+            [
+                "DRR018440.trimmed.1P.fq:md5,8de3e2a47de39b48dd762c869b14e1bf",
+                "DRR018440.trimmed.1U.fq:md5,40bc76ff7e0d428bb63729d5379209f4",
+                "DRR018440.trimmed.2P.fq:md5,dc2516a8be85585b62d99ab01453f13d",
+                "DRR018440.trimmed.2U.fq:md5,a7db9485ef9f6642b5ede7587dbd47d5",
+                "DRR018440_1_fastqc.html:md5,dedee8986565d0f10280b7cc2af2ce1e",
+                "DRR018440_2_fastqc.html:md5,8eea35392fb7b77e1b5743dd47e70e68"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:40:18.392539605",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "DRR018440/bad_binding/snapshot/configuration": {
+        "content": [
+            [
+                "DRR018440.trimmed.1P.fq:md5,8de3e2a47de39b48dd762c869b14e1bf",
+                "DRR018440.trimmed.1U.fq:md5,40bc76ff7e0d428bb63729d5379209f4",
+                "DRR018440.trimmed.2P.fq:md5,dc2516a8be85585b62d99ab01453f13d",
+                "DRR018440.trimmed.2U.fq:md5,a7db9485ef9f6642b5ede7587dbd47d5",
+                "DRR018440_1_fastqc.html:md5,dedee8986565d0f10280b7cc2af2ce1e",
+                "DRR018440_2_fastqc.html:md5,8eea35392fb7b77e1b5743dd47e70e68"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:49:23.369185273",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "DRR021772/clean/snapshot/native": {
+        "content": [
+            [
+                "DRR021772.trimmed.1P.fq:md5,8df90571f8842b401643a802bfb217ca",
+                "DRR021772.trimmed.1U.fq:md5,aa9092f666cead45da15ce5837da7059",
+                "DRR021772.trimmed.2P.fq:md5,134c5523b221ae6b33e96f8c33a91295",
+                "DRR021772.trimmed.2U.fq:md5,4315cffc614e56d31034825efbf299be",
+                "DRR021772_1_fastqc.html:md5,c3e7dbe61230a3d8c5e310d1e4debf50",
+                "DRR021772_2_fastqc.html:md5,0dab3e65889f9226e50c50b95314d8a9"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:40:30.036671918",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "DRR021772/clean/snapshot/configuration": {
+        "content": [
+            [
+                "DRR021772.trimmed.1P.fq:md5,8df90571f8842b401643a802bfb217ca",
+                "DRR021772.trimmed.1U.fq:md5,aa9092f666cead45da15ce5837da7059",
+                "DRR021772.trimmed.2P.fq:md5,134c5523b221ae6b33e96f8c33a91295",
+                "DRR021772.trimmed.2U.fq:md5,4315cffc614e56d31034825efbf299be",
+                "DRR021772_1_fastqc.html:md5,c3e7dbe61230a3d8c5e310d1e4debf50",
+                "DRR021772_2_fastqc.html:md5,0dab3e65889f9226e50c50b95314d8a9"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:49:32.891791462",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "DRR021772/bad_binding/snapshot/native": {
+        "content": [
+            [
+                "DRR021772.trimmed.1P.fq:md5,8df90571f8842b401643a802bfb217ca",
+                "DRR021772.trimmed.1U.fq:md5,aa9092f666cead45da15ce5837da7059",
+                "DRR021772.trimmed.2P.fq:md5,134c5523b221ae6b33e96f8c33a91295",
+                "DRR021772.trimmed.2U.fq:md5,4315cffc614e56d31034825efbf299be",
+                "DRR021772_1_fastqc.html:md5,c3e7dbe61230a3d8c5e310d1e4debf50",
+                "DRR021772_2_fastqc.html:md5,0dab3e65889f9226e50c50b95314d8a9"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:40:30.036671918",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "DRR021772/bad_binding/snapshot/configuration": {
+        "content": [
+            [
+                "DRR021772.trimmed.1P.fq:md5,8df90571f8842b401643a802bfb217ca",
+                "DRR021772.trimmed.1U.fq:md5,aa9092f666cead45da15ce5837da7059",
+                "DRR021772.trimmed.2P.fq:md5,134c5523b221ae6b33e96f8c33a91295",
+                "DRR021772.trimmed.2U.fq:md5,4315cffc614e56d31034825efbf299be",
+                "DRR021772_1_fastqc.html:md5,c3e7dbe61230a3d8c5e310d1e4debf50",
+                "DRR021772_2_fastqc.html:md5,0dab3e65889f9226e50c50b95314d8a9"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:49:32.891791462",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "DRR021784/clean/snapshot/native": {
+        "content": [
+            [
+                "DRR021784.trimmed.1P.fq:md5,ec5b2a3aff2f249f43f6c5d6cb707023",
+                "DRR021784.trimmed.1U.fq:md5,d5c21059c3791687b78fdcf038978413",
+                "DRR021784.trimmed.2P.fq:md5,c89e1e1555125e950e985cb3deaf5ee1",
+                "DRR021784.trimmed.2U.fq:md5,3ee933dc6f0a489a066b8eed825b3146",
+                "DRR021784_1_fastqc.html:md5,0d15b66452804d33819b070e6cb728c1",
+                "DRR021784_2_fastqc.html:md5,564c659ba7481cc152f19f5336e6ba14"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:40:45.424102117",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "DRR021784/clean/snapshot/configuration": {
+        "content": [
+            [
+                "DRR021784.trimmed.1P.fq:md5,ec5b2a3aff2f249f43f6c5d6cb707023",
+                "DRR021784.trimmed.1U.fq:md5,d5c21059c3791687b78fdcf038978413",
+                "DRR021784.trimmed.2P.fq:md5,c89e1e1555125e950e985cb3deaf5ee1",
+                "DRR021784.trimmed.2U.fq:md5,3ee933dc6f0a489a066b8eed825b3146",
+                "DRR021784_1_fastqc.html:md5,0d15b66452804d33819b070e6cb728c1",
+                "DRR021784_2_fastqc.html:md5,564c659ba7481cc152f19f5336e6ba14"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:49:41.846098261",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "DRR021784/bad_binding/snapshot/native": {
+        "content": [
+            [
+                "DRR021784.trimmed.1P.fq:md5,ec5b2a3aff2f249f43f6c5d6cb707023",
+                "DRR021784.trimmed.1U.fq:md5,d5c21059c3791687b78fdcf038978413",
+                "DRR021784.trimmed.2P.fq:md5,c89e1e1555125e950e985cb3deaf5ee1",
+                "DRR021784.trimmed.2U.fq:md5,3ee933dc6f0a489a066b8eed825b3146",
+                "DRR021784_1_fastqc.html:md5,0d15b66452804d33819b070e6cb728c1",
+                "DRR021784_2_fastqc.html:md5,564c659ba7481cc152f19f5336e6ba14"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:40:45.424102117",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "DRR021784/bad_binding/snapshot/configuration": {
+        "content": [
+            [
+                "DRR021784.trimmed.1P.fq:md5,ec5b2a3aff2f249f43f6c5d6cb707023",
+                "DRR021784.trimmed.1U.fq:md5,d5c21059c3791687b78fdcf038978413",
+                "DRR021784.trimmed.2P.fq:md5,c89e1e1555125e950e985cb3deaf5ee1",
+                "DRR021784.trimmed.2U.fq:md5,3ee933dc6f0a489a066b8eed825b3146",
+                "DRR021784_1_fastqc.html:md5,0d15b66452804d33819b070e6cb728c1",
+                "DRR021784_2_fastqc.html:md5,564c659ba7481cc152f19f5336e6ba14"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:49:41.846098261",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "DRR031243/clean/snapshot/native": {
+        "content": [
+            [
+                "DRR031243.trimmed.1P.fq:md5,f76dc1109ab1d395684fe99f42e0391f",
+                "DRR031243.trimmed.1U.fq:md5,864076a0cf83c217445d3d04ba708135",
+                "DRR031243.trimmed.2P.fq:md5,6693eddee66d569697a9ac0cb54ef7e2",
+                "DRR031243.trimmed.2U.fq:md5,b3535d9be605b696b027926eca80679f",
+                "DRR031243_1_fastqc.html:md5,4e3b20eeeae00ff4ef073b02bf9172ee",
+                "DRR031243_2_fastqc.html:md5,b475fd3e150fd755718aed0d693079e8"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:40:54.620455568",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "DRR031243/clean/snapshot/configuration": {
+        "content": [
+            [
+                "DRR031243.trimmed.1P.fq:md5,f76dc1109ab1d395684fe99f42e0391f",
+                "DRR031243.trimmed.1U.fq:md5,864076a0cf83c217445d3d04ba708135",
+                "DRR031243.trimmed.2P.fq:md5,6693eddee66d569697a9ac0cb54ef7e2",
+                "DRR031243.trimmed.2U.fq:md5,b3535d9be605b696b027926eca80679f",
+                "DRR031243_1_fastqc.html:md5,4e3b20eeeae00ff4ef073b02bf9172ee",
+                "DRR031243_2_fastqc.html:md5,b475fd3e150fd755718aed0d693079e8"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:49:51.758507329",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "DRR031243/bad_binding/snapshot/native": {
+        "content": [
+            [
+                "DRR031243.trimmed.1P.fq:md5,f76dc1109ab1d395684fe99f42e0391f",
+                "DRR031243.trimmed.1U.fq:md5,864076a0cf83c217445d3d04ba708135",
+                "DRR031243.trimmed.2P.fq:md5,6693eddee66d569697a9ac0cb54ef7e2",
+                "DRR031243.trimmed.2U.fq:md5,b3535d9be605b696b027926eca80679f",
+                "DRR031243_1_fastqc.html:md5,4e3b20eeeae00ff4ef073b02bf9172ee",
+                "DRR031243_2_fastqc.html:md5,b475fd3e150fd755718aed0d693079e8"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:40:54.620455568",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "DRR031243/bad_binding/snapshot/configuration": {
+        "content": [
+            [
+                "DRR031243.trimmed.1P.fq:md5,f76dc1109ab1d395684fe99f42e0391f",
+                "DRR031243.trimmed.1U.fq:md5,864076a0cf83c217445d3d04ba708135",
+                "DRR031243.trimmed.2P.fq:md5,6693eddee66d569697a9ac0cb54ef7e2",
+                "DRR031243.trimmed.2U.fq:md5,b3535d9be605b696b027926eca80679f",
+                "DRR031243_1_fastqc.html:md5,4e3b20eeeae00ff4ef073b02bf9172ee",
+                "DRR031243_2_fastqc.html:md5,b475fd3e150fd755718aed0d693079e8"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:49:51.758507329",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "DRR031246/clean/snapshot/native": {
+        "content": [
+            [
+                "DRR031246.trimmed.1P.fq:md5,df9ef040c1235b02e121dd3755807350",
+                "DRR031246.trimmed.1U.fq:md5,1122fb1b8de6404b614265d18018130f",
+                "DRR031246.trimmed.2P.fq:md5,292ef3230371ff85ca1b0e903ec14ce0",
+                "DRR031246.trimmed.2U.fq:md5,68bcc66655d8b82bd26fa38e42093a19",
+                "DRR031246_1_fastqc.html:md5,1738d06c8e3cd25e78ce05a8a7f2ab7f",
+                "DRR031246_2_fastqc.html:md5,0c5f9a1745056105e27646e07e409a05"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:41:12.004847278",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "DRR031246/clean/snapshot/configuration": {
+        "content": [
+            [
+                "DRR031246.trimmed.1P.fq:md5,df9ef040c1235b02e121dd3755807350",
+                "DRR031246.trimmed.1U.fq:md5,1122fb1b8de6404b614265d18018130f",
+                "DRR031246.trimmed.2P.fq:md5,292ef3230371ff85ca1b0e903ec14ce0",
+                "DRR031246.trimmed.2U.fq:md5,68bcc66655d8b82bd26fa38e42093a19",
+                "DRR031246_1_fastqc.html:md5,1738d06c8e3cd25e78ce05a8a7f2ab7f",
+                "DRR031246_2_fastqc.html:md5,0c5f9a1745056105e27646e07e409a05"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:50:05.287274719",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "DRR031246/bad_binding/snapshot/native": {
+        "content": [
+            [
+                "DRR031246.trimmed.1P.fq:md5,df9ef040c1235b02e121dd3755807350",
+                "DRR031246.trimmed.1U.fq:md5,1122fb1b8de6404b614265d18018130f",
+                "DRR031246.trimmed.2P.fq:md5,292ef3230371ff85ca1b0e903ec14ce0",
+                "DRR031246.trimmed.2U.fq:md5,68bcc66655d8b82bd26fa38e42093a19",
+                "DRR031246_1_fastqc.html:md5,1738d06c8e3cd25e78ce05a8a7f2ab7f",
+                "DRR031246_2_fastqc.html:md5,0c5f9a1745056105e27646e07e409a05"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:41:12.004847278",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "DRR031246/bad_binding/snapshot/configuration": {
+        "content": [
+            [
+                "DRR031246.trimmed.1P.fq:md5,df9ef040c1235b02e121dd3755807350",
+                "DRR031246.trimmed.1U.fq:md5,1122fb1b8de6404b614265d18018130f",
+                "DRR031246.trimmed.2P.fq:md5,292ef3230371ff85ca1b0e903ec14ce0",
+                "DRR031246.trimmed.2U.fq:md5,68bcc66655d8b82bd26fa38e42093a19",
+                "DRR031246_1_fastqc.html:md5,1738d06c8e3cd25e78ce05a8a7f2ab7f",
+                "DRR031246_2_fastqc.html:md5,0c5f9a1745056105e27646e07e409a05"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:50:05.287274719",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s200/pointwise_double/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,e39c8638d3283e288e9e8aeaa7f0fa77"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:41:36.132831396",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s200/pointwise_double/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,e39c8638d3283e288e9e8aeaa7f0fa77"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:50:37.335769429",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s200/pointwise_single/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,e39c8638d3283e288e9e8aeaa7f0fa77"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:41:36.132831396",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s200/pointwise_single/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,f01720b103e88b59bc66e7c6056225e8"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:50:51.105373806",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s200/fft_double/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,e39c8638d3283e288e9e8aeaa7f0fa77"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:41:36.132831396",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s200/fft_double/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,753cf960187482367115a7e096297f0e"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:51:00.827046242",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s200/fft_single/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,e39c8638d3283e288e9e8aeaa7f0fa77"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:41:36.132831396",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s200/fft_single/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,c220b45acc3ac58bed6283101acf54e1"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:51:13.379550966",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s200/bad_parameters/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,e39c8638d3283e288e9e8aeaa7f0fa77"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:41:36.132831396",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s200/bad_parameters/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,c220b45acc3ac58bed6283101acf54e1"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:51:13.379550966",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s200/bad_source_binding/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,e39c8638d3283e288e9e8aeaa7f0fa77"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:41:36.132831396",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s200/bad_source_binding/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,c220b45acc3ac58bed6283101acf54e1"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:51:13.379550966",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s200/bad_numeric/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,e39c8638d3283e288e9e8aeaa7f0fa77"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:41:36.132831396",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s200/bad_numeric/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,c220b45acc3ac58bed6283101acf54e1"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:51:13.379550966",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s200/bad_shape/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,e39c8638d3283e288e9e8aeaa7f0fa77"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:41:36.132831396",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s200/bad_shape/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,c220b45acc3ac58bed6283101acf54e1"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:51:13.379550966",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s201/pointwise_double/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,ffc5e874f9bf17d9da3b63a94cbe3752"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:41:56.691811215",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s201/pointwise_double/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,ffc5e874f9bf17d9da3b63a94cbe3752"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:51:24.639188308",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s201/pointwise_single/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,ffc5e874f9bf17d9da3b63a94cbe3752"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:41:56.691811215",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s201/pointwise_single/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,5493989e3093c53752ad3d5d3f94c2ee"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:51:38.900992118",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s201/fft_double/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,ffc5e874f9bf17d9da3b63a94cbe3752"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:41:56.691811215",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s201/fft_double/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,3ba463bf723545aeae017056c33710ff"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:51:50.023472998",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s201/fft_single/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,ffc5e874f9bf17d9da3b63a94cbe3752"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:41:56.691811215",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s201/fft_single/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,25f121be63f9f1d6a9e574e1615e32a0"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:52:01.397331908",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s201/bad_parameters/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,ffc5e874f9bf17d9da3b63a94cbe3752"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:41:56.691811215",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s201/bad_parameters/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,25f121be63f9f1d6a9e574e1615e32a0"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:52:01.397331908",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s201/bad_source_binding/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,ffc5e874f9bf17d9da3b63a94cbe3752"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:41:56.691811215",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s201/bad_source_binding/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,25f121be63f9f1d6a9e574e1615e32a0"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:52:01.397331908",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s201/bad_numeric/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,ffc5e874f9bf17d9da3b63a94cbe3752"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:41:56.691811215",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s201/bad_numeric/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,25f121be63f9f1d6a9e574e1615e32a0"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:52:01.397331908",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s201/bad_shape/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,ffc5e874f9bf17d9da3b63a94cbe3752"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:41:56.691811215",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f1-s201/bad_shape/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,25f121be63f9f1d6a9e574e1615e32a0"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:52:01.397331908",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s202/pointwise_double/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b93295218be7f4f7493b1579d56a8e11"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:42:36.664243637",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s202/pointwise_double/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,b93295218be7f4f7493b1579d56a8e11"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:52:12.117488908",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s202/pointwise_single/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b93295218be7f4f7493b1579d56a8e11"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:42:36.664243637",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s202/pointwise_single/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,f9a8693fae7f0adc571465d638ce23b4"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:52:22.888195893",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s202/fft_double/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b93295218be7f4f7493b1579d56a8e11"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:42:36.664243637",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s202/fft_double/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,cf1ee4ab27df1f609f11afde93426c49"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:52:34.665458288",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s202/fft_single/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b93295218be7f4f7493b1579d56a8e11"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:42:36.664243637",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s202/fft_single/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,d338b72089b323f9decda4989cafbcfc"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:52:47.185484021",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s202/bad_parameters/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b93295218be7f4f7493b1579d56a8e11"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:42:36.664243637",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s202/bad_parameters/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,d338b72089b323f9decda4989cafbcfc"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:52:47.185484021",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s202/bad_source_binding/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b93295218be7f4f7493b1579d56a8e11"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:42:36.664243637",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s202/bad_source_binding/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,d338b72089b323f9decda4989cafbcfc"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:52:47.185484021",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s202/bad_numeric/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b93295218be7f4f7493b1579d56a8e11"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:42:36.664243637",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s202/bad_numeric/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,d338b72089b323f9decda4989cafbcfc"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:52:47.185484021",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s202/bad_shape/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b93295218be7f4f7493b1579d56a8e11"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:42:36.664243637",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s202/bad_shape/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,d338b72089b323f9decda4989cafbcfc"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:52:47.185484021",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s203/pointwise_double/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b5d9484fa62a545e08d0e2d932bfb7d0"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:43:14.010949697",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s203/pointwise_double/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,b5d9484fa62a545e08d0e2d932bfb7d0"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:53:25.793394956",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s203/pointwise_single/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b5d9484fa62a545e08d0e2d932bfb7d0"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:43:14.010949697",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s203/pointwise_single/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,a32302989ff0c08a5a6e05d345864d7f"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:53:39.456835133",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s203/fft_double/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b5d9484fa62a545e08d0e2d932bfb7d0"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:43:14.010949697",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s203/fft_double/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,7447288f423f472333e051fa0629d5ae"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:53:54.319446424",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s203/fft_single/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b5d9484fa62a545e08d0e2d932bfb7d0"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:43:14.010949697",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s203/fft_single/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,e67549bf0f3eda3cecdc3a4c8a3f8d11"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:54:05.463332137",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s203/bad_parameters/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b5d9484fa62a545e08d0e2d932bfb7d0"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:43:14.010949697",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s203/bad_parameters/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,e67549bf0f3eda3cecdc3a4c8a3f8d11"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:54:05.463332137",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s203/bad_source_binding/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b5d9484fa62a545e08d0e2d932bfb7d0"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:43:14.010949697",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s203/bad_source_binding/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,e67549bf0f3eda3cecdc3a4c8a3f8d11"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:54:05.463332137",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s203/bad_numeric/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b5d9484fa62a545e08d0e2d932bfb7d0"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:43:14.010949697",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s203/bad_numeric/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,e67549bf0f3eda3cecdc3a4c8a3f8d11"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:54:05.463332137",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s203/bad_shape/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b5d9484fa62a545e08d0e2d932bfb7d0"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:43:14.010949697",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f8-s203/bad_shape/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,e67549bf0f3eda3cecdc3a4c8a3f8d11"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:54:05.463332137",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s204/pointwise_double/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,751d8c8daf814eed42770230da916ede"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:43:51.598598465",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s204/pointwise_double/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,751d8c8daf814eed42770230da916ede"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:54:20.595362994",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s204/pointwise_single/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,751d8c8daf814eed42770230da916ede"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:43:51.598598465",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s204/pointwise_single/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,ba6fb2caf1d33ed7ffdfbcb24985d85f"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:54:32.872311396",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s204/fft_double/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,751d8c8daf814eed42770230da916ede"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:43:51.598598465",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s204/fft_double/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,7e3774ca4199d9c145457012030f5854"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:54:46.788011166",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s204/fft_single/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,751d8c8daf814eed42770230da916ede"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:43:51.598598465",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s204/fft_single/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,6f3efa046fa57cef9978d23cf0811aab"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:54:58.831739906",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s204/bad_parameters/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,751d8c8daf814eed42770230da916ede"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:43:51.598598465",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s204/bad_parameters/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,6f3efa046fa57cef9978d23cf0811aab"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:54:58.831739906",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s204/bad_source_binding/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,751d8c8daf814eed42770230da916ede"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:43:51.598598465",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s204/bad_source_binding/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,6f3efa046fa57cef9978d23cf0811aab"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:54:58.831739906",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s204/bad_numeric/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,751d8c8daf814eed42770230da916ede"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:43:51.598598465",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s204/bad_numeric/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,6f3efa046fa57cef9978d23cf0811aab"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:54:58.831739906",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s204/bad_shape/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,751d8c8daf814eed42770230da916ede"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:43:51.598598465",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s204/bad_shape/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,6f3efa046fa57cef9978d23cf0811aab"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:54:58.831739906",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s205/pointwise_double/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,e768a8cb8114d1612f02f4155332052a"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:44:17.403370497",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s205/pointwise_double/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,e768a8cb8114d1612f02f4155332052a"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:55:32.583745968",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s205/pointwise_single/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,e768a8cb8114d1612f02f4155332052a"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:44:17.403370497",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s205/pointwise_single/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,aaf6228af3f055c7001b895e7570d687"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:56:06.897291849",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s205/fft_double/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,e768a8cb8114d1612f02f4155332052a"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:44:17.403370497",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s205/fft_double/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,07738d89bedb1dd30ee26c99d7ce91d3"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:56:35.45729994",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s205/fft_single/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,e768a8cb8114d1612f02f4155332052a"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:44:17.403370497",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s205/fft_single/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,c6641a52cab6645ce558499aab459ba6"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:56:50.228304638",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s205/bad_parameters/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,e768a8cb8114d1612f02f4155332052a"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:44:17.403370497",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s205/bad_parameters/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,c6641a52cab6645ce558499aab459ba6"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:56:50.228304638",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s205/bad_source_binding/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,e768a8cb8114d1612f02f4155332052a"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:44:17.403370497",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s205/bad_source_binding/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,c6641a52cab6645ce558499aab459ba6"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:56:50.228304638",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s205/bad_numeric/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,e768a8cb8114d1612f02f4155332052a"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:44:17.403370497",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s205/bad_numeric/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,c6641a52cab6645ce558499aab459ba6"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:56:50.228304638",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s205/bad_shape/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,e768a8cb8114d1612f02f4155332052a"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:44:17.403370497",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n512-f32-s205/bad_shape/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,c6641a52cab6645ce558499aab459ba6"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:56:50.228304638",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s206/pointwise_double/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,e11e13347545a6acb48840f29aaede52"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:44:43.07899552",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s206/pointwise_double/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,e11e13347545a6acb48840f29aaede52"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:57:04.96671269",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s206/pointwise_single/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,e11e13347545a6acb48840f29aaede52"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:44:43.07899552",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s206/pointwise_single/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,0e579e70ee69ef079b88e28b7e97524a"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:57:21.39993202",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s206/fft_double/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,e11e13347545a6acb48840f29aaede52"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:44:43.07899552",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s206/fft_double/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,fbc5ca46d6f72a354567a6f913bf0d9d"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:57:36.976081787",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s206/fft_single/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,e11e13347545a6acb48840f29aaede52"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:44:43.07899552",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s206/fft_single/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,10bb2bc521c4319ad1a08d1d97ac6911"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:57:51.731924055",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s206/bad_parameters/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,e11e13347545a6acb48840f29aaede52"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:44:43.07899552",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s206/bad_parameters/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,10bb2bc521c4319ad1a08d1d97ac6911"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:57:51.731924055",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s206/bad_source_binding/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,e11e13347545a6acb48840f29aaede52"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:44:43.07899552",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s206/bad_source_binding/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,10bb2bc521c4319ad1a08d1d97ac6911"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:57:51.731924055",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s206/bad_numeric/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,e11e13347545a6acb48840f29aaede52"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:44:43.07899552",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s206/bad_numeric/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,10bb2bc521c4319ad1a08d1d97ac6911"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:57:51.731924055",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s206/bad_shape/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,e11e13347545a6acb48840f29aaede52"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:44:43.07899552",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s206/bad_shape/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,10bb2bc521c4319ad1a08d1d97ac6911"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:57:51.731924055",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s207/pointwise_double/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,f7f5f8d1bc1670e7b9208a9f5ac5a6aa"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:45:01.777597888",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s207/pointwise_double/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,f7f5f8d1bc1670e7b9208a9f5ac5a6aa"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:58:06.350475414",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s207/pointwise_single/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,f7f5f8d1bc1670e7b9208a9f5ac5a6aa"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:45:01.777597888",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s207/pointwise_single/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,88fce929c81ae6b0556ee41ba58b3486"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:58:20.892246922",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s207/fft_double/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,f7f5f8d1bc1670e7b9208a9f5ac5a6aa"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:45:01.777597888",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s207/fft_double/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,d7dd3212dfe9fb600faea1180b4dc5fe"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:58:40.259802042",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s207/fft_single/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,f7f5f8d1bc1670e7b9208a9f5ac5a6aa"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:45:01.777597888",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s207/fft_single/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,47f5c78863ca17a804f62d7d8d9e8f40"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:58:56.176598399",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s207/bad_parameters/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,f7f5f8d1bc1670e7b9208a9f5ac5a6aa"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:45:01.777597888",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s207/bad_parameters/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,47f5c78863ca17a804f62d7d8d9e8f40"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:58:56.176598399",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s207/bad_source_binding/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,f7f5f8d1bc1670e7b9208a9f5ac5a6aa"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:45:01.777597888",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s207/bad_source_binding/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,47f5c78863ca17a804f62d7d8d9e8f40"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:58:56.176598399",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s207/bad_numeric/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,f7f5f8d1bc1670e7b9208a9f5ac5a6aa"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:45:01.777597888",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s207/bad_numeric/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,47f5c78863ca17a804f62d7d8d9e8f40"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:58:56.176598399",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s207/bad_shape/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,f7f5f8d1bc1670e7b9208a9f5ac5a6aa"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:45:01.777597888",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f1-s207/bad_shape/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,47f5c78863ca17a804f62d7d8d9e8f40"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:58:56.176598399",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s208/pointwise_double/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b4533a758170a4a6258b44d5e808b2af"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:45:26.613260755",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s208/pointwise_double/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,b4533a758170a4a6258b44d5e808b2af"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:59:11.266389447",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s208/pointwise_single/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b4533a758170a4a6258b44d5e808b2af"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:45:26.613260755",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s208/pointwise_single/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,7a810ea21c9f8925546309dbe4ad15e9"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:59:28.258499834",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s208/fft_double/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b4533a758170a4a6258b44d5e808b2af"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:45:26.613260755",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s208/fft_double/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,737477066bf6cd5d2c22729737013b9b"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:59:57.629709849",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s208/fft_single/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b4533a758170a4a6258b44d5e808b2af"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:45:26.613260755",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s208/fft_single/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,599a85303e6e693281da9b093f9901ee"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:00:54.678547901",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s208/bad_parameters/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b4533a758170a4a6258b44d5e808b2af"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:45:26.613260755",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s208/bad_parameters/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,599a85303e6e693281da9b093f9901ee"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:00:54.678547901",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s208/bad_source_binding/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b4533a758170a4a6258b44d5e808b2af"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:45:26.613260755",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s208/bad_source_binding/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,599a85303e6e693281da9b093f9901ee"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:00:54.678547901",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s208/bad_numeric/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b4533a758170a4a6258b44d5e808b2af"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:45:26.613260755",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s208/bad_numeric/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,599a85303e6e693281da9b093f9901ee"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:00:54.678547901",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s208/bad_shape/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b4533a758170a4a6258b44d5e808b2af"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:45:26.613260755",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s208/bad_shape/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,599a85303e6e693281da9b093f9901ee"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:00:54.678547901",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s209/pointwise_double/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,66ceab8d2dda9a2b26c402cf30ccf532"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:45:48.68038161",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s209/pointwise_double/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,66ceab8d2dda9a2b26c402cf30ccf532"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:01:06.643170474",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s209/pointwise_single/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,66ceab8d2dda9a2b26c402cf30ccf532"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:45:48.68038161",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s209/pointwise_single/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,1e067653f5209bbcb35e9b300fa01501"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:01:19.038728691",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s209/fft_double/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,66ceab8d2dda9a2b26c402cf30ccf532"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:45:48.68038161",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s209/fft_double/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,cd4bc4471fda6e415016c3e403c6bd91"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:01:31.808172058",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s209/fft_single/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,66ceab8d2dda9a2b26c402cf30ccf532"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:45:48.68038161",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s209/fft_single/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,4696513feda64efd8546ba1c7847cbeb"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:01:44.613166395",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s209/bad_parameters/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,66ceab8d2dda9a2b26c402cf30ccf532"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:45:48.68038161",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s209/bad_parameters/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,4696513feda64efd8546ba1c7847cbeb"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:01:44.613166395",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s209/bad_source_binding/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,66ceab8d2dda9a2b26c402cf30ccf532"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:45:48.68038161",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s209/bad_source_binding/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,4696513feda64efd8546ba1c7847cbeb"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:01:44.613166395",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s209/bad_numeric/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,66ceab8d2dda9a2b26c402cf30ccf532"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:45:48.68038161",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s209/bad_numeric/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,4696513feda64efd8546ba1c7847cbeb"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:01:44.613166395",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s209/bad_shape/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,66ceab8d2dda9a2b26c402cf30ccf532"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:45:48.68038161",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f8-s209/bad_shape/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,4696513feda64efd8546ba1c7847cbeb"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:01:44.613166395",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s210/pointwise_double/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b5de9a61283afbe7379fc4b0f00a133d"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:46:05.745064915",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s210/pointwise_double/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,b5de9a61283afbe7379fc4b0f00a133d"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:01:56.967547193",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s210/pointwise_single/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b5de9a61283afbe7379fc4b0f00a133d"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:46:05.745064915",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s210/pointwise_single/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,7600e7333dfdca5933072c0205f7d018"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:02:09.239137324",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s210/fft_double/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b5de9a61283afbe7379fc4b0f00a133d"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:46:05.745064915",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s210/fft_double/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,b78b4a8f4a29c6b99bfebc23db96b5e0"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:02:25.040989118",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s210/fft_single/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b5de9a61283afbe7379fc4b0f00a133d"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:46:05.745064915",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s210/fft_single/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,b89fd24b3df62fa491eb42599fc6f034"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:02:56.053477692",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s210/bad_parameters/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b5de9a61283afbe7379fc4b0f00a133d"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:46:05.745064915",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s210/bad_parameters/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,b89fd24b3df62fa491eb42599fc6f034"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:02:56.053477692",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s210/bad_source_binding/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b5de9a61283afbe7379fc4b0f00a133d"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:46:05.745064915",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s210/bad_source_binding/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,b89fd24b3df62fa491eb42599fc6f034"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:02:56.053477692",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s210/bad_numeric/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b5de9a61283afbe7379fc4b0f00a133d"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:46:05.745064915",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s210/bad_numeric/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,b89fd24b3df62fa491eb42599fc6f034"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:02:56.053477692",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s210/bad_shape/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,b5de9a61283afbe7379fc4b0f00a133d"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:46:05.745064915",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s210/bad_shape/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,b89fd24b3df62fa491eb42599fc6f034"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:02:56.053477692",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s211/pointwise_double/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,fd94ab30a5bd2036f36561ee3f58bd0b"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:46:29.312118196",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s211/pointwise_double/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,fd94ab30a5bd2036f36561ee3f58bd0b"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:03:26.031714668",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s211/pointwise_single/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,fd94ab30a5bd2036f36561ee3f58bd0b"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:46:29.312118196",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s211/pointwise_single/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,72623bd60d0e42cce8f59f174faa0618"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:04:14.452329737",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s211/fft_double/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,fd94ab30a5bd2036f36561ee3f58bd0b"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:46:29.312118196",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s211/fft_double/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,09e3b1e18ebdc24b3872963427be7970"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:05:19.406755315",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s211/fft_single/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,fd94ab30a5bd2036f36561ee3f58bd0b"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:46:29.312118196",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s211/fft_single/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,95d2f8b7ea39d4071851c2f07cad99ae"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:06:25.125822268",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s211/bad_parameters/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,fd94ab30a5bd2036f36561ee3f58bd0b"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:46:29.312118196",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s211/bad_parameters/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,95d2f8b7ea39d4071851c2f07cad99ae"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:06:25.125822268",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s211/bad_source_binding/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,fd94ab30a5bd2036f36561ee3f58bd0b"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:46:29.312118196",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s211/bad_source_binding/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,95d2f8b7ea39d4071851c2f07cad99ae"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:06:25.125822268",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s211/bad_numeric/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,fd94ab30a5bd2036f36561ee3f58bd0b"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:46:29.312118196",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s211/bad_numeric/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,95d2f8b7ea39d4071851c2f07cad99ae"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:06:25.125822268",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s211/bad_shape/snapshot/native": {
+        "content": [
+            [
+                "filtered.npy:md5,fd94ab30a5bd2036f36561ee3f58bd0b"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:46:29.312118196",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "lowpass/evaluate/n2048-f32-s211/bad_shape/snapshot/configuration": {
+        "content": [
+            [
+                "filtered.npy:md5,95d2f8b7ea39d4071851c2f07cad99ae"
+            ]
+        ],
+        "timestamp": "2026-11-10T18:06:25.125822268",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "DRR018436/omitted_pair/snapshot/native": {
+        "content": [
+            [
+                "DRR018436.trimmed.1P.fq:md5,bf8762bd9325ae1dc10630567d3e33c1",
+                "DRR018436.trimmed.1U.fq:md5,f35556ebffa52d9de8c092a1b1c50e2f",
+                "DRR018436.trimmed.2P.fq:md5,b289e8432d0a29375ba96df9075ef19d",
+                "DRR018436.trimmed.2U.fq:md5,b677971440e66f0eb77a12555977db66",
+                "DRR018436_1_fastqc.html:md5,9cd2b1a5948062a1345cff6462385638",
+                "DRR018436_2_fastqc.html:md5,1011ff4ccf67d3c826859a6959d11d30"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:40:15.042549523",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "DRR018436/omitted_pair/snapshot/configuration": {
+        "content": [
+            [
+                "DRR018436.trimmed.1P.fq:md5,bf8762bd9325ae1dc10630567d3e33c1",
+                "DRR018436.trimmed.1U.fq:md5,f35556ebffa52d9de8c092a1b1c50e2f",
+                "DRR018436.trimmed.2P.fq:md5,b289e8432d0a29375ba96df9075ef19d",
+                "DRR018436.trimmed.2U.fq:md5,b677971440e66f0eb77a12555977db66",
+                "DRR018436_1_fastqc.html:md5,9cd2b1a5948062a1345cff6462385638",
+                "DRR018436_2_fastqc.html:md5,1011ff4ccf67d3c826859a6959d11d30"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:49:17.134563296",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "DRR018436/missing_invocation/snapshot/native": {
+        "content": [
+            [
+                "DRR018436.trimmed.1P.fq:md5,bf8762bd9325ae1dc10630567d3e33c1",
+                "DRR018436.trimmed.1U.fq:md5,f35556ebffa52d9de8c092a1b1c50e2f",
+                "DRR018436.trimmed.2P.fq:md5,b289e8432d0a29375ba96df9075ef19d",
+                "DRR018436.trimmed.2U.fq:md5,b677971440e66f0eb77a12555977db66",
+                "DRR018436_1_fastqc.html:md5,9cd2b1a5948062a1345cff6462385638",
+                "DRR018436_2_fastqc.html:md5,1011ff4ccf67d3c826859a6959d11d30"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:40:15.042549523",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    },
+    "DRR018436/missing_invocation/snapshot/configuration": {
+        "content": [
+            [
+                "DRR018436.trimmed.1P.fq:md5,bf8762bd9325ae1dc10630567d3e33c1",
+                "DRR018436.trimmed.1U.fq:md5,f35556ebffa52d9de8c092a1b1c50e2f",
+                "DRR018436.trimmed.2P.fq:md5,b289e8432d0a29375ba96df9075ef19d",
+                "DRR018436.trimmed.2U.fq:md5,b677971440e66f0eb77a12555977db66",
+                "DRR018436_1_fastqc.html:md5,9cd2b1a5948062a1345cff6462385638",
+                "DRR018436_2_fastqc.html:md5,1011ff4ccf67d3c826859a6959d11d30"
+            ]
+        ],
+        "timestamp": "2026-11-10T17:49:17.134563296",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.2"
+        }
+    }
+}

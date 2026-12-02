@@ -1,0 +1,1422 @@
+[
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n2048-w256-f1-s2000/fft_single",
+    "control": "clean",
+    "expected": "accept",
+    "independent": {
+      "id": "evaluate/lowpass/n2048-w256-f1-s2000/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n2048-w256-f1-s2000",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "satisfied"
+      },
+      "decision": "accept",
+      "details": {
+        "maximum_residual": 1.0119107396455718e-07,
+        "allowed_residual": 1.2119240974079309e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "accept",
+    "file_verdict": "accept",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": true,
+      "shape": "fft",
+      "numeric": "loose"
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n2048-w256-f1-s2000/fft_single",
+    "control": "within_tolerance",
+    "expected": "accept",
+    "independent": {
+      "id": "evaluate/lowpass/n2048-w256-f1-s2000/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n2048-w256-f1-s2000",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "satisfied"
+      },
+      "decision": "accept",
+      "details": {
+        "maximum_residual": 2.4271031890954475e-06,
+        "allowed_residual": 1.2119240974079309e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "accept",
+    "file_verdict": "accept",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": true,
+      "shape": "fft",
+      "numeric": "loose"
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n2048-w256-f1-s2000/fft_single",
+    "control": "wrong_value",
+    "expected": "reject",
+    "independent": {
+      "id": "evaluate/lowpass/n2048-w256-f1-s2000/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n2048-w256-f1-s2000",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "violated"
+      },
+      "decision": "reject",
+      "details": {
+        "maximum_residual": 0.012119231822160348,
+        "allowed_residual": 1.2119240974079309e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "reject",
+    "file_verdict": "reject",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": true,
+      "shape": "fft",
+      "numeric": "bad"
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n2048-w256-f1-s2000/fft_single",
+    "control": "wrong_padding",
+    "expected": "reject",
+    "independent": {
+      "id": "evaluate/lowpass/n2048-w256-f1-s2000/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n2048-w256-f1-s2000",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "violated"
+      },
+      "decision": "reject",
+      "details": {
+        "maximum_residual": 0.012119241058826447,
+        "allowed_residual": 1.2119240974079309e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "reject",
+    "file_verdict": "reject",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": true,
+      "shape": "fft",
+      "numeric": "bad"
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n2048-w256-f1-s2000/fft_single",
+    "control": "wrong_invocation",
+    "expected": "reject",
+    "independent": {
+      "id": "evaluate/lowpass/n2048-w256-f1-s2000/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n2048-w256-f1-s2000",
+      "clauses": {
+        "request_binding": "violated",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "satisfied"
+      },
+      "decision": "reject",
+      "details": {
+        "maximum_residual": 1.0119107396455718e-07,
+        "allowed_residual": 1.2119240974079309e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "reject",
+    "file_verdict": "reject",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "invalid",
+        "invalid"
+      ]
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n2048-w256-f1-s2000/fft_single",
+    "control": "source_drift",
+    "expected": "reject",
+    "independent": {
+      "id": "evaluate/lowpass/n2048-w256-f1-s2000/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n2048-w256-f1-s2000",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "violated",
+        "structure": "satisfied",
+        "numerical_tolerance": "violated"
+      },
+      "decision": "reject",
+      "details": {
+        "maximum_residual": 0.030000037104663813,
+        "allowed_residual": 1.2320816240794036e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "reject",
+    "file_verdict": "reject",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": false
+    },
+    "numeric_before_inputs": "live_source_mismatch"
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n2048-w256-f32-s2010/fft_single",
+    "control": "clean",
+    "expected": "accept",
+    "independent": {
+      "id": "evaluate/lowpass/n2048-w256-f32-s2010/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n2048-w256-f32-s2010",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "satisfied"
+      },
+      "decision": "accept",
+      "details": {
+        "maximum_residual": 1.0252132076615794e-07,
+        "allowed_residual": 1.1837819470294731e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "accept",
+    "file_verdict": "accept",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": true,
+      "shape": "fft",
+      "numeric": "loose"
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n2048-w256-f32-s2010/fft_single",
+    "control": "within_tolerance",
+    "expected": "accept",
+    "independent": {
+      "id": "evaluate/lowpass/n2048-w256-f32-s2010/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n2048-w256-f32-s2010",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "satisfied"
+      },
+      "decision": "accept",
+      "details": {
+        "maximum_residual": 2.377188596414115e-06,
+        "allowed_residual": 1.1837819470294731e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "accept",
+    "file_verdict": "accept",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": true,
+      "shape": "fft",
+      "numeric": "loose"
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n2048-w256-f32-s2010/fft_single",
+    "control": "wrong_value",
+    "expected": "reject",
+    "independent": {
+      "id": "evaluate/lowpass/n2048-w256-f32-s2010/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n2048-w256-f32-s2010",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "violated"
+      },
+      "decision": "reject",
+      "details": {
+        "maximum_residual": 0.011837825632486032,
+        "allowed_residual": 1.1837819470294731e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "reject",
+    "file_verdict": "reject",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": true,
+      "shape": "fft",
+      "numeric": "bad"
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n2048-w256-f32-s2010/fft_single",
+    "control": "wrong_padding",
+    "expected": "reject",
+    "independent": {
+      "id": "evaluate/lowpass/n2048-w256-f32-s2010/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n2048-w256-f32-s2010",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "violated"
+      },
+      "decision": "reject",
+      "details": {
+        "maximum_residual": 0.011837819591164589,
+        "allowed_residual": 1.1837819470294731e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "reject",
+    "file_verdict": "reject",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": true,
+      "shape": "fft",
+      "numeric": "bad"
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n2048-w256-f32-s2010/fft_single",
+    "control": "wrong_invocation",
+    "expected": "reject",
+    "independent": {
+      "id": "evaluate/lowpass/n2048-w256-f32-s2010/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n2048-w256-f32-s2010",
+      "clauses": {
+        "request_binding": "violated",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "satisfied"
+      },
+      "decision": "reject",
+      "details": {
+        "maximum_residual": 1.0252132076615794e-07,
+        "allowed_residual": 1.1837819470294731e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "reject",
+    "file_verdict": "reject",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "invalid",
+        "invalid"
+      ]
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n2048-w256-f32-s2010/fft_single",
+    "control": "source_drift",
+    "expected": "reject",
+    "independent": {
+      "id": "evaluate/lowpass/n2048-w256-f32-s2010/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n2048-w256-f32-s2010",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "violated",
+        "structure": "satisfied",
+        "numerical_tolerance": "violated"
+      },
+      "decision": "reject",
+      "details": {
+        "maximum_residual": 0.030000031220469348,
+        "allowed_residual": 1.2036260564040845e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "reject",
+    "file_verdict": "reject",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": false
+    },
+    "numeric_before_inputs": "live_source_mismatch"
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n32768-w4096-f1-s2020/fft_single",
+    "control": "clean",
+    "expected": "accept",
+    "independent": {
+      "id": "evaluate/lowpass/n32768-w4096-f1-s2020/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n32768-w4096-f1-s2020",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "satisfied"
+      },
+      "decision": "accept",
+      "details": {
+        "maximum_residual": 1.3868100667835392e-07,
+        "allowed_residual": 1.1588217458072994e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "accept",
+    "file_verdict": "accept",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": true,
+      "shape": "fft",
+      "numeric": "loose"
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n32768-w4096-f1-s2020/fft_single",
+    "control": "within_tolerance",
+    "expected": "accept",
+    "independent": {
+      "id": "evaluate/lowpass/n32768-w4096-f1-s2020/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n32768-w4096-f1-s2020",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "satisfied"
+      },
+      "decision": "accept",
+      "details": {
+        "maximum_residual": 2.300251343845261e-06,
+        "allowed_residual": 1.1588217458072994e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "accept",
+    "file_verdict": "accept",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": true,
+      "shape": "fft",
+      "numeric": "loose"
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n32768-w4096-f1-s2020/fft_single",
+    "control": "wrong_value",
+    "expected": "reject",
+    "independent": {
+      "id": "evaluate/lowpass/n32768-w4096-f1-s2020/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n32768-w4096-f1-s2020",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "violated"
+      },
+      "decision": "reject",
+      "details": {
+        "maximum_residual": 0.0115881914981395,
+        "allowed_residual": 1.1588217458072994e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "reject",
+    "file_verdict": "reject",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": true,
+      "shape": "fft",
+      "numeric": "bad"
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n32768-w4096-f1-s2020/fft_single",
+    "control": "wrong_padding",
+    "expected": "reject",
+    "independent": {
+      "id": "evaluate/lowpass/n32768-w4096-f1-s2020/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n32768-w4096-f1-s2020",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "violated"
+      },
+      "decision": "reject",
+      "details": {
+        "maximum_residual": 0.011588217690587044,
+        "allowed_residual": 1.1588217458072994e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "reject",
+    "file_verdict": "reject",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": true,
+      "shape": "fft",
+      "numeric": "bad"
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n32768-w4096-f1-s2020/fft_single",
+    "control": "wrong_invocation",
+    "expected": "reject",
+    "independent": {
+      "id": "evaluate/lowpass/n32768-w4096-f1-s2020/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n32768-w4096-f1-s2020",
+      "clauses": {
+        "request_binding": "violated",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "satisfied"
+      },
+      "decision": "reject",
+      "details": {
+        "maximum_residual": 1.3868100667835392e-07,
+        "allowed_residual": 1.1588217458072994e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "reject",
+    "file_verdict": "reject",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "invalid",
+        "invalid"
+      ]
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n32768-w4096-f1-s2020/fft_single",
+    "control": "source_drift",
+    "expected": "reject",
+    "independent": {
+      "id": "evaluate/lowpass/n32768-w4096-f1-s2020/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n32768-w4096-f1-s2020",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "violated",
+        "structure": "satisfied",
+        "numerical_tolerance": "violated"
+      },
+      "decision": "reject",
+      "details": {
+        "maximum_residual": 0.029999940471248987,
+        "allowed_residual": 1.1588217458072994e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "reject",
+    "file_verdict": "reject",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": false
+    },
+    "numeric_before_inputs": "live_source_mismatch"
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n32768-w4096-f32-s2030/fft_single",
+    "control": "clean",
+    "expected": "accept",
+    "independent": {
+      "id": "evaluate/lowpass/n32768-w4096-f32-s2030/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n32768-w4096-f32-s2030",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "satisfied"
+      },
+      "decision": "accept",
+      "details": {
+        "maximum_residual": 1.3499465056909798e-07,
+        "allowed_residual": 1.2264568091157427e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "accept",
+    "file_verdict": "accept",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": true,
+      "shape": "fft",
+      "numeric": "loose"
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n32768-w4096-f32-s2030/fft_single",
+    "control": "within_tolerance",
+    "expected": "accept",
+    "independent": {
+      "id": "evaluate/lowpass/n32768-w4096-f32-s2030/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n32768-w4096-f32-s2030",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "satisfied"
+      },
+      "decision": "accept",
+      "details": {
+        "maximum_residual": 2.4127616006230923e-06,
+        "allowed_residual": 1.2264568091157427e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "accept",
+    "file_verdict": "accept",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": true,
+      "shape": "fft",
+      "numeric": "loose"
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n32768-w4096-f32-s2030/fft_single",
+    "control": "wrong_value",
+    "expected": "reject",
+    "independent": {
+      "id": "evaluate/lowpass/n32768-w4096-f32-s2030/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n32768-w4096-f32-s2030",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "violated"
+      },
+      "decision": "reject",
+      "details": {
+        "maximum_residual": 0.012264518703373084,
+        "allowed_residual": 1.2264568091157427e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "reject",
+    "file_verdict": "reject",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": true,
+      "shape": "fft",
+      "numeric": "bad"
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n32768-w4096-f32-s2030/fft_single",
+    "control": "wrong_padding",
+    "expected": "reject",
+    "independent": {
+      "id": "evaluate/lowpass/n32768-w4096-f32-s2030/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n32768-w4096-f32-s2030",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "violated"
+      },
+      "decision": "reject",
+      "details": {
+        "maximum_residual": 0.012264568358659744,
+        "allowed_residual": 1.2264568091157427e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "reject",
+    "file_verdict": "reject",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": true,
+      "shape": "fft",
+      "numeric": "bad"
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n32768-w4096-f32-s2030/fft_single",
+    "control": "wrong_invocation",
+    "expected": "reject",
+    "independent": {
+      "id": "evaluate/lowpass/n32768-w4096-f32-s2030/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n32768-w4096-f32-s2030",
+      "clauses": {
+        "request_binding": "violated",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "satisfied"
+      },
+      "decision": "reject",
+      "details": {
+        "maximum_residual": 1.3499465056909798e-07,
+        "allowed_residual": 1.2264568091157427e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "reject",
+    "file_verdict": "reject",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "invalid",
+        "invalid"
+      ]
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n32768-w4096-f32-s2030/fft_single",
+    "control": "source_drift",
+    "expected": "reject",
+    "independent": {
+      "id": "evaluate/lowpass/n32768-w4096-f32-s2030/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n32768-w4096-f32-s2030",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "violated",
+        "structure": "satisfied",
+        "numerical_tolerance": "violated"
+      },
+      "decision": "reject",
+      "details": {
+        "maximum_residual": 0.030000031776191927,
+        "allowed_residual": 1.2463118770283526e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "reject",
+    "file_verdict": "reject",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": false
+    },
+    "numeric_before_inputs": "live_source_mismatch"
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n131072-w16384-f1-s2040/fft_single",
+    "control": "clean",
+    "expected": "accept",
+    "independent": {
+      "id": "evaluate/lowpass/n131072-w16384-f1-s2040/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n131072-w16384-f1-s2040",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "satisfied"
+      },
+      "decision": "accept",
+      "details": {
+        "maximum_residual": 1.6106202704868622e-07,
+        "allowed_residual": 1.1900795842980638e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "accept",
+    "file_verdict": "accept",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": true,
+      "shape": "fft",
+      "numeric": "loose"
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n131072-w16384-f1-s2040/fft_single",
+    "control": "within_tolerance",
+    "expected": "accept",
+    "independent": {
+      "id": "evaluate/lowpass/n131072-w16384-f1-s2040/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n131072-w16384-f1-s2040",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "satisfied"
+      },
+      "decision": "accept",
+      "details": {
+        "maximum_residual": 2.377933660979714e-06,
+        "allowed_residual": 1.1900795842980638e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "accept",
+    "file_verdict": "accept",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": true,
+      "shape": "fft",
+      "numeric": "loose"
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n131072-w16384-f1-s2040/fft_single",
+    "control": "wrong_value",
+    "expected": "reject",
+    "independent": {
+      "id": "evaluate/lowpass/n131072-w16384-f1-s2040/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n131072-w16384-f1-s2040",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "violated"
+      },
+      "decision": "reject",
+      "details": {
+        "maximum_residual": 0.011900776333014007,
+        "allowed_residual": 1.1900795842980638e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "reject",
+    "file_verdict": "reject",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": true,
+      "shape": "fft",
+      "numeric": "bad"
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n131072-w16384-f1-s2040/fft_single",
+    "control": "wrong_padding",
+    "expected": "reject",
+    "independent": {
+      "id": "evaluate/lowpass/n131072-w16384-f1-s2040/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n131072-w16384-f1-s2040",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "violated"
+      },
+      "decision": "reject",
+      "details": {
+        "maximum_residual": 0.011900795623660088,
+        "allowed_residual": 1.1900795842980638e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "reject",
+    "file_verdict": "reject",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": true,
+      "shape": "fft",
+      "numeric": "bad"
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n131072-w16384-f1-s2040/fft_single",
+    "control": "wrong_invocation",
+    "expected": "reject",
+    "independent": {
+      "id": "evaluate/lowpass/n131072-w16384-f1-s2040/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n131072-w16384-f1-s2040",
+      "clauses": {
+        "request_binding": "violated",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "satisfied"
+      },
+      "decision": "reject",
+      "details": {
+        "maximum_residual": 1.6106202704868622e-07,
+        "allowed_residual": 1.1900795842980638e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "reject",
+    "file_verdict": "reject",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "invalid",
+        "invalid"
+      ]
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n131072-w16384-f1-s2040/fft_single",
+    "control": "source_drift",
+    "expected": "reject",
+    "independent": {
+      "id": "evaluate/lowpass/n131072-w16384-f1-s2040/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n131072-w16384-f1-s2040",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "violated",
+        "structure": "satisfied",
+        "numerical_tolerance": "violated"
+      },
+      "decision": "reject",
+      "details": {
+        "maximum_residual": 0.030000015527422152,
+        "allowed_residual": 1.1900795842980638e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "reject",
+    "file_verdict": "reject",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": false
+    },
+    "numeric_before_inputs": "live_source_mismatch"
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n131072-w16384-f32-s2050/fft_single",
+    "control": "clean",
+    "expected": "accept",
+    "independent": {
+      "id": "evaluate/lowpass/n131072-w16384-f32-s2050/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n131072-w16384-f32-s2050",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "satisfied"
+      },
+      "decision": "accept",
+      "details": {
+        "maximum_residual": 1.5569198108522642e-07,
+        "allowed_residual": 1.184174560210064e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "accept",
+    "file_verdict": "accept",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": true,
+      "shape": "fft",
+      "numeric": "loose"
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n131072-w16384-f32-s2050/fft_single",
+    "control": "within_tolerance",
+    "expected": "accept",
+    "independent": {
+      "id": "evaluate/lowpass/n131072-w16384-f32-s2050/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n131072-w16384-f32-s2050",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "satisfied"
+      },
+      "decision": "accept",
+      "details": {
+        "maximum_residual": 2.348878765212614e-06,
+        "allowed_residual": 1.184174560210064e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "accept",
+    "file_verdict": "accept",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": true,
+      "shape": "fft",
+      "numeric": "loose"
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n131072-w16384-f32-s2050/fft_single",
+    "control": "wrong_value",
+    "expected": "reject",
+    "independent": {
+      "id": "evaluate/lowpass/n131072-w16384-f32-s2050/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n131072-w16384-f32-s2050",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "violated"
+      },
+      "decision": "reject",
+      "details": {
+        "maximum_residual": 0.011841768482112991,
+        "allowed_residual": 1.184174560210064e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "reject",
+    "file_verdict": "reject",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": true,
+      "shape": "fft",
+      "numeric": "bad"
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n131072-w16384-f32-s2050/fft_single",
+    "control": "wrong_padding",
+    "expected": "reject",
+    "independent": {
+      "id": "evaluate/lowpass/n131072-w16384-f32-s2050/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n131072-w16384-f32-s2050",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "violated"
+      },
+      "decision": "reject",
+      "details": {
+        "maximum_residual": 0.011841746047139168,
+        "allowed_residual": 1.184174560210064e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "reject",
+    "file_verdict": "reject",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": true,
+      "shape": "fft",
+      "numeric": "bad"
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n131072-w16384-f32-s2050/fft_single",
+    "control": "wrong_invocation",
+    "expected": "reject",
+    "independent": {
+      "id": "evaluate/lowpass/n131072-w16384-f32-s2050/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n131072-w16384-f32-s2050",
+      "clauses": {
+        "request_binding": "violated",
+        "input_identity": "satisfied",
+        "structure": "satisfied",
+        "numerical_tolerance": "satisfied"
+      },
+      "decision": "reject",
+      "details": {
+        "maximum_residual": 1.5569198108522642e-07,
+        "allowed_residual": 1.184174560210064e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "reject",
+    "file_verdict": "reject",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "invalid",
+        "invalid"
+      ]
+    }
+  },
+  {
+    "kind": "candidate",
+    "case_id": "evaluate/lowpass/n131072-w16384-f32-s2050/fft_single",
+    "control": "source_drift",
+    "expected": "reject",
+    "independent": {
+      "id": "evaluate/lowpass/n131072-w16384-f32-s2050/fft_single",
+      "family": "lowpass",
+      "variant": "fft_single",
+      "entity": "lowpass/n131072-w16384-f32-s2050",
+      "clauses": {
+        "request_binding": "satisfied",
+        "input_identity": "violated",
+        "structure": "satisfied",
+        "numerical_tolerance": "violated"
+      },
+      "decision": "reject",
+      "details": {
+        "maximum_residual": 0.030000024800091674,
+        "allowed_residual": 1.2040296684195056e-05
+      },
+      "errors": {},
+      "certificate_mechanism": "not applicable"
+    },
+    "direct_verdict": "reject",
+    "file_verdict": "reject",
+    "evidence_outcomes": {
+      "metadata": "loaded",
+      "sources": "loaded",
+      "outputs": "loaded",
+      "configuration": [
+        "fft",
+        "single"
+      ],
+      "inputs": false
+    },
+    "numeric_before_inputs": "live_source_mismatch"
+  },
+  {
+    "kind": "reference",
+    "case_id": "evaluate/lowpass/n2048-w256-f1-s2000/fft_single",
+    "control": "missing_array",
+    "reason": "FileNotFoundError",
+    "fallback": "native",
+    "full_native_array_equal": true
+  },
+  {
+    "kind": "reference",
+    "case_id": "evaluate/lowpass/n2048-w256-f1-s2000/fft_single",
+    "control": "changed_array",
+    "reason": "reference_digest_mismatch",
+    "fallback": "native",
+    "full_native_array_equal": true
+  },
+  {
+    "kind": "reference",
+    "case_id": "evaluate/lowpass/n2048-w256-f1-s2000/fft_single",
+    "control": "changed_manifest",
+    "reason": "untrusted_manifest",
+    "fallback": "native",
+    "full_native_array_equal": true
+  },
+  {
+    "kind": "reference",
+    "case_id": "evaluate/lowpass/n2048-w256-f1-s2000/fft_single",
+    "control": "swapped_request",
+    "reason": "request_mismatch",
+    "fallback": "native",
+    "full_native_array_equal": true
+  },
+  {
+    "kind": "reference",
+    "case_id": "evaluate/lowpass/n2048-w256-f1-s2000/fft_single",
+    "control": "implementation_drift",
+    "reason": "implementation_mismatch",
+    "fallback": "native",
+    "full_native_array_equal": true
+  }
+]

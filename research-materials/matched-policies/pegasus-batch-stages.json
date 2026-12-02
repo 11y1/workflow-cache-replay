@@ -1,0 +1,290 @@
+[
+  {
+    "batch": "r0_adaptive",
+    "strategy": "adaptive",
+    "complete_s": 55.13662629600003,
+    "preparation_s": 0.02161094300026889,
+    "integrity_s": 1.0657960620001177,
+    "planning_s": 3.313438958000006,
+    "execution_s": 50.73578033299964,
+    "job_groups_s": {
+      "directory": 2.063,
+      "registration": 8.134,
+      "stage_in": 4.974,
+      "stage_out": 25.484,
+      "compute": 5.211
+    },
+    "job_counts": {
+      "directory": 1,
+      "registration": 10,
+      "stage_in": 2,
+      "stage_out": 12,
+      "compute": 12
+    },
+    "launcher_and_postscript_s": 4.869780332999639
+  },
+  {
+    "batch": "r0_contract",
+    "strategy": "contract",
+    "complete_s": 53.26859233199957,
+    "preparation_s": 0.019186906999493658,
+    "integrity_s": 1.0256814909998866,
+    "planning_s": 3.1658613419995163,
+    "execution_s": 49.057862592000674,
+    "job_groups_s": {
+      "directory": 2.062,
+      "registration": 8.336,
+      "stage_in": 4.843999999999999,
+      "stage_out": 25.679000000000002,
+      "compute": 4.841000000000001
+    },
+    "job_counts": {
+      "directory": 1,
+      "registration": 10,
+      "stage_in": 2,
+      "stage_out": 12,
+      "compute": 12
+    },
+    "launcher_and_postscript_s": 3.295862592000674
+  },
+  {
+    "batch": "r0_native",
+    "strategy": "native",
+    "complete_s": 35.48486290399978,
+    "preparation_s": 0.03707526099969982,
+    "integrity_s": 0.9245119369998065,
+    "planning_s": 3.3507874130000346,
+    "execution_s": 31.172488293000242,
+    "job_groups_s": {
+      "directory": 2.062,
+      "registration": 1.832,
+      "stage_in": 4.797,
+      "stage_out": 8.389000000000001,
+      "compute": 9.437000000000001
+    },
+    "job_counts": {
+      "directory": 1,
+      "registration": 2,
+      "stage_in": 2,
+      "stage_out": 4,
+      "compute": 24
+    },
+    "launcher_and_postscript_s": 4.655488293000239
+  },
+  {
+    "batch": "r0_resume",
+    "strategy": "resume",
+    "complete_s": 53.52023387799909,
+    "preparation_s": 0.07883126199976687,
+    "integrity_s": 0.3192193129998486,
+    "planning_s": 4.554763805999755,
+    "execution_s": 48.56741949699972,
+    "job_groups_s": {
+      "directory": 2.087,
+      "registration": 7.590999999999999,
+      "stage_in": 4.243,
+      "stage_out": 24.955,
+      "compute": 4.6659999999999995
+    },
+    "job_counts": {
+      "directory": 1,
+      "registration": 10,
+      "stage_in": 2,
+      "stage_out": 12,
+      "compute": 12
+    },
+    "launcher_and_postscript_s": 5.025419496999724
+  },
+  {
+    "batch": "r1_adaptive",
+    "strategy": "adaptive",
+    "complete_s": 58.16109399200013,
+    "preparation_s": 0.0562259289999929,
+    "integrity_s": 1.0995458879997386,
+    "planning_s": 3.670858382000006,
+    "execution_s": 53.334463793000396,
+    "job_groups_s": {
+      "directory": 2.063,
+      "registration": 9.0,
+      "stage_in": 5.1579999999999995,
+      "stage_out": 25.637999999999998,
+      "compute": 6.307000000000001
+    },
+    "job_counts": {
+      "directory": 1,
+      "registration": 10,
+      "stage_in": 2,
+      "stage_out": 12,
+      "compute": 12
+    },
+    "launcher_and_postscript_s": 5.168463793000399
+  },
+  {
+    "batch": "r1_contract",
+    "strategy": "contract",
+    "complete_s": 55.714195162999204,
+    "preparation_s": 0.05006796399993618,
+    "integrity_s": 1.0701518160003616,
+    "planning_s": 3.7363130799994906,
+    "execution_s": 50.857662302999415,
+    "job_groups_s": {
+      "directory": 2.063,
+      "registration": 7.964,
+      "stage_in": 4.929,
+      "stage_out": 25.743,
+      "compute": 5.075
+    },
+    "job_counts": {
+      "directory": 1,
+      "registration": 10,
+      "stage_in": 2,
+      "stage_out": 12,
+      "compute": 12
+    },
+    "launcher_and_postscript_s": 5.083662302999414
+  },
+  {
+    "batch": "r1_native",
+    "strategy": "native",
+    "complete_s": 35.13332695000008,
+    "preparation_s": 0.018662500000573345,
+    "integrity_s": 1.1221310649998486,
+    "planning_s": 2.935062024999752,
+    "execution_s": 31.05747135999991,
+    "job_groups_s": {
+      "directory": 2.066,
+      "registration": 1.7570000000000001,
+      "stage_in": 4.800000000000001,
+      "stage_out": 8.352,
+      "compute": 9.389000000000001
+    },
+    "job_counts": {
+      "directory": 1,
+      "registration": 2,
+      "stage_in": 2,
+      "stage_out": 4,
+      "compute": 24
+    },
+    "launcher_and_postscript_s": 4.693471359999908
+  },
+  {
+    "batch": "r1_resume",
+    "strategy": "resume",
+    "complete_s": 52.65378667599816,
+    "preparation_s": 0.019094830999165424,
+    "integrity_s": 0.21333527199931268,
+    "planning_s": 3.098791395999797,
+    "execution_s": 49.32256517699989,
+    "job_groups_s": {
+      "directory": 2.061,
+      "registration": 8.244,
+      "stage_in": 4.235,
+      "stage_out": 25.756,
+      "compute": 4.857
+    },
+    "job_counts": {
+      "directory": 1,
+      "registration": 10,
+      "stage_in": 2,
+      "stage_out": 12,
+      "compute": 12
+    },
+    "launcher_and_postscript_s": 4.169565176999889
+  },
+  {
+    "batch": "r2_adaptive",
+    "strategy": "adaptive",
+    "complete_s": 55.49451252000108,
+    "preparation_s": 0.02420076100042934,
+    "integrity_s": 1.0901204570000118,
+    "planning_s": 3.4051824320004016,
+    "execution_s": 50.97500887000024,
+    "job_groups_s": {
+      "directory": 2.063,
+      "registration": 9.010000000000002,
+      "stage_in": 4.981999999999999,
+      "stage_out": 24.876999999999995,
+      "compute": 5.236
+    },
+    "job_counts": {
+      "directory": 1,
+      "registration": 10,
+      "stage_in": 2,
+      "stage_out": 12,
+      "compute": 12
+    },
+    "launcher_and_postscript_s": 4.807008870000239
+  },
+  {
+    "batch": "r2_contract",
+    "strategy": "contract",
+    "complete_s": 54.971560315000715,
+    "preparation_s": 0.0691389480007274,
+    "integrity_s": 1.0434632289998262,
+    "planning_s": 3.5186277439997866,
+    "execution_s": 50.340330394000375,
+    "job_groups_s": {
+      "directory": 2.069,
+      "registration": 7.811999999999999,
+      "stage_in": 4.885,
+      "stage_out": 24.846,
+      "compute": 5.522
+    },
+    "job_counts": {
+      "directory": 1,
+      "registration": 10,
+      "stage_in": 2,
+      "stage_out": 12,
+      "compute": 12
+    },
+    "launcher_and_postscript_s": 5.206330394000375
+  },
+  {
+    "batch": "r2_native",
+    "strategy": "native",
+    "complete_s": 35.930165097999634,
+    "preparation_s": 0.02080526200006716,
+    "integrity_s": 0.9402012649998142,
+    "planning_s": 3.8837629199997536,
+    "execution_s": 31.085395651,
+    "job_groups_s": {
+      "directory": 2.065,
+      "registration": 1.77,
+      "stage_in": 4.8149999999999995,
+      "stage_out": 8.359,
+      "compute": 9.995
+    },
+    "job_counts": {
+      "directory": 1,
+      "registration": 2,
+      "stage_in": 2,
+      "stage_out": 4,
+      "compute": 24
+    },
+    "launcher_and_postscript_s": 4.081395651000001
+  },
+  {
+    "batch": "r2_resume",
+    "strategy": "resume",
+    "complete_s": 52.2639100969991,
+    "preparation_s": 0.01913339000020642,
+    "integrity_s": 0.2247165769995263,
+    "planning_s": 3.126957458999641,
+    "execution_s": 48.893102670999724,
+    "job_groups_s": {
+      "directory": 2.06,
+      "registration": 7.63,
+      "stage_in": 4.245,
+      "stage_out": 25.547,
+      "compute": 5.695
+    },
+    "job_counts": {
+      "directory": 1,
+      "registration": 10,
+      "stage_in": 2,
+      "stage_out": 12,
+      "compute": 12
+    },
+    "launcher_and_postscript_s": 3.7161026709997245
+  }
+]

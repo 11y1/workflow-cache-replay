@@ -1,0 +1,67 @@
+{
+  "sapporo_public": {
+    "doi": "10.5281/zenodo.10134581",
+    "workflow_url": "https://raw.githubusercontent.com/sapporo-wes/yevis-cli/6411de7d3a823d717d61d29591f59c681e8705be/tests/CWL/wf/trimming_and_qc.cwl",
+    "workflow_type": "CWL",
+    "version": "v1.0",
+    "engine": "cwltool",
+    "inputs": [
+      "ERR034597_1.small.fq.gz",
+      "ERR034597_2.small.fq.gz"
+    ],
+    "start": "2023-07-25T14:53:41",
+    "end": "2023-07-25T14:54:07",
+    "state": "COMPLETE",
+    "exit_code": 0,
+    "outputs": [
+      "ERR034597_1.small.fq.trimmed.1P.fq",
+      "ERR034597_1.small.fq.trimmed.1U.fq",
+      "ERR034597_1.small.fq.trimmed.2P.fq",
+      "ERR034597_1.small.fq.trimmed.2U.fq",
+      "ERR034597_1.small_fastqc.html",
+      "ERR034597_2.small_fastqc.html"
+    ]
+  },
+  "galaxy_public": {
+    "doi": "10.5281/zenodo.7785861",
+    "invocation": "5280bd93c2a0433a",
+    "workflow_steps": 6,
+    "request_line_count": 2,
+    "use_cached_job": false,
+    "job_records": 6,
+    "job_tools": {
+      "cat_collection": 1,
+      "head": 1,
+      "__DATA_FETCH__": 3,
+      "__MERGE_COLLECTION__": 1
+    },
+    "job_states": {
+      "ok": 6
+    }
+  },
+  "local_controlled_sequencing": {
+    "evaluation_accessions": [
+      "DRR018436",
+      "DRR018440",
+      "DRR021772",
+      "DRR021784",
+      "DRR031243",
+      "DRR031246"
+    ],
+    "intervention": "drop final paired record from 1P and 2P",
+    "case": "DRR018436/clean",
+    "archived_native_pairs": 18803,
+    "changed_pairs": 18802,
+    "native_qc_inputs": [
+      20000,
+      20000
+    ],
+    "changed_qc_inputs": [
+      20000,
+      20000
+    ],
+    "old_certificate_on_changed_bytes": false,
+    "fresh_retained_read_verdict": "accept",
+    "fresh_certificate_valid": true
+  }
+}

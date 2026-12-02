@@ -1,0 +1,3370 @@
+{
+  "cases": [
+    {
+      "id": "fit/lowpass/n2048-w256-f1-s1000/fft_single",
+      "entity": "lowpass/n2048-w256-f1-s1000",
+      "family": "lowpass",
+      "partition": "fit",
+      "profile": "lowpass/n2048-w256-f1",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 2048,
+          "window_length": 256,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 1000
+        },
+        "signal_files": [
+          "signal-000.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "e706dccb83115de04d5231588d331f1e4e7d1a901850829a0f70cdbd90b4db93",
+          "window.npy": "9209725cc769fd26137feb276e040f448f870d47774510f956b1070bebd2c050"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\fit\\lowpass\\n2048-w256-f1-s1000\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\fit\\lowpass\\n2048-w256-f1-s1000",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "fit/lowpass/n2048-w256-f1-s1000/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n2048-w256-f1-s1000",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 9.71083613521273e-08,
+          "allowed_residual": 1.1941700007975331e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "fit/lowpass/n2048-w256-f1-s1001/fft_single",
+      "entity": "lowpass/n2048-w256-f1-s1001",
+      "family": "lowpass",
+      "partition": "fit",
+      "profile": "lowpass/n2048-w256-f1",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 2048,
+          "window_length": 256,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 1001
+        },
+        "signal_files": [
+          "signal-000.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "f4050eb23b2bbe51d8bc8febe1749f413b2013572c5f4564f19b8d470880e8d6",
+          "window.npy": "9209725cc769fd26137feb276e040f448f870d47774510f956b1070bebd2c050"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\fit\\lowpass\\n2048-w256-f1-s1001\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\fit\\lowpass\\n2048-w256-f1-s1001",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "fit/lowpass/n2048-w256-f1-s1001/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n2048-w256-f1-s1001",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 9.871196338107069e-08,
+          "allowed_residual": 1.1948276111747344e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "evaluate/lowpass/n2048-w256-f1-s2000/fft_single",
+      "entity": "lowpass/n2048-w256-f1-s2000",
+      "family": "lowpass",
+      "partition": "evaluate",
+      "profile": "lowpass/n2048-w256-f1",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 2048,
+          "window_length": 256,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 2000
+        },
+        "signal_files": [
+          "signal-000.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "d12e18c8c1c3c71989ba7817b7da61e56487fd3c28aec93498f4d1f5555ceff2",
+          "window.npy": "9209725cc769fd26137feb276e040f448f870d47774510f956b1070bebd2c050"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n2048-w256-f1-s2000\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n2048-w256-f1-s2000",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "evaluate/lowpass/n2048-w256-f1-s2000/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n2048-w256-f1-s2000",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.0119107396455718e-07,
+          "allowed_residual": 1.2119240974079309e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "evaluate/lowpass/n2048-w256-f1-s2001/fft_single",
+      "entity": "lowpass/n2048-w256-f1-s2001",
+      "family": "lowpass",
+      "partition": "evaluate",
+      "profile": "lowpass/n2048-w256-f1",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 2048,
+          "window_length": 256,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 2001
+        },
+        "signal_files": [
+          "signal-000.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "d66132c67bc6a533e2d5869bf520de29031d400806244096e485b49a628bdf0e",
+          "window.npy": "9209725cc769fd26137feb276e040f448f870d47774510f956b1070bebd2c050"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n2048-w256-f1-s2001\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n2048-w256-f1-s2001",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "evaluate/lowpass/n2048-w256-f1-s2001/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n2048-w256-f1-s2001",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.1182826353817177e-07,
+          "allowed_residual": 1.196388369860362e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "evaluate/lowpass/n2048-w256-f1-s2002/fft_single",
+      "entity": "lowpass/n2048-w256-f1-s2002",
+      "family": "lowpass",
+      "partition": "evaluate",
+      "profile": "lowpass/n2048-w256-f1",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 2048,
+          "window_length": 256,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 2002
+        },
+        "signal_files": [
+          "signal-000.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "51ea7e749fdd0582e673bc36124404d0f0a447317bb2716536b68cbb7fbbd137",
+          "window.npy": "9209725cc769fd26137feb276e040f448f870d47774510f956b1070bebd2c050"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n2048-w256-f1-s2002\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n2048-w256-f1-s2002",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "evaluate/lowpass/n2048-w256-f1-s2002/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n2048-w256-f1-s2002",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.263742941404189e-07,
+          "allowed_residual": 1.2951535465390932e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "evaluate/lowpass/n2048-w256-f1-s2003/fft_single",
+      "entity": "lowpass/n2048-w256-f1-s2003",
+      "family": "lowpass",
+      "partition": "evaluate",
+      "profile": "lowpass/n2048-w256-f1",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 2048,
+          "window_length": 256,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 2003
+        },
+        "signal_files": [
+          "signal-000.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "ceeee2410e24e222d7242a14c06df9ee756e42c94260a2506d2c747ce6d2a30c",
+          "window.npy": "9209725cc769fd26137feb276e040f448f870d47774510f956b1070bebd2c050"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n2048-w256-f1-s2003\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n2048-w256-f1-s2003",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "evaluate/lowpass/n2048-w256-f1-s2003/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n2048-w256-f1-s2003",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.0226781510525029e-07,
+          "allowed_residual": 1.16830871845292e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "fit/lowpass/n2048-w256-f32-s1010/fft_single",
+      "entity": "lowpass/n2048-w256-f32-s1010",
+      "family": "lowpass",
+      "partition": "fit",
+      "profile": "lowpass/n2048-w256-f32",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 2048,
+          "window_length": 256,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 1010
+        },
+        "signal_files": [
+          "signal-000.npy",
+          "signal-001.npy",
+          "signal-002.npy",
+          "signal-003.npy",
+          "signal-004.npy",
+          "signal-005.npy",
+          "signal-006.npy",
+          "signal-007.npy",
+          "signal-008.npy",
+          "signal-009.npy",
+          "signal-010.npy",
+          "signal-011.npy",
+          "signal-012.npy",
+          "signal-013.npy",
+          "signal-014.npy",
+          "signal-015.npy",
+          "signal-016.npy",
+          "signal-017.npy",
+          "signal-018.npy",
+          "signal-019.npy",
+          "signal-020.npy",
+          "signal-021.npy",
+          "signal-022.npy",
+          "signal-023.npy",
+          "signal-024.npy",
+          "signal-025.npy",
+          "signal-026.npy",
+          "signal-027.npy",
+          "signal-028.npy",
+          "signal-029.npy",
+          "signal-030.npy",
+          "signal-031.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "5fb44063f6ff913d6a6ef802a08764b6141f8b0023a70be3bd57065290aa054a",
+          "signal-001.npy": "0944bd3ca83e29a5991f2d150219c35cbf0a5a29f027cf270ea1513c1872369d",
+          "signal-002.npy": "9dd15ec98fc0611840bc862208f7a8874f8b5e64066340faea0a2b2323f470dc",
+          "signal-003.npy": "df274571ec580ae0dbb80d14b4204d6970afa5733ddbf86b236bd2f971fdfeab",
+          "signal-004.npy": "3fcb887c2c6c2e58de7367c0c09afff9cb4b531f20a1a9827613fdd527ac115c",
+          "signal-005.npy": "40401ad9bb2f918d0acc09d7ae94b54194c7b109ee01a7a7eb0fb354425ad21c",
+          "signal-006.npy": "e54e123df344512c2bd415d67a14eab1d7e35a27d2be54a3eecafe96b13ec3f5",
+          "signal-007.npy": "b006e2fa463052397efd54635f6ce00171b968bcc110855c041be045639a3e2f",
+          "signal-008.npy": "362684802268cf12eadd38767fa77b617fcaf4e8b5479f3fb947438a2fe6f5f9",
+          "signal-009.npy": "25b1ab749d282ac70e658952f97064a1f24c394dd4788dba320401dc16075923",
+          "signal-010.npy": "2cfe79cf134b34f00dce01d73918ad842d187330a9c4eaf634402f582bf92142",
+          "signal-011.npy": "3cbb7b636d4c0c7320f2e5c2cf113a4bab833e119a8c578243faf3d712f31d00",
+          "signal-012.npy": "c764661810f68f0fba376700c7640cbaf5152bd08e229bf42ebaff31394b2435",
+          "signal-013.npy": "af5b614946df3571e02ed1516fdf0823f3d81fc68448f8d05bc9ce2d110dc4bc",
+          "signal-014.npy": "a7019bdb7b65caa15d94afb5a2a23140b22336d39d28b2a5376c2a7f4e1ec338",
+          "signal-015.npy": "a22964b8c651c72fd0eee07f997a4242d2b524630c965bf60d1291ed45b0ae10",
+          "signal-016.npy": "c6e2fde5664e4b1189bca7e4315684ea352f1ff8b87d1b514cd0f6bc9d9f897c",
+          "signal-017.npy": "470f7dd1fe3a404d6f621a14c57b043f7c42de1ba4d8cf017e95a658e521416a",
+          "signal-018.npy": "378bccd679a06c1621c687be8168dea8b2ed7f9ded4525078ce046ceea987b86",
+          "signal-019.npy": "06d05df4ac6421e54df3e96d3d25395b183cc0428ffd4f8f89a686956b6a9902",
+          "signal-020.npy": "3d3d97ee8fe17547908b003cbf0823567f6f721f8b29934f525b75cadc6c9f82",
+          "signal-021.npy": "e0794ed58a6f4d5dfa4ed468e914221f9c451b7b0b4270acafa3f0f00cf38462",
+          "signal-022.npy": "ddaead72edacfbb953f04cf623ed4786a8e4084791289c8e37f82fc3de4cb8a7",
+          "signal-023.npy": "14edbc794a8afeaef0f9e3f0af88511758dcde15edcc7b90412d95a700f9318f",
+          "signal-024.npy": "c4eade540f52a801deaeeeebf10bce8292612950bff5256ffb990801dc516204",
+          "signal-025.npy": "08adb1d384b90e54edbe7ea9a48e93beb01e56c2cd5b4b555e7b8b4220d603cf",
+          "signal-026.npy": "21824d3b43a61ee06d6ca6b6c164be438471db495c6be0b05b2cd45daae47b49",
+          "signal-027.npy": "6abb9a84809f5a6c6c4e4aff84e0a5422a222d2c98ce8066f338fbc8b4b467e5",
+          "signal-028.npy": "aecaae4256c10b5a0d7f0cd6d96aaafdcfb19c1d77d739f068750ba0a35a6be9",
+          "signal-029.npy": "5d6b7265fe3584cc5c94aae433010ba86cc32a7cd2fd28d0161700d1851f1c23",
+          "signal-030.npy": "6eccaa96252a71faec8d480773a0d341981fda1dafcd51aac419abb1dd5783ff",
+          "signal-031.npy": "0b16ae95655d181905b23938f9ed2572d7cca6544165657c87c3d0e623d4aaf1",
+          "window.npy": "9209725cc769fd26137feb276e040f448f870d47774510f956b1070bebd2c050"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\fit\\lowpass\\n2048-w256-f32-s1010\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\fit\\lowpass\\n2048-w256-f32-s1010",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "fit/lowpass/n2048-w256-f32-s1010/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n2048-w256-f32-s1010",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.0916577009023598e-07,
+          "allowed_residual": 1.2048891420848121e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "fit/lowpass/n2048-w256-f32-s1011/fft_single",
+      "entity": "lowpass/n2048-w256-f32-s1011",
+      "family": "lowpass",
+      "partition": "fit",
+      "profile": "lowpass/n2048-w256-f32",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 2048,
+          "window_length": 256,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 1011
+        },
+        "signal_files": [
+          "signal-000.npy",
+          "signal-001.npy",
+          "signal-002.npy",
+          "signal-003.npy",
+          "signal-004.npy",
+          "signal-005.npy",
+          "signal-006.npy",
+          "signal-007.npy",
+          "signal-008.npy",
+          "signal-009.npy",
+          "signal-010.npy",
+          "signal-011.npy",
+          "signal-012.npy",
+          "signal-013.npy",
+          "signal-014.npy",
+          "signal-015.npy",
+          "signal-016.npy",
+          "signal-017.npy",
+          "signal-018.npy",
+          "signal-019.npy",
+          "signal-020.npy",
+          "signal-021.npy",
+          "signal-022.npy",
+          "signal-023.npy",
+          "signal-024.npy",
+          "signal-025.npy",
+          "signal-026.npy",
+          "signal-027.npy",
+          "signal-028.npy",
+          "signal-029.npy",
+          "signal-030.npy",
+          "signal-031.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "31d9ba0b6432034fb6c037306df3bbc908ba73f3ac076aea882cc978bb378b69",
+          "signal-001.npy": "53e568dda535085bcb8de4a7dbce623213eb231a02e41df56333e8a6de98d678",
+          "signal-002.npy": "424c84b3f7909a452ccc3d138aaec82cfb7872b0951a2ca2dcf28eb9d2bc9098",
+          "signal-003.npy": "1d9141eaeaf473759ef3b698a6f91adbc59dfa14ef75819351bf06dda1badf39",
+          "signal-004.npy": "2e38e13c133c9125578d471c0e2591984de51b6d1457e8d4d9e156e119ca92d3",
+          "signal-005.npy": "0b6c473bb273bb9012c2e92c68093492e4ae686b08e39b7c0d8b00e17bb3efcc",
+          "signal-006.npy": "c86ec2daa978a27082475e23c5008d19b972e98a1dd237e045d881042a2bd72e",
+          "signal-007.npy": "0f08f03a9e2ed222aa10e888fdb2befacc5966aa829ccacd5e9477f75a293b3b",
+          "signal-008.npy": "05be536b19dbb699b8c68fa460b0f5b00d99a5f807727da79cea0c351f8aed81",
+          "signal-009.npy": "80a515d4a3aa2a17cc9b3a3231d65ae2586f82cb2d8b7330bcb807ba808d59f2",
+          "signal-010.npy": "53676cc5fccbcb3fa7d7dc1b7b24367225caf0610937b4299645859b929a9137",
+          "signal-011.npy": "bc1461390ae5e0b2f2a296418f24a830fdde76b00902752b4c7b044a72dae633",
+          "signal-012.npy": "e77cc0e264042251015ed6a74ee9310808e5a4e2c84b809a026b786d09940dad",
+          "signal-013.npy": "1d726c85d757fe1442526eb97361cea9bf76c52b21355f46df88e4f37df7b96f",
+          "signal-014.npy": "3daa4c1baf1ae85f05687c8aaf0ae3788ec3ee6bb11cc93243476b3d82ddd143",
+          "signal-015.npy": "053c14deddced60ea26a109bcf0b6279a5013e7989443039ac6df8ca5a89cb76",
+          "signal-016.npy": "80cc5976d8e4a82567e3f084c551397021c20a9bf8ea4c8cb3c59bf4ac2803fa",
+          "signal-017.npy": "63eb0dcd1ccf0265212793bfac7a7917b1bc06126b9f56e67804902307a5207f",
+          "signal-018.npy": "9aea6cc5815d1b56b3c52b7b344d8db20edfe56178ba75b480fa2ca590f295b7",
+          "signal-019.npy": "5bf43889ffa26f3292fd5c945e27709ff5c1762cdb67a4b2ef226e3969dd4981",
+          "signal-020.npy": "8249f2780e0c589597ce2a663f792da884bc8b5f8cb82b99e5d708d593b3defb",
+          "signal-021.npy": "3254221090443175cc0631676b382a7cdb352cce32ae55b66e7a7f8272a91514",
+          "signal-022.npy": "4d3d489c7f3442c84b9efaca8376b95271cc7127a2ab2e44f322b11102b50562",
+          "signal-023.npy": "036dc5d26c86203f4504561994356867ef98ebfb3eb4c8876eec8bf837bbfcb0",
+          "signal-024.npy": "c2b3c12e49e9edd75bba99684387d60e6b713c8cdb2f25365debd2bca6be1241",
+          "signal-025.npy": "61cff29093bbcb31543dd099cdafb6d9c9c2535f2c9eb701b6b47d77ad9be049",
+          "signal-026.npy": "851db9b443b0c491e9e6839a443fa3c0f3317786dcaf3db6dc5f0e874fbbc20a",
+          "signal-027.npy": "86261ebf8c6954a399f98a1c446aa34cda72ef74d6dc85f2023daa52d348be94",
+          "signal-028.npy": "17176d4476884ff1c7ecad86a0777f2ebee09f9a5b9413dba3dbc755358221ab",
+          "signal-029.npy": "88bf8f420c69aa6a8553a76fab8999eaed5d3ece2c3b61ef983a8bf74f6e07ff",
+          "signal-030.npy": "94d390b4f6dee2f0473acb2648ea7774882cce8f6d896006024ebd766bb99afd",
+          "signal-031.npy": "e9c31c7923f6bb4e6597d309b69c726eeea22158092c2fd2e6a5303b13b07121",
+          "window.npy": "9209725cc769fd26137feb276e040f448f870d47774510f956b1070bebd2c050"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\fit\\lowpass\\n2048-w256-f32-s1011\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\fit\\lowpass\\n2048-w256-f32-s1011",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "fit/lowpass/n2048-w256-f32-s1011/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n2048-w256-f32-s1011",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.3193100745212405e-07,
+          "allowed_residual": 1.215435390966945e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "evaluate/lowpass/n2048-w256-f32-s2010/fft_single",
+      "entity": "lowpass/n2048-w256-f32-s2010",
+      "family": "lowpass",
+      "partition": "evaluate",
+      "profile": "lowpass/n2048-w256-f32",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 2048,
+          "window_length": 256,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 2010
+        },
+        "signal_files": [
+          "signal-000.npy",
+          "signal-001.npy",
+          "signal-002.npy",
+          "signal-003.npy",
+          "signal-004.npy",
+          "signal-005.npy",
+          "signal-006.npy",
+          "signal-007.npy",
+          "signal-008.npy",
+          "signal-009.npy",
+          "signal-010.npy",
+          "signal-011.npy",
+          "signal-012.npy",
+          "signal-013.npy",
+          "signal-014.npy",
+          "signal-015.npy",
+          "signal-016.npy",
+          "signal-017.npy",
+          "signal-018.npy",
+          "signal-019.npy",
+          "signal-020.npy",
+          "signal-021.npy",
+          "signal-022.npy",
+          "signal-023.npy",
+          "signal-024.npy",
+          "signal-025.npy",
+          "signal-026.npy",
+          "signal-027.npy",
+          "signal-028.npy",
+          "signal-029.npy",
+          "signal-030.npy",
+          "signal-031.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "cae4c000b0f5882eb72c818128de9bb40cee83fa4dd787ff786cc6dd77330498",
+          "signal-001.npy": "5a64db6fa974b8cc152c03014a436aa77299b56d34d6775cd12cdb4d918a7a59",
+          "signal-002.npy": "a3fdf04f5b5435efe88cbcc1f16952968cceaa23fa52fdc279300d5ac800fabd",
+          "signal-003.npy": "882aa87136f1bbb45dd330702bd5419e392c78f052d209fb0901f954501ef37b",
+          "signal-004.npy": "f636e18b067f677a7c43e4f1fb43364ddbaa62296155e067ebc4bbd8cc103f0d",
+          "signal-005.npy": "f3ac081faba7d59283de966bea709afee9beb8c4ce61beb1eb0ee4b68d34da76",
+          "signal-006.npy": "5c8b1c80716be1cf47edfd50a1089ee33553921dfb0ca3bbe58cdd987919947b",
+          "signal-007.npy": "382d266fd32bf53d78b1ce980dafd50ff1f90e437cc40d62ebd20611d7b20a5b",
+          "signal-008.npy": "2dd53b7897ab8a9ebfc9cf116e41cd9cd01d64e9b5966356d278b0fdd4360fa0",
+          "signal-009.npy": "53bfe94d6493ee7b7f54e5ecffb25b87513dc6da6f9fc2c2cfce3762693973b9",
+          "signal-010.npy": "d69a489bb62f73f03a19651dc3e3ae4de8476b812658cf7f2d5d5c53a99abba1",
+          "signal-011.npy": "020e6049a1dfd21ed7619b7c60addcc1d6bf6b795b110b6c1ccae7458e0ee269",
+          "signal-012.npy": "aaee8f8848b38f0e323f546dfcaf403946707a259ee7ced8b6f161c208cf45c2",
+          "signal-013.npy": "d94bd0dd9580b056af1c1aea5644e86e2bb2326f9ad6e79175346ba8202deb65",
+          "signal-014.npy": "cad3ece94513edcdeb517da217e5b31341c92168d8646ab3d97ff1bac75dd66d",
+          "signal-015.npy": "cb1a951da38218df337423bdb74da42931c9ad3ef3581a3049f19a92938fb002",
+          "signal-016.npy": "2b3503bb367df98df3c83397fc773c97e745e58317682717808e224366e17927",
+          "signal-017.npy": "85497ff1afa77a68f542faecf48b6148be674f6f943f58ff130cca45abcc7d0c",
+          "signal-018.npy": "828764109486a89f2d2dd19160a26a7ce0be7f2fa436077d94cfde0f0d14daab",
+          "signal-019.npy": "3dec173edefb514183f07c3926e5998de4e35e3e0f51be5a91fae317bccb8a80",
+          "signal-020.npy": "d369bda945b0d1bfe732b8ada36cfa0d9326f4ab644f9d32f79644ecf28d59ac",
+          "signal-021.npy": "2efc4b9071d4b386813800ab89d89af015a28bc4d9787eda5b6b7a65efb90e76",
+          "signal-022.npy": "d7c596184f3de3a987cb2d959fddae1d427a8b98bbf07c76c7e837e065d940e0",
+          "signal-023.npy": "5210435cc5dcf3ea3b5c41ee23db2142f394360abf684136c73b4a0cb3872eb6",
+          "signal-024.npy": "a695502d899db899b57b5613778581c7a95666e33afa6874669a6e75a7b72253",
+          "signal-025.npy": "0353db657ce99e791b2c755ddf10eb8bdc99ba3ec7694ba2c4a167aa49b1b886",
+          "signal-026.npy": "f272837a103d8cbd20999d6316d3e143de8c8cf64d2b64c69b010476eaf502ef",
+          "signal-027.npy": "1df4b659608e153873f24ca7fb9bd0665655ce765415e753190085d728af59ce",
+          "signal-028.npy": "b9c0e7fa3db4dbdde63acfc38a750c2dfd7f5c5b28c4ba882647f63f630d3595",
+          "signal-029.npy": "f55e37bf85c682909d34d40081c49498b4a23d5bc84d5295975ecb0bf7e8c5e7",
+          "signal-030.npy": "1172f98bf3186b87de58b20f851278211becf82aed1ac7b860dc51d67b27ea05",
+          "signal-031.npy": "32d2d00f90d6bf700fb3e117c2ca93564ef39f57f547169d6514ce428d0fcfc8",
+          "window.npy": "9209725cc769fd26137feb276e040f448f870d47774510f956b1070bebd2c050"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n2048-w256-f32-s2010\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n2048-w256-f32-s2010",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "evaluate/lowpass/n2048-w256-f32-s2010/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n2048-w256-f32-s2010",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.0252132076615794e-07,
+          "allowed_residual": 1.1837819470294731e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "evaluate/lowpass/n2048-w256-f32-s2011/fft_single",
+      "entity": "lowpass/n2048-w256-f32-s2011",
+      "family": "lowpass",
+      "partition": "evaluate",
+      "profile": "lowpass/n2048-w256-f32",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 2048,
+          "window_length": 256,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 2011
+        },
+        "signal_files": [
+          "signal-000.npy",
+          "signal-001.npy",
+          "signal-002.npy",
+          "signal-003.npy",
+          "signal-004.npy",
+          "signal-005.npy",
+          "signal-006.npy",
+          "signal-007.npy",
+          "signal-008.npy",
+          "signal-009.npy",
+          "signal-010.npy",
+          "signal-011.npy",
+          "signal-012.npy",
+          "signal-013.npy",
+          "signal-014.npy",
+          "signal-015.npy",
+          "signal-016.npy",
+          "signal-017.npy",
+          "signal-018.npy",
+          "signal-019.npy",
+          "signal-020.npy",
+          "signal-021.npy",
+          "signal-022.npy",
+          "signal-023.npy",
+          "signal-024.npy",
+          "signal-025.npy",
+          "signal-026.npy",
+          "signal-027.npy",
+          "signal-028.npy",
+          "signal-029.npy",
+          "signal-030.npy",
+          "signal-031.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "c57b558a30c89741a98a68748de6ba1fe685212a2305d208ebe1ef2003586492",
+          "signal-001.npy": "0850c55f96ffdcb877785733d5fefbf8cb4aea51c306d44eb0d8a70f328b0fb6",
+          "signal-002.npy": "7e98c6d70e48562f6a6b2f14d19bae313f5b6b90b3ec599cfaa6fc7ef279ea4f",
+          "signal-003.npy": "15b6f23ba8b741ff51048d9e019b2773c0c351f30487e1135118a1a001d932fd",
+          "signal-004.npy": "f89c6e825261d8441768b5efc525309e53296a2c32a527644315530c3005bc38",
+          "signal-005.npy": "84ff334eb4cf4906c15e8a2193c6aff46b2e966e31be1ca89d625da9c393b5cc",
+          "signal-006.npy": "135c746603599a9ac54cda7a90331971c962a1bca8512b94c4519e89c35fd448",
+          "signal-007.npy": "248d2bbde415d671e9f41e0279aa09f51cb8951cc190c7c7f26c59e3f962a0d9",
+          "signal-008.npy": "c9786a43510b7f7c1a65d4e63c2c0a32e2ae6c6eac0120a74cb1b1643d1e5fd6",
+          "signal-009.npy": "c745a23399066723c352921bbfc638d229f55eea3b556f0225cb3ed3892204e7",
+          "signal-010.npy": "a9237a079f329bfa3820c37e36df805253323c3c8b6e4e26c5e5b537c50b281e",
+          "signal-011.npy": "d7afd717dd3e22cabe0fa76e742579fec10956410f35d5826b93e428bcb98d64",
+          "signal-012.npy": "9e853c47ee7f6cf6315a61934dd4df75851ca827ce41afc8d30ebb89674e156f",
+          "signal-013.npy": "c6736d5337f3f63541520a8a7f940a9459a23098cc4422456e828d4c956d22ff",
+          "signal-014.npy": "6e025baad572e055c5a259c3b49e1469864274a68ac00615acb9bf36a352716b",
+          "signal-015.npy": "9ce56f3ed8c5e42b7cf85b8f574ff0606e3871e35e8181149a20460fa4b9816e",
+          "signal-016.npy": "92679a7d8f2b99f16727c5a28c7971b185bcec0c583d14d4861eed8dcf7d3b68",
+          "signal-017.npy": "a722ce6030e2f20b091812c37739b371b0eb86e4276ee8ee2dc208182d301c2b",
+          "signal-018.npy": "4f2f77f7a2faf175c01dcf51f24e589074e32602f342acdc5b9a6a21f770b6db",
+          "signal-019.npy": "09868c907a30ab7d28e83a31208b3867deae725284895f235af4184bdda289af",
+          "signal-020.npy": "7bca09ec3065889bbb795d8ea0b78b539f07dfb46b4b4f89a1c2cd1cd2e019dd",
+          "signal-021.npy": "17ed756db01f0ba912f10fa620e46cfdd638dc5ec472bb097c325da0c29af760",
+          "signal-022.npy": "18a8dc671f4b3b035eccddd3e55de02d82f641594c015001d6fb885491626ffe",
+          "signal-023.npy": "e16a62b59bdc6f07e62d25bd936f9b988a8008b2e915ea67ee6abcfff52c521d",
+          "signal-024.npy": "a446ae0704bdfc532b265b2198694e20e4c162fd03483eaefe42a16acfd174c5",
+          "signal-025.npy": "71e82a8f883ebf42e79e7f2aa42e9f5baeacd382947319d96104d289829ae3cf",
+          "signal-026.npy": "1fea0dfdcb164f19c9673abdc10d610ab2e84176f42b546ccb102e0c47a68a36",
+          "signal-027.npy": "7f30de0ef0be0f7fb12cd9f3116fd055d6312c8b975470855cf2abe04ae934b9",
+          "signal-028.npy": "178bf832c75ffa13ca2d846c20003ccd72f48c4afe0538b8678a8fe08cf39a8e",
+          "signal-029.npy": "2dac195b5fcb900c946bf77814fb563768712477198a71e1f21214bb1e29253f",
+          "signal-030.npy": "f8e6888f264fe32be64313b5488e66443815d73147f2ec76c4971718b8c31104",
+          "signal-031.npy": "6f854e3b0d423a27a3531a38d5e016e1cb64b881e2caa961a6181ef7c3691e2f",
+          "window.npy": "9209725cc769fd26137feb276e040f448f870d47774510f956b1070bebd2c050"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n2048-w256-f32-s2011\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n2048-w256-f32-s2011",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "evaluate/lowpass/n2048-w256-f32-s2011/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n2048-w256-f32-s2011",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.2322573228473743e-07,
+          "allowed_residual": 1.2703121318853311e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "evaluate/lowpass/n2048-w256-f32-s2012/fft_single",
+      "entity": "lowpass/n2048-w256-f32-s2012",
+      "family": "lowpass",
+      "partition": "evaluate",
+      "profile": "lowpass/n2048-w256-f32",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 2048,
+          "window_length": 256,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 2012
+        },
+        "signal_files": [
+          "signal-000.npy",
+          "signal-001.npy",
+          "signal-002.npy",
+          "signal-003.npy",
+          "signal-004.npy",
+          "signal-005.npy",
+          "signal-006.npy",
+          "signal-007.npy",
+          "signal-008.npy",
+          "signal-009.npy",
+          "signal-010.npy",
+          "signal-011.npy",
+          "signal-012.npy",
+          "signal-013.npy",
+          "signal-014.npy",
+          "signal-015.npy",
+          "signal-016.npy",
+          "signal-017.npy",
+          "signal-018.npy",
+          "signal-019.npy",
+          "signal-020.npy",
+          "signal-021.npy",
+          "signal-022.npy",
+          "signal-023.npy",
+          "signal-024.npy",
+          "signal-025.npy",
+          "signal-026.npy",
+          "signal-027.npy",
+          "signal-028.npy",
+          "signal-029.npy",
+          "signal-030.npy",
+          "signal-031.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "5a4803c458ceb21e187e9ce153977d1a91dde8addb843ec12a2018d5907fe6c3",
+          "signal-001.npy": "268633a53333e08ca2d85415346726eaf7d7e323ddc75ae62370bc3e242e4ab6",
+          "signal-002.npy": "001c9f14d454c74e10cdd0920a0f04b8a4476b98caf936bbe946f521b72044f9",
+          "signal-003.npy": "73ec65dd4874afcc8ef171f662e9b8f97c93162b25511b78e609c7ae35f777b8",
+          "signal-004.npy": "aa75ec79eefbdfd7119576b703d6f4c2137638216541ee1d93650aec668db422",
+          "signal-005.npy": "6fe16faec2c196f9973b3af2c72344cbe2e389ec2c4056e79c83a9f71d1f94a2",
+          "signal-006.npy": "e3f2f3ff0ed0d871a07a0c9e8a5c1551fd3781dda7ecc104e8e1534cc5a2e28e",
+          "signal-007.npy": "c296924049b9e6f9a263ed132d48dd755dcad54d48f2517363ba35bb1c25eabc",
+          "signal-008.npy": "1e45ea116793011f56e05f1a738696dc3b52e0445c1681a34833e14354519005",
+          "signal-009.npy": "0a081a3201035141e4c023c57151d2953c98d77c16b458e74e7f2927db8937c3",
+          "signal-010.npy": "d278e433f437c204fd97afd70338223f95b56ade03e99e0e60baa5551493f074",
+          "signal-011.npy": "7ca5853fcd9b12068a20f447fbf9262af973f015ac0426ed4c80973ce706c5b6",
+          "signal-012.npy": "e568698a30f335494946135619a1320dfb803dd01d9ff213386aae212b31b0ea",
+          "signal-013.npy": "36ad4ecc33fad0aea8ab357b8bbb0e5e58f24378815f6fa213d00dd508d0ffce",
+          "signal-014.npy": "128c3c3a5bb0fbd12e7fb8d3172e532f38f5a1e4d36af2d64252a29552fbb92e",
+          "signal-015.npy": "d70bfd4e122c28becb97301298b726325a32178e8e7654b10a70f7e8fa555fe8",
+          "signal-016.npy": "d8dcafde7dc7e8a1e579b1fa4b744ff16728cccfa344999fa491ab52c5582972",
+          "signal-017.npy": "75574b5aea04b3b4bff46aa0faec57480c94ed8ff79864a4dca3eee52e0b13ed",
+          "signal-018.npy": "0e18cb507bd0475ace9b8551a4c9953d918f818dbbe65e15c7ec00d64b207c01",
+          "signal-019.npy": "111c4d2101b45e5986e8e25e2f4ddedca9843ed21753a65c6f6b21a7e600c089",
+          "signal-020.npy": "810a98ed43dc50f136443855aff7b9d3a90040e5c2a3f04f1177906ef32da3d2",
+          "signal-021.npy": "d75143e236c5af42c6cbeb1e9a4f1669de984c3ae067fc5c61e0a0ffc9df0d6f",
+          "signal-022.npy": "0635b79cae2686d3af7fc383151911b99b8869bfb170ad9ab697ed88837fa9e2",
+          "signal-023.npy": "8907a72b76850e9dab91a4a7754b01b7b0783069db3db6a2c722edca54987e13",
+          "signal-024.npy": "5bf6cabd99b21edbb39cb6e7ae3a333d802cad72da8a79fc22867638a817a136",
+          "signal-025.npy": "1698012fc6c5ad601208946bb22e84af0b20314b5db03861b63e63fb974abe8a",
+          "signal-026.npy": "6a8ac69267d528803cfbdf855baa75daad316eb7cad5e69485d7db95740eb763",
+          "signal-027.npy": "bb00277b557bacf509b4d533e779895d0cd302a5ff73cebcb4b501b7bbeaceb7",
+          "signal-028.npy": "1e773993342ad64567a581b257d84086cf4f011cd4961b9d528ebfa78a60dca9",
+          "signal-029.npy": "045b79ccfd180e8615ea7f4c85398a2ae74fceebc9ca7f9f13d06c8c7cf5dccf",
+          "signal-030.npy": "803048ccc0c2c0a4f70d2a80bd982cbed4b7ad9f564393f2b1c6bf07e21137f5",
+          "signal-031.npy": "2fc5c929a93f10c8bd38099e256f487bd9af658df3ff2063c468bf8044d160ee",
+          "window.npy": "9209725cc769fd26137feb276e040f448f870d47774510f956b1070bebd2c050"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n2048-w256-f32-s2012\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n2048-w256-f32-s2012",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "evaluate/lowpass/n2048-w256-f32-s2012/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n2048-w256-f32-s2012",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.0609256739790851e-07,
+          "allowed_residual": 1.168405841669832e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "evaluate/lowpass/n2048-w256-f32-s2013/fft_single",
+      "entity": "lowpass/n2048-w256-f32-s2013",
+      "family": "lowpass",
+      "partition": "evaluate",
+      "profile": "lowpass/n2048-w256-f32",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 2048,
+          "window_length": 256,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 2013
+        },
+        "signal_files": [
+          "signal-000.npy",
+          "signal-001.npy",
+          "signal-002.npy",
+          "signal-003.npy",
+          "signal-004.npy",
+          "signal-005.npy",
+          "signal-006.npy",
+          "signal-007.npy",
+          "signal-008.npy",
+          "signal-009.npy",
+          "signal-010.npy",
+          "signal-011.npy",
+          "signal-012.npy",
+          "signal-013.npy",
+          "signal-014.npy",
+          "signal-015.npy",
+          "signal-016.npy",
+          "signal-017.npy",
+          "signal-018.npy",
+          "signal-019.npy",
+          "signal-020.npy",
+          "signal-021.npy",
+          "signal-022.npy",
+          "signal-023.npy",
+          "signal-024.npy",
+          "signal-025.npy",
+          "signal-026.npy",
+          "signal-027.npy",
+          "signal-028.npy",
+          "signal-029.npy",
+          "signal-030.npy",
+          "signal-031.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "1a87ad6b3e27f460ba26f90778ebaa0ac3bb604e746154dc15a448576b06963c",
+          "signal-001.npy": "1472db72e041472c9daf01c4c32d5d46b0c1e7b58a074bb9ff7e395cc2fa1970",
+          "signal-002.npy": "74845a96244c39b4e21bf73268c76bf81a0537b827b8ac211795ec89506703f4",
+          "signal-003.npy": "aafd849bdf3b0e45a7b5d934f8a73a4e55190f11aab008489f7b4bf51f50a92d",
+          "signal-004.npy": "b4dc8bae6f739b059034ab61fd8cd3b8e1a7177a2563cc4b334adeabaf14bddd",
+          "signal-005.npy": "c742221868b41d3972e9dd349beaee5db09d6f5c9d6ca8faea6165f01bd5f4e7",
+          "signal-006.npy": "975f86171bf96c7752cf87fc918c04a0ce5f80caae819ccc7608ce4f834116ba",
+          "signal-007.npy": "fda21083eebd258f3a8358315a9648dbc6d404c84921660833bd6b046029a9f7",
+          "signal-008.npy": "e52613082dcebf801e98db2c0cd869c1804200ad9f099949fbd5be2221fcca77",
+          "signal-009.npy": "84490d6ec5b186ec4437911fb4caac82b134a6f9fc49b4a1113948bcd238761a",
+          "signal-010.npy": "7aba2c6c48fcd80cbd19a1e10c8d498eceb6aa0d8fb475b52525d140daae5fdb",
+          "signal-011.npy": "3faed345fe3d3f81f42aa675d6ac5a484d24a2075d100c3f73219f966a069831",
+          "signal-012.npy": "f8588c8fb8064c86eb10a6ef1b07784b2e52c6e1d711b7d36fddf5975475b54e",
+          "signal-013.npy": "899f141a98f0a7468cfe2d26c89288554dbaa04f3302d3e74af254ebf1bb189a",
+          "signal-014.npy": "4ad502684337c0cc32395583efb24bc7fe91e2b5c091d19a6cc180ae75a7a8f8",
+          "signal-015.npy": "6ff06f47d5ae89c31ed176eb2a91eddb3bf7c55e4f5b810071c06096f2494d7c",
+          "signal-016.npy": "62bfafc806532178f5ff8ba9d42a9df18436a5aecc537deef67f5247e74aa779",
+          "signal-017.npy": "75e6f9ba0e572abbf23d561ac9513ad0ad2a7bdf0cc1a8c89456bae52d8458af",
+          "signal-018.npy": "b13a6cd882ab222d712b28cdfc659096efbbccf2711fb0979ec6caf4833f44e3",
+          "signal-019.npy": "bffe929a9ef2e803e348009ecab143226069007eb583f225b4bc69175a725f1a",
+          "signal-020.npy": "23de10ce5fb40e9f5f6ee02ba05fe5db7775de36282699fd492ce64c2902d625",
+          "signal-021.npy": "938a1f2dc378eb2d03a20e63c1d8200e54d76d74c195dd4e4f61aaffc3ba501f",
+          "signal-022.npy": "1d14b1443beea2d56d5947de9f24fa604588c3adebae234ed342819b32daa06b",
+          "signal-023.npy": "76898c68f88fc7a32a808c17349094d84876ac52ec497962b8182738314eccc4",
+          "signal-024.npy": "982533eed88ab5e5e21a5578563714adcccf1e60993aed436427a159b3fe07ad",
+          "signal-025.npy": "f25fe7e3fa4d3e9a81f625e4b21d297ad0a5ee69d1cfeffa5ec465da3d260e53",
+          "signal-026.npy": "6eb558726b5e9acc7d2f9fbc8ad2e08d48cdc5ca369cc289db6a93c14a46215c",
+          "signal-027.npy": "b46df824c87bd6e5bbbfcd285417ad9b75c6ca9df16f268b9c1fffbef47cebfe",
+          "signal-028.npy": "1b9f7e4034668560b3ac8134147243505eae429d8efdceac8f72b5747b3a6c09",
+          "signal-029.npy": "13ff324cd4c382b97a1bca127e7aa02d8c43d1366196435fc75ba1d1aa94f632",
+          "signal-030.npy": "56e6399c340fc8f48951e051718fc7f65825ff1268322e93edc71245e3f0c9d1",
+          "signal-031.npy": "ad109682e75d9b35f4a8adbdf3d6df6556566123f7b120180a4c51f4483f4f89",
+          "window.npy": "9209725cc769fd26137feb276e040f448f870d47774510f956b1070bebd2c050"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n2048-w256-f32-s2013\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n2048-w256-f32-s2013",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "evaluate/lowpass/n2048-w256-f32-s2013/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n2048-w256-f32-s2013",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.0030336161648279e-07,
+          "allowed_residual": 1.1518247885486432e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "fit/lowpass/n32768-w4096-f1-s1020/fft_single",
+      "entity": "lowpass/n32768-w4096-f1-s1020",
+      "family": "lowpass",
+      "partition": "fit",
+      "profile": "lowpass/n32768-w4096-f1",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 32768,
+          "window_length": 4096,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 1020
+        },
+        "signal_files": [
+          "signal-000.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "aaf0d23b3e5bc61278bdba4ff4ba41b4a5ced77e95882076aecf508f5a4977a1",
+          "window.npy": "149619160accc58f4b08791132c167a04dba63ba875ec815a9aee726b9975dcb"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\fit\\lowpass\\n32768-w4096-f1-s1020\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\fit\\lowpass\\n32768-w4096-f1-s1020",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "fit/lowpass/n32768-w4096-f1-s1020/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n32768-w4096-f1-s1020",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.3911438356828398e-07,
+          "allowed_residual": 1.2067345197403195e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "fit/lowpass/n32768-w4096-f1-s1021/fft_single",
+      "entity": "lowpass/n32768-w4096-f1-s1021",
+      "family": "lowpass",
+      "partition": "fit",
+      "profile": "lowpass/n32768-w4096-f1",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 32768,
+          "window_length": 4096,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 1021
+        },
+        "signal_files": [
+          "signal-000.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "daf8bbf775d3a12501a90032f7be8447c82078e965abb49cbb37e90f09676f09",
+          "window.npy": "149619160accc58f4b08791132c167a04dba63ba875ec815a9aee726b9975dcb"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\fit\\lowpass\\n32768-w4096-f1-s1021\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\fit\\lowpass\\n32768-w4096-f1-s1021",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "fit/lowpass/n32768-w4096-f1-s1021/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n32768-w4096-f1-s1021",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.412240249187846e-07,
+          "allowed_residual": 1.2067611593534478e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "evaluate/lowpass/n32768-w4096-f1-s2020/fft_single",
+      "entity": "lowpass/n32768-w4096-f1-s2020",
+      "family": "lowpass",
+      "partition": "evaluate",
+      "profile": "lowpass/n32768-w4096-f1",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 32768,
+          "window_length": 4096,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 2020
+        },
+        "signal_files": [
+          "signal-000.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "7c2137b65002b5446aab2908e9073cd69a5a4325c9b80df88526a3ad89f673a3",
+          "window.npy": "149619160accc58f4b08791132c167a04dba63ba875ec815a9aee726b9975dcb"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n32768-w4096-f1-s2020\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n32768-w4096-f1-s2020",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "evaluate/lowpass/n32768-w4096-f1-s2020/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n32768-w4096-f1-s2020",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.3868100667835392e-07,
+          "allowed_residual": 1.1588217458072994e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "evaluate/lowpass/n32768-w4096-f1-s2021/fft_single",
+      "entity": "lowpass/n32768-w4096-f1-s2021",
+      "family": "lowpass",
+      "partition": "evaluate",
+      "profile": "lowpass/n32768-w4096-f1",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 32768,
+          "window_length": 4096,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 2021
+        },
+        "signal_files": [
+          "signal-000.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "2b27d259546ab008c093dae55737c85160024ffe9a8879427b4d77b55206c2b0",
+          "window.npy": "149619160accc58f4b08791132c167a04dba63ba875ec815a9aee726b9975dcb"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n32768-w4096-f1-s2021\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n32768-w4096-f1-s2021",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "evaluate/lowpass/n32768-w4096-f1-s2021/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n32768-w4096-f1-s2021",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.3779974050720512e-07,
+          "allowed_residual": 1.2202272582932335e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "evaluate/lowpass/n32768-w4096-f1-s2022/fft_single",
+      "entity": "lowpass/n32768-w4096-f1-s2022",
+      "family": "lowpass",
+      "partition": "evaluate",
+      "profile": "lowpass/n32768-w4096-f1",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 32768,
+          "window_length": 4096,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 2022
+        },
+        "signal_files": [
+          "signal-000.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "b31e2f213743bc254964ed66ee054c93ef3f20de30a0cde65924a25d76f31f12",
+          "window.npy": "149619160accc58f4b08791132c167a04dba63ba875ec815a9aee726b9975dcb"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n32768-w4096-f1-s2022\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n32768-w4096-f1-s2022",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "evaluate/lowpass/n32768-w4096-f1-s2022/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n32768-w4096-f1-s2022",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.265520592763636e-07,
+          "allowed_residual": 1.242979458260235e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "evaluate/lowpass/n32768-w4096-f1-s2023/fft_single",
+      "entity": "lowpass/n32768-w4096-f1-s2023",
+      "family": "lowpass",
+      "partition": "evaluate",
+      "profile": "lowpass/n32768-w4096-f1",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 32768,
+          "window_length": 4096,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 2023
+        },
+        "signal_files": [
+          "signal-000.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "2af5a29a07de2f2a45f8fcd8f51d80b3b0eec74a4467cee1010b07141465729c",
+          "window.npy": "149619160accc58f4b08791132c167a04dba63ba875ec815a9aee726b9975dcb"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n32768-w4096-f1-s2023\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n32768-w4096-f1-s2023",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "evaluate/lowpass/n32768-w4096-f1-s2023/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n32768-w4096-f1-s2023",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.3954866195931004e-07,
+          "allowed_residual": 1.1844329212057836e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "fit/lowpass/n32768-w4096-f32-s1030/fft_single",
+      "entity": "lowpass/n32768-w4096-f32-s1030",
+      "family": "lowpass",
+      "partition": "fit",
+      "profile": "lowpass/n32768-w4096-f32",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 32768,
+          "window_length": 4096,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 1030
+        },
+        "signal_files": [
+          "signal-000.npy",
+          "signal-001.npy",
+          "signal-002.npy",
+          "signal-003.npy",
+          "signal-004.npy",
+          "signal-005.npy",
+          "signal-006.npy",
+          "signal-007.npy",
+          "signal-008.npy",
+          "signal-009.npy",
+          "signal-010.npy",
+          "signal-011.npy",
+          "signal-012.npy",
+          "signal-013.npy",
+          "signal-014.npy",
+          "signal-015.npy",
+          "signal-016.npy",
+          "signal-017.npy",
+          "signal-018.npy",
+          "signal-019.npy",
+          "signal-020.npy",
+          "signal-021.npy",
+          "signal-022.npy",
+          "signal-023.npy",
+          "signal-024.npy",
+          "signal-025.npy",
+          "signal-026.npy",
+          "signal-027.npy",
+          "signal-028.npy",
+          "signal-029.npy",
+          "signal-030.npy",
+          "signal-031.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "0c896d240d6d4dafd2ca64f80be046bcc03a198784fd57705684cfd005b08bc9",
+          "signal-001.npy": "8442a61583e4a8f85baf700cc7a6081e4b88d159d89473f7477e8bbd03751adc",
+          "signal-002.npy": "e0b9000b107b49008aec25e3be0599dae4b0efc62d9618bcadb90feb8afb8ad1",
+          "signal-003.npy": "1141e15cdd29aca94fc43fc276a7e7c324dc92524b797ada59a9cbb6ead3ef01",
+          "signal-004.npy": "b821cc826311577278b3a86f084db47dc0bdd428dd68c2d8152aab4a527a9600",
+          "signal-005.npy": "958833d995d549185dd3dc83a0817ed839dcc1c33fd2db2e08ae0c2b5a2a7baa",
+          "signal-006.npy": "6f310b4da1c4ff4d39a6413afecddb8642ecb405711a8876c00b7464d1822f7a",
+          "signal-007.npy": "e073a29235b41796a159739ac24c3f71a94451bb9e0978e71e7437793a36d83e",
+          "signal-008.npy": "50a4a2856d45a63a84ad1cc053471f5181292a5e1b2fabd38f76d1f6a50b325e",
+          "signal-009.npy": "e14e6b2e579a0840f2b5810653bb4111753d279772c92b496fd0060ea2b7a8a0",
+          "signal-010.npy": "2aadeddab3f94d32b8d14556b0024b52854e7219b083c3209bba8ec90348865b",
+          "signal-011.npy": "ce0baffa8565e20876258294239e041557f2cc31494a046d27d16f0b925d700c",
+          "signal-012.npy": "4580cbbb41a2401d8f5b54d1d40db73b9bdd89775a507416a30414545a4945a7",
+          "signal-013.npy": "b1ea200a6a99645b269006875bc09e6b1c224b42ed4a5c978dc031a27019214f",
+          "signal-014.npy": "713492c005dc26248322a9c168874f080ee58a512c1928e32c2acc727aacbdc5",
+          "signal-015.npy": "a5a085408f9b33c537293ffec096d196a5ff0374f57121e3b347e12e818a2db5",
+          "signal-016.npy": "21151e5802acac2fa045d9a71a60ec3c75bc75fdf9869f45f080191a3fcad194",
+          "signal-017.npy": "7e3e31eec73123fe7a122a59cefd0297ad0e2823b64180ddc24557c4a858f5b9",
+          "signal-018.npy": "83f01af7fb06c4204c76c65a4c51da2f184e83082d1f44a152fa5112dce048db",
+          "signal-019.npy": "88a2e54ccfb5b680388e95d3b0eaee01be01dd6950bc4b20fa2453e2c175b335",
+          "signal-020.npy": "3fae88f1de441cc70be7684067458d9c770a9eb6d151fccbe168a4c44aabf3c6",
+          "signal-021.npy": "4f76d8718a4302c419dac5ef04e3838de547f61260a59f065edfca6faa3bb6b9",
+          "signal-022.npy": "90294da4c9edc39ebcf1fd8e6c3971dd0ceafac5ad8f9d83d389859dc9cab077",
+          "signal-023.npy": "f58b8d7420b32a18145a550c3e46842eac17b0b83bca19f74e87c41eac9e0804",
+          "signal-024.npy": "50362b269f837e52f7db8e6d31ecd30d79cfccb1a6f74f6c9f4703148611adfc",
+          "signal-025.npy": "1b3a68a7bb20f327fe71480c1374b15f98417e7e35347b180a6ee19530e9e786",
+          "signal-026.npy": "cd5b7053c0d7d7050ebefb56b188670a23a81c721f31ac338291fcf4c4e77d2c",
+          "signal-027.npy": "7415f75a7cf7838f08a16f2d1234ce6fc9c2043f4ae07d9084b6c6c08e48d835",
+          "signal-028.npy": "9e58eeab748ea4a856e91874fe5c2795a02959046b52e0d5a8e8dd2035d2667b",
+          "signal-029.npy": "cf937b13d4cb86e2e889440906c900afaa0c767b42501a5d51848d4fe176f264",
+          "signal-030.npy": "502311a7754dadeefb7b5255c9c0e6a70b736ad21bc306b50a8f8a33676977b8",
+          "signal-031.npy": "a8cae116a8c30c7235ff15ee9a749b4e6e6fd451bb8c503bf98eaa23aa5024db",
+          "window.npy": "149619160accc58f4b08791132c167a04dba63ba875ec815a9aee726b9975dcb"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\fit\\lowpass\\n32768-w4096-f32-s1030\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\fit\\lowpass\\n32768-w4096-f32-s1030",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "fit/lowpass/n32768-w4096-f32-s1030/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n32768-w4096-f32-s1030",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.2829287276971968e-07,
+          "allowed_residual": 1.1842293958698059e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "fit/lowpass/n32768-w4096-f32-s1031/fft_single",
+      "entity": "lowpass/n32768-w4096-f32-s1031",
+      "family": "lowpass",
+      "partition": "fit",
+      "profile": "lowpass/n32768-w4096-f32",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 32768,
+          "window_length": 4096,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 1031
+        },
+        "signal_files": [
+          "signal-000.npy",
+          "signal-001.npy",
+          "signal-002.npy",
+          "signal-003.npy",
+          "signal-004.npy",
+          "signal-005.npy",
+          "signal-006.npy",
+          "signal-007.npy",
+          "signal-008.npy",
+          "signal-009.npy",
+          "signal-010.npy",
+          "signal-011.npy",
+          "signal-012.npy",
+          "signal-013.npy",
+          "signal-014.npy",
+          "signal-015.npy",
+          "signal-016.npy",
+          "signal-017.npy",
+          "signal-018.npy",
+          "signal-019.npy",
+          "signal-020.npy",
+          "signal-021.npy",
+          "signal-022.npy",
+          "signal-023.npy",
+          "signal-024.npy",
+          "signal-025.npy",
+          "signal-026.npy",
+          "signal-027.npy",
+          "signal-028.npy",
+          "signal-029.npy",
+          "signal-030.npy",
+          "signal-031.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "ee7bbf69d0f048794478e704881a07bb9d6f33dd4faddaaeca570a26600274c6",
+          "signal-001.npy": "d50be4e7a0032a55fef09d1034e158c3597d25b4fcefe2d471c274578d9aec00",
+          "signal-002.npy": "2abd634bc62bf0cba54c6188d2274919f3fc371e54d762de4671a02111f7a018",
+          "signal-003.npy": "ebb4f99c04da24d4752ae08d77f2fef31e202cf561171d91faa7821f2360c865",
+          "signal-004.npy": "c6c1cb665e4275f7dccffcbb018470e0e5032b46a9d12da8804c6250287693ce",
+          "signal-005.npy": "0970ec74bf3752d389e6a7badf0c470f403da82e3b779eff00f0434afe209c5b",
+          "signal-006.npy": "bb2ca661099a1c5647c2a6d5658301fcf10cfe5ae15f949bd8643e4fd86203a6",
+          "signal-007.npy": "e34f65adba39c932c79b34d256eb70dee3474480a9e3194ba230444e8c794b14",
+          "signal-008.npy": "4cc73de0c67ff53f090b24a0d6561d1ab35edc65c068b8616ca0317a3199eefe",
+          "signal-009.npy": "72a746e51a76f3cd4b276e0d31116848441f712b71559b1aa7f80fb572cf40bd",
+          "signal-010.npy": "0821291e12da3888bee0cbfa87c551221624a73e80553c41ea713e3653c97780",
+          "signal-011.npy": "365458d1c2292b6bf81c0e04ab56b87774aad63bb101829f96c22ef705183150",
+          "signal-012.npy": "f2d833f2bd65b7fe6ccb096bf165ad750c852028377dc771cecb33f6a129ae16",
+          "signal-013.npy": "38ad5a633ae16abdd35322fb038edf2ec17fc5b7a4b51f2ed073943f95d4169a",
+          "signal-014.npy": "39dff1e95b3f1a6f9e1b0e28bac3661d16224ef29710ea295963b690adef0b2c",
+          "signal-015.npy": "afafca81295f0354716887b85a579312dae65ee6c1d169755733f2565a2c128f",
+          "signal-016.npy": "1ec58215390ef770fc742f36892180cec1c1812da1c33bc9f49966b5a3621a14",
+          "signal-017.npy": "712bf69e30563f4714a1ad42f93ba590418c51e3bd4f907511b81c19f0d67e69",
+          "signal-018.npy": "7cb06e7fb92d4c22e5bf1e1e086417ea920ba183e33af5729418d772c71dc1da",
+          "signal-019.npy": "c98191b761591ab59c668deeef1fb3f97fba7795208b643c5d8c054f1659f6bc",
+          "signal-020.npy": "c62caf16f45c44780f28ee925a13a09841cabe6d6813ddc618f5050472ec1094",
+          "signal-021.npy": "03e79f821b69bd0697ee0b711e87270459ca5cb1459fad9688e07a123bb1bf3e",
+          "signal-022.npy": "ab08aa141bce17f5308f27d0e8404cac04eadbc618ff5fd8c5a01605ef596b5c",
+          "signal-023.npy": "2d2f4d726667ce6b35af3de25c42ab3035a4051a2d02f466bcc1f8394308ce63",
+          "signal-024.npy": "30a2dc6d069bde81bd80ccaae5386f0787509225ea02e9743c12cccd6c5c562e",
+          "signal-025.npy": "a96ae6f9227e4989b1efbb0fa9c4157c7debd7323b695c4faaf8e1b415e8c084",
+          "signal-026.npy": "dbfbb67b25eb0af6942562aad7cf1ce1efc876ba6743d12942f173a3bfe8cc31",
+          "signal-027.npy": "ce655d73b3ee3f5ed2ebd54063bd1b4c9ccffef19cbd347ce9f56370953fab76",
+          "signal-028.npy": "b586a4615c98353f15db5f26e8545585f8022d3c0d2a703d6064c1f4f6f38c7e",
+          "signal-029.npy": "5f468341fced6a918494fc1a658e784d8ee0ad1f2f8b919fe7d26d82d2f9c090",
+          "signal-030.npy": "60b3e43e81023366cac5af9c218562ef3605a5f79157726d2688c58611ad1571",
+          "signal-031.npy": "4faea2086f573821fa283b10e0d4495ca80f04dbdccb6fb5011a790cf0da89e8",
+          "window.npy": "149619160accc58f4b08791132c167a04dba63ba875ec815a9aee726b9975dcb"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\fit\\lowpass\\n32768-w4096-f32-s1031\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\fit\\lowpass\\n32768-w4096-f32-s1031",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "fit/lowpass/n32768-w4096-f32-s1031/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n32768-w4096-f32-s1031",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.5462992153381094e-07,
+          "allowed_residual": 1.1665699198834987e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "evaluate/lowpass/n32768-w4096-f32-s2030/fft_single",
+      "entity": "lowpass/n32768-w4096-f32-s2030",
+      "family": "lowpass",
+      "partition": "evaluate",
+      "profile": "lowpass/n32768-w4096-f32",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 32768,
+          "window_length": 4096,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 2030
+        },
+        "signal_files": [
+          "signal-000.npy",
+          "signal-001.npy",
+          "signal-002.npy",
+          "signal-003.npy",
+          "signal-004.npy",
+          "signal-005.npy",
+          "signal-006.npy",
+          "signal-007.npy",
+          "signal-008.npy",
+          "signal-009.npy",
+          "signal-010.npy",
+          "signal-011.npy",
+          "signal-012.npy",
+          "signal-013.npy",
+          "signal-014.npy",
+          "signal-015.npy",
+          "signal-016.npy",
+          "signal-017.npy",
+          "signal-018.npy",
+          "signal-019.npy",
+          "signal-020.npy",
+          "signal-021.npy",
+          "signal-022.npy",
+          "signal-023.npy",
+          "signal-024.npy",
+          "signal-025.npy",
+          "signal-026.npy",
+          "signal-027.npy",
+          "signal-028.npy",
+          "signal-029.npy",
+          "signal-030.npy",
+          "signal-031.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "e866ed2152e0c4dd12f2014e525e5c6ab96ffcb6c84aec30d0125e6f82774520",
+          "signal-001.npy": "030aa3d66b38fe184c4b063adc0cfe927d3bdc76c498f4b036e2de3d89aaf370",
+          "signal-002.npy": "6675b2c62fdaee6c089fccd9f8e6c1ea26cc05eba15ba2ca5eeb66ae009b1887",
+          "signal-003.npy": "c853a3fd5c3d4d59f601c4696d1c704adb6afba21252599f11d680becc9f6e8d",
+          "signal-004.npy": "1bd4b6f53e82ea32cba9ddccf1db50849a271a14ba0dc861903d2b2d235a3933",
+          "signal-005.npy": "8755286551978c965aeb8503cf047808901930c77e0d6b933efb3c3ba2911864",
+          "signal-006.npy": "3e85c1dc74e29999e6ee4946ec14e0cfb06417bf65a0e304908c5fe08b98bd9c",
+          "signal-007.npy": "99dc79a79f6db2d34386022d1f9a5ffbd94e47ff6ab7c3a173f790078566e8e4",
+          "signal-008.npy": "c66749a15ade0253cbcd3b1158250692409e70f334c623fe61c2ee3cb9cfe0e9",
+          "signal-009.npy": "d87e84e7776f04789e4ba067187c7c93cf111cced9dd545ed9183c28d55d497a",
+          "signal-010.npy": "43790c2957b966a01f8a1b6abdf474673d82c8423e2c15484ffcf0de68996f12",
+          "signal-011.npy": "22bdb5a24c11737a73f030edec4f966cfe16309f5f5c2a055e1b72cdb16b1cad",
+          "signal-012.npy": "5fbef231f5d3e3a5610c5eeb315f1fe879eee4efc20e626964563e5c43fb3457",
+          "signal-013.npy": "5dd1787d0bf6bf7451ac7a4cdff6942aa50252ac494e87c5188e3ab79ab378b9",
+          "signal-014.npy": "86a76efd900f9d7bd5d0974ebf0e8d5d131231655463ed2512697776335642a7",
+          "signal-015.npy": "ce52a33620704f95013b6f8449ced78152c1b0d82cbc1f4a1535ea79616c4016",
+          "signal-016.npy": "1f849dedb51fb748165856a688b65ed3aee2fcae075117e169530cc4f35f40d2",
+          "signal-017.npy": "ebed770a0a46b2dda4d3244bc9426f00a700147cfb7e8d9fea5b0ff9c122f87c",
+          "signal-018.npy": "da88822d21f99b97ea8cb52988254178b5015249eafd2c59218e998fd0649571",
+          "signal-019.npy": "d19b0b29e1bc54420f1c48c2b6f785937e9eecb7a19bcbd1cd8c95c2cddb3d2e",
+          "signal-020.npy": "319b6198f4def619993828ce7715d057233737010dd3cb18cdd62d89a3b9843f",
+          "signal-021.npy": "96cff06f50612751b89b344645a0d305b7298e1e2ec1436c2833d2ca85539b63",
+          "signal-022.npy": "caba083de81f9c5839a3526472df3ecfbc6a7d225cb01d11191488c2329a99d1",
+          "signal-023.npy": "9013010315787b99012e03c747151f2af402e519f65891d7d3f9623c4b7c423d",
+          "signal-024.npy": "1230162d91efdbdccab8b43b2512382ed9655653025379e058d6d7e888bbb452",
+          "signal-025.npy": "6e4d983e4d677d7009a81323a73dc05c3ec99a6d72a5bbab24a34403891bc05a",
+          "signal-026.npy": "79347f7fd0b24fb6516dc142c64813f9c5be338b23a775c1f5f666c12bdb05ae",
+          "signal-027.npy": "95e971be9800db1ebeca4bd46cac892e345b1158ff273b89dbe3af6efcba48f8",
+          "signal-028.npy": "51db828f70d989c413bec788d60f149440e72e6f6b73e862982e2d0b43d6c520",
+          "signal-029.npy": "5a95fcfa9dbc7273f1ceda31736ffebd5fc43a25f74558fa416370d8d458441f",
+          "signal-030.npy": "17d27cd858b1bfac7a0814546e061b0484271b351d10fa9893c2b14f076a8fbd",
+          "signal-031.npy": "4ccd7a9ad35921da36339ad72fe413eecf2f23f59ff7f7dd00a75d83faa79fe1",
+          "window.npy": "149619160accc58f4b08791132c167a04dba63ba875ec815a9aee726b9975dcb"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n32768-w4096-f32-s2030\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n32768-w4096-f32-s2030",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "evaluate/lowpass/n32768-w4096-f32-s2030/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n32768-w4096-f32-s2030",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.3499465056909798e-07,
+          "allowed_residual": 1.2264568091157427e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "evaluate/lowpass/n32768-w4096-f32-s2031/fft_single",
+      "entity": "lowpass/n32768-w4096-f32-s2031",
+      "family": "lowpass",
+      "partition": "evaluate",
+      "profile": "lowpass/n32768-w4096-f32",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 32768,
+          "window_length": 4096,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 2031
+        },
+        "signal_files": [
+          "signal-000.npy",
+          "signal-001.npy",
+          "signal-002.npy",
+          "signal-003.npy",
+          "signal-004.npy",
+          "signal-005.npy",
+          "signal-006.npy",
+          "signal-007.npy",
+          "signal-008.npy",
+          "signal-009.npy",
+          "signal-010.npy",
+          "signal-011.npy",
+          "signal-012.npy",
+          "signal-013.npy",
+          "signal-014.npy",
+          "signal-015.npy",
+          "signal-016.npy",
+          "signal-017.npy",
+          "signal-018.npy",
+          "signal-019.npy",
+          "signal-020.npy",
+          "signal-021.npy",
+          "signal-022.npy",
+          "signal-023.npy",
+          "signal-024.npy",
+          "signal-025.npy",
+          "signal-026.npy",
+          "signal-027.npy",
+          "signal-028.npy",
+          "signal-029.npy",
+          "signal-030.npy",
+          "signal-031.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "e17e7e959493ba1dfb9e133a0d1df8699c454d1d7aa270e52c55affb8b7386c3",
+          "signal-001.npy": "c25f393361a8ac399b6e95c02d7c79f2bf3735a1cd1e2e8b0e0f2c0728668799",
+          "signal-002.npy": "90cc18e90c7e859247324f7bf3d7310d0f827eddb026f74dea44e71e0719d234",
+          "signal-003.npy": "3d0524f2f1d50a23058fff5319d73bb57778365dbf62864e58229c8449581f9e",
+          "signal-004.npy": "6e425af70832079ad8563835f6b6a480c44eb0c1fb509f8bbb1fb42ba619ad4f",
+          "signal-005.npy": "2fba3f5c99185727845218db0726ada02a433fb3d727bbddffbbe38e40d9d01a",
+          "signal-006.npy": "c059164076d3b643c5717b7e2a06301f25439f7c54c49491aede12f66ac0c873",
+          "signal-007.npy": "5be6bff6fa2aaa9623acfba5bc8e1de1f478b8e97d983e4f9691cf1804764ef0",
+          "signal-008.npy": "ed3b44150e9afff70ab852f8a4896aee6c6ed619b4cb233b2166ff1f44468c5b",
+          "signal-009.npy": "b0998af378ed62c453b34827871b50c39132d8ba30b07ef4e829eb620d2b0acc",
+          "signal-010.npy": "18415a3c21e0546ff00f656e2f4c76f903131501e5abf36fab6f42b331be2169",
+          "signal-011.npy": "7d9872f456e74ad37f65e6a7516b6eb029a48f9cda625ab81cc34fd1d0254f7b",
+          "signal-012.npy": "7bd23d66a01d6f175fedae1655a9a2fc7b70a2a4da9612b402f56e5d8f886c4a",
+          "signal-013.npy": "81be759a04a391cdf1445bf9066557011df523ec064c9db6ebc167aa7ddca0db",
+          "signal-014.npy": "33a86f5edf0ab6f59c2f7f02f3509648fa7640724c7e6307b8d4f93cda3c4db3",
+          "signal-015.npy": "a46a08b0ee6b6ead16e780ccc4e6d7d016a7c05bf32d0c6fef549d24f0b56540",
+          "signal-016.npy": "3acb267ccc3b11a24fb0fa3a42f77f2727663dfda1f0262bca3e51ac7bd05e4d",
+          "signal-017.npy": "81bb63a287c6645d96f23bb702eeba2843d25832f3551e6c2754c7aeb2bb0c80",
+          "signal-018.npy": "423e8d0071ecdcbc98c50069c94cbfafe869b7903b22a60fb5137f829bee1e87",
+          "signal-019.npy": "7be1313134d1df24284930c1e62e042f863c3f96bcb7cbf19c89111a0116b72a",
+          "signal-020.npy": "bd468c11ab20a688ae5caaadd3a315e997431ad84a1b4db6dc6646e2a87a87cf",
+          "signal-021.npy": "dac3ac69457aa5fc96cc73cb6063e56d341e954a7f8e27922a7a44a596843429",
+          "signal-022.npy": "bf9061facd15606e38afe3a047234d5d94fc15919be550806e8f5a8a377d0701",
+          "signal-023.npy": "7f1a9d4461f55af286c5400f4ee71d6e2f82933cb9d8c3bb0f614f4be60bee5b",
+          "signal-024.npy": "eaeb191ce7b28eb7ffe4decd578d40f80f147e4aeb53c6751b7ea850c1cf4841",
+          "signal-025.npy": "c1760840586c3abedc1129a5b6ef150b905ebe9a34662e3311e1006c27a08910",
+          "signal-026.npy": "5ccaa910215ab02d16ded24db74a19379d9e90a419fad37630f0b9f91fa36c8c",
+          "signal-027.npy": "b6345c3cd64a60b6eea4ceece994bb2512695bf0ce9d4d8d123d77b2f02711d3",
+          "signal-028.npy": "fe101c513c3c92afe5a56a14c9ed9cccf12f461200daf4a59ad80968835244b7",
+          "signal-029.npy": "e975f89898decc8c1afd4406eb8499e999c76fe318b3771301f18b294689c031",
+          "signal-030.npy": "4190e810f56e69aad7f1c27d4093807694b2ffd11dd1610e29be770eee6beae9",
+          "signal-031.npy": "13a62b99b8f938a9ffc3a7cdb877acf33607d8ffbcd834dfdbf8d1e8ddf72088",
+          "window.npy": "149619160accc58f4b08791132c167a04dba63ba875ec815a9aee726b9975dcb"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n32768-w4096-f32-s2031\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n32768-w4096-f32-s2031",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "evaluate/lowpass/n32768-w4096-f32-s2031/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n32768-w4096-f32-s2031",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.2784608793836583e-07,
+          "allowed_residual": 1.1748428547264197e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "evaluate/lowpass/n32768-w4096-f32-s2032/fft_single",
+      "entity": "lowpass/n32768-w4096-f32-s2032",
+      "family": "lowpass",
+      "partition": "evaluate",
+      "profile": "lowpass/n32768-w4096-f32",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 32768,
+          "window_length": 4096,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 2032
+        },
+        "signal_files": [
+          "signal-000.npy",
+          "signal-001.npy",
+          "signal-002.npy",
+          "signal-003.npy",
+          "signal-004.npy",
+          "signal-005.npy",
+          "signal-006.npy",
+          "signal-007.npy",
+          "signal-008.npy",
+          "signal-009.npy",
+          "signal-010.npy",
+          "signal-011.npy",
+          "signal-012.npy",
+          "signal-013.npy",
+          "signal-014.npy",
+          "signal-015.npy",
+          "signal-016.npy",
+          "signal-017.npy",
+          "signal-018.npy",
+          "signal-019.npy",
+          "signal-020.npy",
+          "signal-021.npy",
+          "signal-022.npy",
+          "signal-023.npy",
+          "signal-024.npy",
+          "signal-025.npy",
+          "signal-026.npy",
+          "signal-027.npy",
+          "signal-028.npy",
+          "signal-029.npy",
+          "signal-030.npy",
+          "signal-031.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "3aef25ef75e965b45427d5b8edd96a0c7a73d613a965a587b3904443536834d8",
+          "signal-001.npy": "38f3c0916dad47a5a256931bd48a5b3d0ae562833e3c24fcb6d78109facec801",
+          "signal-002.npy": "a23069e0339a0651a31b714f8e7b344576508b6ee0ce72f580dfcf271a4de09a",
+          "signal-003.npy": "fa160a2e43e15962c68b9919650cc90dcdacaabeb72ec1810a2befec27d793c8",
+          "signal-004.npy": "b5f6e0ee3f1f2e039cc9a307adeb6bf1986dbd38b8a1c01cf90040a2bc66368d",
+          "signal-005.npy": "5353d7451b3d4e72ff1e64a2fb687051ce59171a39f09b5b127938d801e72124",
+          "signal-006.npy": "ab5308ba8569eba0fec39259ec6720eaac666646e77708928029d89c812b717d",
+          "signal-007.npy": "94e8757c16775446bd5a4f821c6f23faa0bd315ccb9b6df282db27283ecb29c4",
+          "signal-008.npy": "7722231694d1d55980e4a75fa6f8e140f3a8de9e867636fd8e5e0b996d790f4b",
+          "signal-009.npy": "c5c277d54f4d803eb394ff91d76647d2a628e573615acb0bf2befd17c5d3e855",
+          "signal-010.npy": "c8d0c16834936b1307d160aaf756ceae36cb46c5b9ca3dd6aad683a3f82d44fb",
+          "signal-011.npy": "c2b32eaab385255dd13ed077b6cd036836b9fe8226e827eead355ea4b7a8f008",
+          "signal-012.npy": "d2c5f681a4e59464510e1fa631d6d5d4742bef84a1e2cb4405feb867f550e59b",
+          "signal-013.npy": "a03ff1894bb5bf5c3c5da8ad17a660cf8e5ffb08d8d8301dc5c70be7b57b1b59",
+          "signal-014.npy": "67a0cec282cb56ddb5314a79d145c8132b467512b9b6c43a26a4f6c24fa84896",
+          "signal-015.npy": "2bd1a6be4be168d0f06020b82eec79192a44486cb2b8b47e601706634eb74bab",
+          "signal-016.npy": "f506bae52961ee7491a8a2e0b3ff5d46be555f81c2448974d81d17b99858b9d8",
+          "signal-017.npy": "9a05f4041472da15de8cd5da03703ad5f49518fd6ef44b1d0275911173b1bba4",
+          "signal-018.npy": "a61a01362cfabff101b2c8554ae08f0de518ad4829ed8779662f630ff69a8d75",
+          "signal-019.npy": "a00479b78fbf128a0dc0096469b674e9e190bc3e83e519fe642de8494b752236",
+          "signal-020.npy": "d3cf460a2fe309459663b016d4c3e9fbcb670bd7af694ad77af80b86f38539fc",
+          "signal-021.npy": "1fda1b821aa588e70a55d69cf2b779a25f03f1ddf4fa7ea945e221ba6ab081ba",
+          "signal-022.npy": "20817eb2b898639d21655c075a6e911b0de1606b892d69f92463facf63e53387",
+          "signal-023.npy": "6f8353a3d4995b1ee3a351c5b7e787b313ef649785661d7f6fa7d8013a8d56e7",
+          "signal-024.npy": "eab4019b5755e8d4a876526ccbafc026621e815de4400a0fe63686af768995ff",
+          "signal-025.npy": "1bb3fc505f82b4ce64e54ad2d5ac5fa7731dddde484f4dbfe80a0e3439bab47a",
+          "signal-026.npy": "88e56933bca4e5f0c92c51047c015a4a5ab24bd13fcbb436613dcb4e7c87bd11",
+          "signal-027.npy": "121d196cc4482bb9e7ce80bdb8d40b08adabaa28abede3b1a5d190bb0e5bab80",
+          "signal-028.npy": "e7530cb7ad2e92aa4f7247728ead1cc94c72344eacb6e2b98f7a691c7007f2f5",
+          "signal-029.npy": "363c62a44f62cac10452831a35519295fcda65148e7d9c5813df1ec49aa2922d",
+          "signal-030.npy": "a32bdd0c44eef34734e962bfbcac24cd4bb6e396bf57915675c882064e658375",
+          "signal-031.npy": "75ada989867fbc91533bf786c26cc9e45b8338414609540b2539b347561d8406",
+          "window.npy": "149619160accc58f4b08791132c167a04dba63ba875ec815a9aee726b9975dcb"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n32768-w4096-f32-s2032\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n32768-w4096-f32-s2032",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "evaluate/lowpass/n32768-w4096-f32-s2032/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n32768-w4096-f32-s2032",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.296143707918418e-07,
+          "allowed_residual": 1.1818227804950284e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "evaluate/lowpass/n32768-w4096-f32-s2033/fft_single",
+      "entity": "lowpass/n32768-w4096-f32-s2033",
+      "family": "lowpass",
+      "partition": "evaluate",
+      "profile": "lowpass/n32768-w4096-f32",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 32768,
+          "window_length": 4096,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 2033
+        },
+        "signal_files": [
+          "signal-000.npy",
+          "signal-001.npy",
+          "signal-002.npy",
+          "signal-003.npy",
+          "signal-004.npy",
+          "signal-005.npy",
+          "signal-006.npy",
+          "signal-007.npy",
+          "signal-008.npy",
+          "signal-009.npy",
+          "signal-010.npy",
+          "signal-011.npy",
+          "signal-012.npy",
+          "signal-013.npy",
+          "signal-014.npy",
+          "signal-015.npy",
+          "signal-016.npy",
+          "signal-017.npy",
+          "signal-018.npy",
+          "signal-019.npy",
+          "signal-020.npy",
+          "signal-021.npy",
+          "signal-022.npy",
+          "signal-023.npy",
+          "signal-024.npy",
+          "signal-025.npy",
+          "signal-026.npy",
+          "signal-027.npy",
+          "signal-028.npy",
+          "signal-029.npy",
+          "signal-030.npy",
+          "signal-031.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "62beb1213eb1fe19374d0e215bdc7d2946b1ecf238a72fb2ce822fa901fad5ff",
+          "signal-001.npy": "8bef832ce8e9c5f896bd105ff639920994687302cd73b941122cde4f2ece4740",
+          "signal-002.npy": "75e993417ac1d66b2280090a1334e1faa3d24cf0d4c1d8d03cb1f7919e104c6c",
+          "signal-003.npy": "630da52432bbe3bb4ba202c4282cb892410eece256676f9e801fb96d17dae469",
+          "signal-004.npy": "8f1583ade2089c614bec3d11fde6d5bae7b7ae69580a70165505aa2489cd8ae9",
+          "signal-005.npy": "bcf6b72c7d0d441e4b7a925c27a1603fd4a92eff4c1e69cae5e31d771ab29bee",
+          "signal-006.npy": "369adef7f65b76662cccf227a3cc41713c08ef9034913d29f5b2948c2d960546",
+          "signal-007.npy": "0874faebff51d08a262a2c457a90962e46f5756f360dbbde45f21f8843bfd626",
+          "signal-008.npy": "578dd98e9bd5900e4a8511b09b007a0cf60bc7c1291fdbdad9bb67e040f430cb",
+          "signal-009.npy": "b138ca9efc8cf275be6a9410c7a92e1cd9683e13400c81373066d46bf7b11857",
+          "signal-010.npy": "5a6607e6d7233119b7620e94e1674064eb98defcbdb04a0020316b0e8daae0db",
+          "signal-011.npy": "a219f751e78e59cbf847d812890e7d88f954ceabd9e8f4605221f97bbfdcb956",
+          "signal-012.npy": "b1384ff9c121456359d9420941b5201f506d919e0a70d3ccb84d3da54cef52b7",
+          "signal-013.npy": "c683eab1d484e8be675d9c568f9a365697a1995a78a7499acf57949e71dc6ef3",
+          "signal-014.npy": "bf6a7c1d8c32cfe1e7f0b303b644c3397dd12f96827a732f002499fa3b96dc53",
+          "signal-015.npy": "4636e4ddac698e9369d0ea34e13e63c480d8ecc6de75c5149191697ecbd2512c",
+          "signal-016.npy": "e7ac59730da8adc14d2a8e6929617343a21a154d2603fd9e0ad3dc1fa084df12",
+          "signal-017.npy": "a4c1504ad99e95a34f21ae151586b4d308fbfb89de76dd4ba8fb805d9cbaa6a2",
+          "signal-018.npy": "96f96b9c9a8ca8817cae95f995204812b72441bffb8159cd8579051d22671058",
+          "signal-019.npy": "479cb3aeb72518c155710c289bb21278c072434eecdd246ff23a6657231cf9f8",
+          "signal-020.npy": "883baa3ee1d227592055d7ceed8d8245364bf160cece14bde42ec0145198fd16",
+          "signal-021.npy": "306d9cec95f28baca8cfc06832b728fe3d8e2203a26df6056f72e1a37df70bd3",
+          "signal-022.npy": "de56b35c15a0a3c8a31a6d03069e8584fbbf5a0c5fc1689af13c8b09aa32b6e5",
+          "signal-023.npy": "8e6a626c242386703926f3c6e6696a2e60fd186c7e5b59a8579fc9a81886d725",
+          "signal-024.npy": "c9c4bcb6100cec0f0e311028aec9d9931d06febc6c850785e0d006bb6f318561",
+          "signal-025.npy": "e5ff087d20be5a4722a1f402def5cf6e0ba0dcbc99e3fe59ece1372c9cb5bb1e",
+          "signal-026.npy": "4406aeb5604ffd896d8c061b7c2347e0d49cf36c772d84f0505e056a6e0f5d5d",
+          "signal-027.npy": "4e8e889c32b7cc3a6f92aa9a33f877c0af3402d643d234edbd97a7546c443d82",
+          "signal-028.npy": "efbc7c49b702b6730982b18ded07b0578fcec8740905010ccc2ce9655af6efe5",
+          "signal-029.npy": "28b12b271bfd74596983232c40ff547b26217cc27b22bc42f3c6547b12c42084",
+          "signal-030.npy": "8e34a2a67218bc124842fcd1fcad3ab92505c95b94f0a37ec82a6cd6b779314a",
+          "signal-031.npy": "e64d5de57fb598ef45748bdab77d3dae553484fb817caed28353a9d4abbb8275",
+          "window.npy": "149619160accc58f4b08791132c167a04dba63ba875ec815a9aee726b9975dcb"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n32768-w4096-f32-s2033\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n32768-w4096-f32-s2033",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "evaluate/lowpass/n32768-w4096-f32-s2033/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n32768-w4096-f32-s2033",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.343684533638978e-07,
+          "allowed_residual": 1.213079264049307e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "fit/lowpass/n131072-w16384-f1-s1040/fft_single",
+      "entity": "lowpass/n131072-w16384-f1-s1040",
+      "family": "lowpass",
+      "partition": "fit",
+      "profile": "lowpass/n131072-w16384-f1",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 131072,
+          "window_length": 16384,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 1040
+        },
+        "signal_files": [
+          "signal-000.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "7f16ab0191205a92cb8694614ef9585c9c5a68bebe39d300f48b89c0c8065949",
+          "window.npy": "c770185199df8f84990f8a462642ccce1745e9c946e09aa78cb995647294811d"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\fit\\lowpass\\n131072-w16384-f1-s1040\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\fit\\lowpass\\n131072-w16384-f1-s1040",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "fit/lowpass/n131072-w16384-f1-s1040/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n131072-w16384-f1-s1040",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.52366985695096e-07,
+          "allowed_residual": 1.2613403025381876e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "fit/lowpass/n131072-w16384-f1-s1041/fft_single",
+      "entity": "lowpass/n131072-w16384-f1-s1041",
+      "family": "lowpass",
+      "partition": "fit",
+      "profile": "lowpass/n131072-w16384-f1",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 131072,
+          "window_length": 16384,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 1041
+        },
+        "signal_files": [
+          "signal-000.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "12ba850f03093519a4eace7c1c7988732616b8e8e09cbd2b78d79bc7623ecf5c",
+          "window.npy": "c770185199df8f84990f8a462642ccce1745e9c946e09aa78cb995647294811d"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\fit\\lowpass\\n131072-w16384-f1-s1041\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\fit\\lowpass\\n131072-w16384-f1-s1041",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "fit/lowpass/n131072-w16384-f1-s1041/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n131072-w16384-f1-s1041",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.6952951509274783e-07,
+          "allowed_residual": 1.232927512546652e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "evaluate/lowpass/n131072-w16384-f1-s2040/fft_single",
+      "entity": "lowpass/n131072-w16384-f1-s2040",
+      "family": "lowpass",
+      "partition": "evaluate",
+      "profile": "lowpass/n131072-w16384-f1",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 131072,
+          "window_length": 16384,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 2040
+        },
+        "signal_files": [
+          "signal-000.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "1dd58f154d99c9c45bca6aa22d6d042ae76d9aaf9b30743537c52e8ae8bc0a45",
+          "window.npy": "c770185199df8f84990f8a462642ccce1745e9c946e09aa78cb995647294811d"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n131072-w16384-f1-s2040\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n131072-w16384-f1-s2040",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "evaluate/lowpass/n131072-w16384-f1-s2040/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n131072-w16384-f1-s2040",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.6106202704868622e-07,
+          "allowed_residual": 1.1900795842980638e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "evaluate/lowpass/n131072-w16384-f1-s2041/fft_single",
+      "entity": "lowpass/n131072-w16384-f1-s2041",
+      "family": "lowpass",
+      "partition": "evaluate",
+      "profile": "lowpass/n131072-w16384-f1",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 131072,
+          "window_length": 16384,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 2041
+        },
+        "signal_files": [
+          "signal-000.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "5d3d2b7a1b9f4754e962f10f2df2e542e47b400acb7b5482035c5479967f1a8d",
+          "window.npy": "c770185199df8f84990f8a462642ccce1745e9c946e09aa78cb995647294811d"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n131072-w16384-f1-s2041\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n131072-w16384-f1-s2041",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "evaluate/lowpass/n131072-w16384-f1-s2041/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n131072-w16384-f1-s2041",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.4539185189121895e-07,
+          "allowed_residual": 1.2397867301591045e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "evaluate/lowpass/n131072-w16384-f1-s2042/fft_single",
+      "entity": "lowpass/n131072-w16384-f1-s2042",
+      "family": "lowpass",
+      "partition": "evaluate",
+      "profile": "lowpass/n131072-w16384-f1",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 131072,
+          "window_length": 16384,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 2042
+        },
+        "signal_files": [
+          "signal-000.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "5e36743e64b73024badd785a7d640421b41630c33e57b3e72fde4ea2a6aae298",
+          "window.npy": "c770185199df8f84990f8a462642ccce1745e9c946e09aa78cb995647294811d"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n131072-w16384-f1-s2042\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n131072-w16384-f1-s2042",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "evaluate/lowpass/n131072-w16384-f1-s2042/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n131072-w16384-f1-s2042",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.6244883727090098e-07,
+          "allowed_residual": 1.2765057278093187e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "evaluate/lowpass/n131072-w16384-f1-s2043/fft_single",
+      "entity": "lowpass/n131072-w16384-f1-s2043",
+      "family": "lowpass",
+      "partition": "evaluate",
+      "profile": "lowpass/n131072-w16384-f1",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 131072,
+          "window_length": 16384,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 2043
+        },
+        "signal_files": [
+          "signal-000.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "70de682f8bf984194cc81b5363baf33ec0b9537ab336bdeff067a2f3e939f178",
+          "window.npy": "c770185199df8f84990f8a462642ccce1745e9c946e09aa78cb995647294811d"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n131072-w16384-f1-s2043\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n131072-w16384-f1-s2043",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "evaluate/lowpass/n131072-w16384-f1-s2043/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n131072-w16384-f1-s2043",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.482142328868008e-07,
+          "allowed_residual": 1.1788545515926749e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "fit/lowpass/n131072-w16384-f32-s1050/fft_single",
+      "entity": "lowpass/n131072-w16384-f32-s1050",
+      "family": "lowpass",
+      "partition": "fit",
+      "profile": "lowpass/n131072-w16384-f32",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 131072,
+          "window_length": 16384,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 1050
+        },
+        "signal_files": [
+          "signal-000.npy",
+          "signal-001.npy",
+          "signal-002.npy",
+          "signal-003.npy",
+          "signal-004.npy",
+          "signal-005.npy",
+          "signal-006.npy",
+          "signal-007.npy",
+          "signal-008.npy",
+          "signal-009.npy",
+          "signal-010.npy",
+          "signal-011.npy",
+          "signal-012.npy",
+          "signal-013.npy",
+          "signal-014.npy",
+          "signal-015.npy",
+          "signal-016.npy",
+          "signal-017.npy",
+          "signal-018.npy",
+          "signal-019.npy",
+          "signal-020.npy",
+          "signal-021.npy",
+          "signal-022.npy",
+          "signal-023.npy",
+          "signal-024.npy",
+          "signal-025.npy",
+          "signal-026.npy",
+          "signal-027.npy",
+          "signal-028.npy",
+          "signal-029.npy",
+          "signal-030.npy",
+          "signal-031.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "9c8a3412fee5c6b598f1bf84e019ffac3fa6d85d6499676bb21c4aa0fc94f54b",
+          "signal-001.npy": "203da2027c83e8319718899fc2a3061219959f67073e6d57d78056929c075cf7",
+          "signal-002.npy": "5ec294f0520e3cb97a77bd4dd40f3dc47ee994e2667db6535b5214be65c663ef",
+          "signal-003.npy": "173528ea6c427d0a19f2ebe609a2c13b919b896308df5eb23be380426397bfca",
+          "signal-004.npy": "77d68dc99e5109ea1cc2f67785d824d9c39ef794dce443820fc325b49eb9d593",
+          "signal-005.npy": "88f29d9afff32d008d3b59b9880e66f3d61738a4bde0e00965719f195d8b7ef4",
+          "signal-006.npy": "16f62e6014f4aaa4672cd72658d4831c22cc20da5195f9570218bfe67df8da6c",
+          "signal-007.npy": "e715e92e519b8ce7cfc4ddf2255dcdcb2e11b634d10121ebc542af64366cfb68",
+          "signal-008.npy": "e04c95e410bf72e15b89f12c18f69c107d227d63a60014fa5e97bfe6757bbf20",
+          "signal-009.npy": "0c30f72c98bb3f0af861f10948f316b70ba92e0174beb9f8421dfc6b9049d98a",
+          "signal-010.npy": "60d6df908fc2718af2618c5178f570bd0623fd288034f38c74cd8d1561f0dad4",
+          "signal-011.npy": "0900aff6b516ebfa6dba5fbeaf42560b08e23bbff184ac0a312fe0e16b23ec5f",
+          "signal-012.npy": "2fbb2fae708ffb43ba93713896fcf490db5d9706da739bc31dcbd94276bc4e04",
+          "signal-013.npy": "bbaa01e00305698c79d15f2c2427f99fda291328f80a15293bad3ef633d0c50a",
+          "signal-014.npy": "0fabff265ef0c84a764ad581e149939fc46ce27c993365a7816e192c44862bc8",
+          "signal-015.npy": "a52aabbace0300fa400650e3f65e784729ac8cf0ede4989610428a3b0f0f54bd",
+          "signal-016.npy": "343d283b74a7ca7305d8e5df80c587f0abd471e9756f8f84be69287477858af1",
+          "signal-017.npy": "dc5b570ee6199e16da7b8fc8dc2b5653d1cce02f049af2142f21ade8af753641",
+          "signal-018.npy": "da721d4ff00b4f73f977a6b5b1c7bfd6d70a593ba9df6c71742c4aa53c9d8d66",
+          "signal-019.npy": "465bfe66824629cee0865992e07deae227d8227152b70f32b705d206bdb9fafc",
+          "signal-020.npy": "436016455bebc7160057468c16e403b5b368072b30eca5a75c6215a80b9663f9",
+          "signal-021.npy": "b855c612022e48e3d6b5e0e02d6922e6a9d9003d12b5625da35a0e49d04d5c44",
+          "signal-022.npy": "a63a50e7c34c47de7e1e75c77404039c5f35d16d16425198eebc37fcf98d03f7",
+          "signal-023.npy": "082dcea4da54ac2a30b98a3a1a837d10d28ae63931547111abba542c5078c7ae",
+          "signal-024.npy": "099456fe9ed3d198fd8432bf2129815f2829f077908dc6481cd00d1e4d6ebac3",
+          "signal-025.npy": "2d70fcd3c56a5f347a7a6c642ced44c47d156379d289e155f6b8ccd94074398c",
+          "signal-026.npy": "5bf83ffc88cecc7525f003ce59b594bcb6e5489c0f0615a9a002dc334a386b0b",
+          "signal-027.npy": "0f229dcbc875f32c11ad0e424b19b88618e0d4cef8badeb308507d74e84fd19f",
+          "signal-028.npy": "6dbad2cebb0bfccc2aa06796fa16da34031866d4d03d196cb41e6db238c07005",
+          "signal-029.npy": "127f9f74b9911a8c279c55c24c5d284b08f84d2e5e7865926c635c94b037a660",
+          "signal-030.npy": "4f81a1d8edab11f07b63e8cbd490a972a7cd33361e87ede00aafd95283dc2e37",
+          "signal-031.npy": "56ae666180fe3f1953ccfe2eae90fe691ae15a9d15b2b1c8dbe245a57c5a593b",
+          "window.npy": "c770185199df8f84990f8a462642ccce1745e9c946e09aa78cb995647294811d"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\fit\\lowpass\\n131072-w16384-f32-s1050\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\fit\\lowpass\\n131072-w16384-f32-s1050",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "fit/lowpass/n131072-w16384-f32-s1050/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n131072-w16384-f32-s1050",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.4525628089234743e-07,
+          "allowed_residual": 1.2238043947486145e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "fit/lowpass/n131072-w16384-f32-s1051/fft_single",
+      "entity": "lowpass/n131072-w16384-f32-s1051",
+      "family": "lowpass",
+      "partition": "fit",
+      "profile": "lowpass/n131072-w16384-f32",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 131072,
+          "window_length": 16384,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 1051
+        },
+        "signal_files": [
+          "signal-000.npy",
+          "signal-001.npy",
+          "signal-002.npy",
+          "signal-003.npy",
+          "signal-004.npy",
+          "signal-005.npy",
+          "signal-006.npy",
+          "signal-007.npy",
+          "signal-008.npy",
+          "signal-009.npy",
+          "signal-010.npy",
+          "signal-011.npy",
+          "signal-012.npy",
+          "signal-013.npy",
+          "signal-014.npy",
+          "signal-015.npy",
+          "signal-016.npy",
+          "signal-017.npy",
+          "signal-018.npy",
+          "signal-019.npy",
+          "signal-020.npy",
+          "signal-021.npy",
+          "signal-022.npy",
+          "signal-023.npy",
+          "signal-024.npy",
+          "signal-025.npy",
+          "signal-026.npy",
+          "signal-027.npy",
+          "signal-028.npy",
+          "signal-029.npy",
+          "signal-030.npy",
+          "signal-031.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "022a53cdc1a23bab0fa41ddd6d9d5f8e125f9841ec6864320cb82bc40acd0e9c",
+          "signal-001.npy": "f076a3e686db0fb640c4bb8d46d8351f77a88aa176e331a54a73b689165ce690",
+          "signal-002.npy": "9f1582c9348a3d79ad9dc9826999413599231e74246b21fed7d9cebcbd2fdd45",
+          "signal-003.npy": "7c201cd3bcf29f490b48723effd4d67ba837d5017d1ea8d5dbc57ab180750531",
+          "signal-004.npy": "903d09265122e97894343361f897be2958638d369ac7776c468553ea141d6fc4",
+          "signal-005.npy": "c4d8c3006a9e2ffe2d49365241166c39cd5d8d1a6de6ae0cb7bd6f7eab2f4b30",
+          "signal-006.npy": "f5acb95382c9338de78b35fa5ed5c32d858e7c2d67e2edf73742b12fc2c76a0a",
+          "signal-007.npy": "f1fa362bcd37308e0b23e9a6c91513542ae12d0d54303a7853a2060ffe537188",
+          "signal-008.npy": "5b55313d8968ad258222979abf717d6768d6238267a56398036541b9e8ee0c1e",
+          "signal-009.npy": "881278ebd651929190be13d24c176a0aef4a9c404da5aaaf8b0a6ef45815c998",
+          "signal-010.npy": "5b3961056f916f1967a9a72695e333afa4093bd19d51703e6f4fc8fe3cc1827f",
+          "signal-011.npy": "63526c1a8546cbe3b9baee8812d7970d6e166a3d2336821f5d382119573bdb9e",
+          "signal-012.npy": "50439fba88783447d21ffe114bd979063193ecb4d92e95c003ddecf60a708e03",
+          "signal-013.npy": "95900fc922514b6bd9b9070555b672e96a2e20f76677bf13057cd4c411f5a350",
+          "signal-014.npy": "f60f27558662b3fa144aa9339aca44227237e0ae90fa7207aacf72153f7bc70c",
+          "signal-015.npy": "218fa4a84832caab54b53a7e0642d0420ad2fb4d27de4aa5c2f36150991b45a9",
+          "signal-016.npy": "b4d274bd29cfae9c8207c5fe3994a1bff14b0bfb8354b291dbf5b8fc6f5e3db8",
+          "signal-017.npy": "7ba5033e2efc9c8f1575be7893d7715defe116db8947931cb2335b00f9f9792f",
+          "signal-018.npy": "3c1bc3f696cd5ab77a185fe45fa44970cf4a197c151f9a73e6b643e082f96e2a",
+          "signal-019.npy": "b43fe45ceb7deddc86f97c8a9eb73662048a66e981e04622ca9c33faacc08c9b",
+          "signal-020.npy": "c362e6667981df921fda6ade62a58223346d288b8b1b79ef6187242247524957",
+          "signal-021.npy": "c7bbb258bb49ccbe0a9dafc4aca6f14d9baa03aa6aac59dbeea8ee449fa18c1d",
+          "signal-022.npy": "fcc9ae1d459203ec45fc88db82722848a815e6a7d513ed6781a721b1b64b3c49",
+          "signal-023.npy": "4b51ea25a3d77ac333032c1a1cf61a6e532b9994ae1e41409106376fca5bf7a8",
+          "signal-024.npy": "15d875f96d405382edbeec32bc952178b23e0b6e8cb2da86f676dd5145d810f0",
+          "signal-025.npy": "5709c96a7c29ed1c29abf2b93d5152812637668ee7150fcabd8f124d746fdc60",
+          "signal-026.npy": "c95d844bbe4a9933edf4a2ba23e27ce40f9dff3dbde51e682929ebb20595e2c6",
+          "signal-027.npy": "28b6a142256ab8375db7ea6416abb56edfb81b524b4c96f401ec722b5bc41609",
+          "signal-028.npy": "437929ac9f6d683861a5dfc3f8eb3a2eaded2cf4e28a9c1d38e2a89ecd975b88",
+          "signal-029.npy": "9cfabd0f8d997402224794f55b5a120e0bf1ed237fa05baf0f7f1c36cfc6c25a",
+          "signal-030.npy": "577ce93923c48fa5b1b6fafe4cdb4cc194181f51fbbb900561080e50511712b8",
+          "signal-031.npy": "d3d76e6e44c3cd4175a41671a841e30fb8b56753fc846ad1e605b39089a55a3a",
+          "window.npy": "c770185199df8f84990f8a462642ccce1745e9c946e09aa78cb995647294811d"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\fit\\lowpass\\n131072-w16384-f32-s1051\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\fit\\lowpass\\n131072-w16384-f32-s1051",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "fit/lowpass/n131072-w16384-f32-s1051/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n131072-w16384-f32-s1051",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.5243208295601107e-07,
+          "allowed_residual": 1.1900753088538766e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "evaluate/lowpass/n131072-w16384-f32-s2050/fft_single",
+      "entity": "lowpass/n131072-w16384-f32-s2050",
+      "family": "lowpass",
+      "partition": "evaluate",
+      "profile": "lowpass/n131072-w16384-f32",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 131072,
+          "window_length": 16384,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 2050
+        },
+        "signal_files": [
+          "signal-000.npy",
+          "signal-001.npy",
+          "signal-002.npy",
+          "signal-003.npy",
+          "signal-004.npy",
+          "signal-005.npy",
+          "signal-006.npy",
+          "signal-007.npy",
+          "signal-008.npy",
+          "signal-009.npy",
+          "signal-010.npy",
+          "signal-011.npy",
+          "signal-012.npy",
+          "signal-013.npy",
+          "signal-014.npy",
+          "signal-015.npy",
+          "signal-016.npy",
+          "signal-017.npy",
+          "signal-018.npy",
+          "signal-019.npy",
+          "signal-020.npy",
+          "signal-021.npy",
+          "signal-022.npy",
+          "signal-023.npy",
+          "signal-024.npy",
+          "signal-025.npy",
+          "signal-026.npy",
+          "signal-027.npy",
+          "signal-028.npy",
+          "signal-029.npy",
+          "signal-030.npy",
+          "signal-031.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "c9499af7ceaf89dc34e89f3d8117e9688324e9bc48463c6e18322cd92a931863",
+          "signal-001.npy": "dd40aa185087bffbc825005a7a38f6d6ab441f464b184934cd7f4d1e17696985",
+          "signal-002.npy": "0342b906adebc473f1b3f14765fc9969aa9d586350086f69376412784bed2fc5",
+          "signal-003.npy": "0c29683f1108ab1417d80aa2a46afd6b18ecb0969ea498056516a57ee3dd7a8a",
+          "signal-004.npy": "8f0d80eadfd5a58ffbfe815ac182c12ca548b335a34b4c7ac4e7007e4dbf09f2",
+          "signal-005.npy": "aa0ebc24bb29a776999910cc00e100c3555338cc77b0252f993147c18b46601c",
+          "signal-006.npy": "03ce76bc5ea94a410b408068a106f90c1f1445c8932f5ada042267991c6fc6a9",
+          "signal-007.npy": "2ea224d8df2c3c7082976d16bf4d60d9f0903a2d3f1a2a8c3ce2a142baae329b",
+          "signal-008.npy": "49294c04dfc77e532452c671a78145badfcb2f30b2bce81970afbd0168c02c23",
+          "signal-009.npy": "454c3ff4058ed390ad5faaacd6e5a87cc8699ed2d0cebf6dae60b4cab9e07791",
+          "signal-010.npy": "750821a0f6e4e149857e3d76cce924d9a104af462b277f114d04457e7a037906",
+          "signal-011.npy": "8f86c0cfd0e120538421debfb2133e702d33019bb3605119670018191446f7b8",
+          "signal-012.npy": "e17048ee2fd0756edbad6982bd74347ceca95f6c9914383f4735fdaf4df01045",
+          "signal-013.npy": "6a8363028289efddac1b68cd059e9f084ad673c696464e876556963cab2e0b8d",
+          "signal-014.npy": "b2dbd1cede31ae8e2fc7e496c634273e382cae76fedbaea8bdcc72a62fb5a7d7",
+          "signal-015.npy": "ee6838f2571111e428687c970eb5c9a1e4f9d920f41c7ed1b9ed486828bd7ee0",
+          "signal-016.npy": "78b45cd04b0de6aaf9fec7306d082a2afc58a636bcb3cacc6cd0bc9a5accfcf0",
+          "signal-017.npy": "08bb01aef5bc0c83db4b14bb28ba672c58f63ad2fc5bb168d49ac6973b28e486",
+          "signal-018.npy": "90bc08989dffee40fc581a8f6e2a4b9682336f1b1e21d3c70193f72cc96ec510",
+          "signal-019.npy": "215dd21834a68b19aeeac99d15b632178cb038ebbe371758b22600b1dae87609",
+          "signal-020.npy": "093a5f57f3f50ca4bcde260da4eb7b75efb8f954ce4dd65892fcdaad9e52d159",
+          "signal-021.npy": "f5c2a5ed86a9fb8b876a94da847bb24e33f596869cda4c5ade915943481d3570",
+          "signal-022.npy": "16669090b5edf0940f750e3b171e6036a0e79bf8a67dec470412a013ecdd3fad",
+          "signal-023.npy": "8900a288f3a5686791c94a71973f58a6a636fb9de83e5670a896185bfd67c3e3",
+          "signal-024.npy": "bf81b9c67f93dac60a46c740ff1882c76be8fb86399fd320e02d68c19185ad27",
+          "signal-025.npy": "681e5904abb1469776cdf104ebec9612b152df5b786deea41e96b877e689792a",
+          "signal-026.npy": "5eb7b06fc43675b63da12d7d6dcd1dd7b9cebac3745eb9a3a70db0cd582a3c06",
+          "signal-027.npy": "a0bebc084ec30fc39547be984ea95238d40858d83f2221878ed495faeb80734f",
+          "signal-028.npy": "6dfb5c6bdf7776287a13e020e447216e36359217dc8a0b6bffd511eb5816cd24",
+          "signal-029.npy": "ff59bd789732e29e603f12805b3486bc5965dde1cd5c45c61dc9de792c0e2acf",
+          "signal-030.npy": "dacb9c4995e3d354bff755fb86ff692b996e0cccd523ea4478e45fc434debb64",
+          "signal-031.npy": "10d6d304946a355cbe2f89f471913d274bb29d4e8fb61617ae3f21b578dfa1b2",
+          "window.npy": "c770185199df8f84990f8a462642ccce1745e9c946e09aa78cb995647294811d"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n131072-w16384-f32-s2050\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n131072-w16384-f32-s2050",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "evaluate/lowpass/n131072-w16384-f32-s2050/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n131072-w16384-f32-s2050",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.5569198108522642e-07,
+          "allowed_residual": 1.184174560210064e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "evaluate/lowpass/n131072-w16384-f32-s2051/fft_single",
+      "entity": "lowpass/n131072-w16384-f32-s2051",
+      "family": "lowpass",
+      "partition": "evaluate",
+      "profile": "lowpass/n131072-w16384-f32",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 131072,
+          "window_length": 16384,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 2051
+        },
+        "signal_files": [
+          "signal-000.npy",
+          "signal-001.npy",
+          "signal-002.npy",
+          "signal-003.npy",
+          "signal-004.npy",
+          "signal-005.npy",
+          "signal-006.npy",
+          "signal-007.npy",
+          "signal-008.npy",
+          "signal-009.npy",
+          "signal-010.npy",
+          "signal-011.npy",
+          "signal-012.npy",
+          "signal-013.npy",
+          "signal-014.npy",
+          "signal-015.npy",
+          "signal-016.npy",
+          "signal-017.npy",
+          "signal-018.npy",
+          "signal-019.npy",
+          "signal-020.npy",
+          "signal-021.npy",
+          "signal-022.npy",
+          "signal-023.npy",
+          "signal-024.npy",
+          "signal-025.npy",
+          "signal-026.npy",
+          "signal-027.npy",
+          "signal-028.npy",
+          "signal-029.npy",
+          "signal-030.npy",
+          "signal-031.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "9ca7d822db5a51cfd9a93307a3e86e3616224af904a1c01cbc5fbadfa52ddbac",
+          "signal-001.npy": "18881b73e5a6e4f8b366cc40760dcebba3888f9fab56639b0162a6e1147413a2",
+          "signal-002.npy": "b7298c300271899709ad920af82511ffa96669c5bf176c2e3bcf6731457dcc79",
+          "signal-003.npy": "326620a0c6905716376482f918af711c648848f2e4226275f1c6ea034da95444",
+          "signal-004.npy": "413a5afa9f81746764252970362c7665588e2cf2e39039d4329b5fd706c60245",
+          "signal-005.npy": "d042013df6ea55a2d1f7d7a8aa6e6a26a58252da0d977f232b1462a16b51ef5b",
+          "signal-006.npy": "0ee06cf65accff6fe2027dda3fb92db573898fd984d533f1b55c65e86d7135b3",
+          "signal-007.npy": "8a2d5c2cdaa792b586fdfb9fdff878a68b8a85153f740334ed4ebd53c371aca8",
+          "signal-008.npy": "1de3be087f0a71fc98d93725eee10bc1e22a3649ada4f35d25cfac97d0319751",
+          "signal-009.npy": "763e3b08a714d757b9d4c7343d9dd581bc7c95f322e7a5a5c30ae1882d22f5e8",
+          "signal-010.npy": "ec7b5789a7307293893f206fa109e878c757a1713222b21379804464b47f1035",
+          "signal-011.npy": "863f2a5ad72631d746844c69c8ea459bc88823757d98050e988a56b466b34323",
+          "signal-012.npy": "0283e4c9f5af2f923a6e6a3f82a1d03f8d5657ca244e1f05a5fd52a7ddc5989e",
+          "signal-013.npy": "99cb621f5fa31ec0ff91614654bf452f5e8ce607e31a28f42f99cc1b59544485",
+          "signal-014.npy": "f72970eb98f6f5c31316921ced2f946d6bd088622642e40a269e047611184d00",
+          "signal-015.npy": "defba1604de7994b40e14ea87c9e1dab955fbf404544361fa74caf94f3745026",
+          "signal-016.npy": "9021448d2df503bdef0998639b1b96f47092c02159160f24da60870f0f704ac7",
+          "signal-017.npy": "ac916b58365ab512c06809107abc3a964a0c9936628743e8dfcbf789abdecdcb",
+          "signal-018.npy": "6e568d2eeb1649616f5f4db7cbf69ceb44d92aa9a7ed5d2665a09bff25efccc0",
+          "signal-019.npy": "fb6f3f94ae4075a583573a4f4a09922a7aa744a8254a60c47b7b8acdc307bb88",
+          "signal-020.npy": "81d4e1fbb74b87251d1bbab26a9c385ff6788782a7a78129ff776a31d5be3357",
+          "signal-021.npy": "e8328d02c3bf006fc8e33ceacf9d9f19ec654e711436bf9cbbaeb5031e3e54d3",
+          "signal-022.npy": "8e1e02c5a4e16d0c3bffa459857aaa65f4990fb864d7ae89476f954e25228575",
+          "signal-023.npy": "ba76e63c93dd18d039386a40ccece82be63ba77cc14efc4c01eafd40a1cf18be",
+          "signal-024.npy": "4caa3e63a07c8be699574f531172938992eb405ebca73fe5808e79678f13ba6b",
+          "signal-025.npy": "dcec811c45af0c6298d7222db6d0639a6e76f67108ab46eeb1e6bb55575a2ed2",
+          "signal-026.npy": "974311afa2ba7fa92fe1b8068b6ea8f2751588f8e7435c0cd7b30b4eda593a8e",
+          "signal-027.npy": "71dce218cc3f0912856c7740383ee89162e288ac839b113414987330c910a6f6",
+          "signal-028.npy": "106f97f170cdffa369752c8c88e6a3f8b5bff3a7ab356d7638fb233e92b97ae9",
+          "signal-029.npy": "37652511d1ec675685e5928be7f3fd32205abd0494aada57ea90aa78791e2edd",
+          "signal-030.npy": "dff8e7596db32bfe425d430040fb94a612998829bdee85df9939a28265f0cbb6",
+          "signal-031.npy": "73eb4bad14780ac001e5f8cc3f3d4f4caf8fec58f3a4b8666a07390461910603",
+          "window.npy": "c770185199df8f84990f8a462642ccce1745e9c946e09aa78cb995647294811d"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n131072-w16384-f32-s2051\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n131072-w16384-f32-s2051",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "evaluate/lowpass/n131072-w16384-f32-s2051/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n131072-w16384-f32-s2051",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.7475837044145237e-07,
+          "allowed_residual": 1.2119580030611251e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "evaluate/lowpass/n131072-w16384-f32-s2052/fft_single",
+      "entity": "lowpass/n131072-w16384-f32-s2052",
+      "family": "lowpass",
+      "partition": "evaluate",
+      "profile": "lowpass/n131072-w16384-f32",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 131072,
+          "window_length": 16384,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 2052
+        },
+        "signal_files": [
+          "signal-000.npy",
+          "signal-001.npy",
+          "signal-002.npy",
+          "signal-003.npy",
+          "signal-004.npy",
+          "signal-005.npy",
+          "signal-006.npy",
+          "signal-007.npy",
+          "signal-008.npy",
+          "signal-009.npy",
+          "signal-010.npy",
+          "signal-011.npy",
+          "signal-012.npy",
+          "signal-013.npy",
+          "signal-014.npy",
+          "signal-015.npy",
+          "signal-016.npy",
+          "signal-017.npy",
+          "signal-018.npy",
+          "signal-019.npy",
+          "signal-020.npy",
+          "signal-021.npy",
+          "signal-022.npy",
+          "signal-023.npy",
+          "signal-024.npy",
+          "signal-025.npy",
+          "signal-026.npy",
+          "signal-027.npy",
+          "signal-028.npy",
+          "signal-029.npy",
+          "signal-030.npy",
+          "signal-031.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "2e56380584b4c7e82c31a0ca1a1e39dc9df74c8b4d5da904e90f229eb00c26aa",
+          "signal-001.npy": "b8b80b16769ec79c2277eb7e80e57eb7b4db79193724df3c6676b500c9bda10b",
+          "signal-002.npy": "9f5426bd167607c4223ff7b8c2c594e75acd2d066a221be0f1b747f97a1ea9d4",
+          "signal-003.npy": "5441a0677c610ba6c6534200bc72de4362786d5ec9efd6b16aec17782b0a2b80",
+          "signal-004.npy": "30005ead706e064653edaa9be77761e7daa1e1627d7e2c66a1a14d2ae0d2a107",
+          "signal-005.npy": "a678225910aebe90683624bfd3a95e370ed1dbf0f98bccfe291715eb0d98d91a",
+          "signal-006.npy": "e2538367c327b61b6f8ddc0296d3ed9cd63522ef150d5d8af2bc03b1a7d8a63d",
+          "signal-007.npy": "d174144a83b783939b6f0f2a1f5f70b930ab13727948276edc45a2786207628a",
+          "signal-008.npy": "6fa2ee97db3183e944517cfd5efed73fa1aaec80f2ff5a6e60b917a89a8b7c94",
+          "signal-009.npy": "8777ce96a08f748471ab18566e34706c79f444ee61d879ede3d7c9742849f064",
+          "signal-010.npy": "eb6a0e7b0f607083ca18c32204943cf1c3c4b444d97a318017802546698dec34",
+          "signal-011.npy": "4ba283ef511e1a0e6b36f12b9482d23f28cc9d4230e8740d340a460164677faa",
+          "signal-012.npy": "42478cc898e27dc0d23baf8cb63ba82cb5b7fdaff87109f5d635b0ff0cb41375",
+          "signal-013.npy": "69ed126bc0fd79c3225d92955262558817dfcadbae8fa9022c9dc5bb2514d677",
+          "signal-014.npy": "70d0e1081aab6921a6b877821eff727d2c2dffcdb91a4ee9fc3605e08ece93fc",
+          "signal-015.npy": "d52a2ce21358941347132a84ebadb324bdddcfa12d94f019cfecfec2dcb742ac",
+          "signal-016.npy": "b51807940b2992d22adab474c4de54d5e3e4c17028753d47b2299f3581fa09ff",
+          "signal-017.npy": "1a9de878e686af0de3dc509cfc1adf2fdda4fe2769e0937adb4125e459fd7a61",
+          "signal-018.npy": "805e5094cd3b62a1ca85540511ade0d9cba5cf04866365e04d3b435c7a48139d",
+          "signal-019.npy": "d4b41b79e39d67cb9df2bfd9edcbc1c6e48ca5e1af6a6bd97c2256286439b87d",
+          "signal-020.npy": "c1c026dccc958302e8f43d87d96d212dbcf39dec211f26290c3bf45ea4b8c3da",
+          "signal-021.npy": "886374e391e81b7043540e79c95d404a02c33c0753066b1a37f94e50906dbdd2",
+          "signal-022.npy": "9f7f141a6382c00941062ceeeaee80d46df4e58735080d0ade40be42eb346a49",
+          "signal-023.npy": "22600afba98989618bc11320300ecd265b035fbc487d3daf528e7bd8f7e1c62d",
+          "signal-024.npy": "24ca934bd1b120aa042651ca72b30b4e0fa939ac3c2abe03c7b30a66d997be57",
+          "signal-025.npy": "9cf12af96cf2d3deb35564ac1ca35e397b6798160e52395d1c0e07c426d5c14d",
+          "signal-026.npy": "75743e62f4bb13f99da0d3bf9237aaa1fee92774c8bbc1ec3d94ddcb5d61d873",
+          "signal-027.npy": "509283f7d399fb2e31aaabcf44077af2f1b67508baaab439f6acaf18c89b6620",
+          "signal-028.npy": "3525727aea8507b7c5e4e8ee4005f8a03048b6fce363ac208233ec93f3279eac",
+          "signal-029.npy": "c867f4f7e7e84ebf90bf1af21ef13415c518fde849b8d7190a9d0b30f8fcc72a",
+          "signal-030.npy": "76680e309fa679e329cd964a8654a5dd4169fa09fbde6d2a2989f204a6010c6a",
+          "signal-031.npy": "78c22b396f6f69b18b4fc78c4234212ed5db53ed841ad9d77c0be38446829d63",
+          "window.npy": "c770185199df8f84990f8a462642ccce1745e9c946e09aa78cb995647294811d"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n131072-w16384-f32-s2052\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n131072-w16384-f32-s2052",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "evaluate/lowpass/n131072-w16384-f32-s2052/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n131072-w16384-f32-s2052",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.4742890996899405e-07,
+          "allowed_residual": 1.291440359671759e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    },
+    {
+      "id": "evaluate/lowpass/n131072-w16384-f32-s2053/fft_single",
+      "entity": "lowpass/n131072-w16384-f32-s2053",
+      "family": "lowpass",
+      "partition": "evaluate",
+      "profile": "lowpass/n131072-w16384-f32",
+      "variant": "fft_single",
+      "request": {
+        "schema": "lowpass-request-v1",
+        "parameters": {
+          "length": 131072,
+          "window_length": 16384,
+          "samplerate": 5000,
+          "cutoff": 600,
+          "frequencies": [
+            440,
+            800,
+            1000,
+            2000
+          ],
+          "seed": 2053
+        },
+        "signal_files": [
+          "signal-000.npy",
+          "signal-001.npy",
+          "signal-002.npy",
+          "signal-003.npy",
+          "signal-004.npy",
+          "signal-005.npy",
+          "signal-006.npy",
+          "signal-007.npy",
+          "signal-008.npy",
+          "signal-009.npy",
+          "signal-010.npy",
+          "signal-011.npy",
+          "signal-012.npy",
+          "signal-013.npy",
+          "signal-014.npy",
+          "signal-015.npy",
+          "signal-016.npy",
+          "signal-017.npy",
+          "signal-018.npy",
+          "signal-019.npy",
+          "signal-020.npy",
+          "signal-021.npy",
+          "signal-022.npy",
+          "signal-023.npy",
+          "signal-024.npy",
+          "signal-025.npy",
+          "signal-026.npy",
+          "signal-027.npy",
+          "signal-028.npy",
+          "signal-029.npy",
+          "signal-030.npy",
+          "signal-031.npy"
+        ],
+        "window_file": "window.npy",
+        "inputs": {
+          "signal-000.npy": "a247ce7596c296846be293039b2c26cb4c7a854a964030884d0b323146a8f42f",
+          "signal-001.npy": "17386e154b804a72ffa2228a42772d0e69af591626e818720586e98b2b001796",
+          "signal-002.npy": "7bda118df05ad8f7a41af4097674c5cad51236b57d1383d2283c5440ca2c25d9",
+          "signal-003.npy": "462a2fad0332e7793dfa3a13481f89b9158a9ebe0eb502b3d120645769a03500",
+          "signal-004.npy": "d50238ae448dd4a82c450a71fbe6e9ad7443c5d776d784204ebb3e8c89800016",
+          "signal-005.npy": "b35225c447c83e16a7096ad935ef1c5f6a0d3576e95e0049bb7243c3ea039f0a",
+          "signal-006.npy": "c8feb4fb031b110204975db495fefd35c8face0ab2f16e27980754d059148234",
+          "signal-007.npy": "68d31e4206e0afaa9e9784b78e1abd31ae098895c188728b3acc2f2bae2acbf6",
+          "signal-008.npy": "9f6e12d42a60feea205b0300f1949db2f3311297b16f66743c3271dfe7be498e",
+          "signal-009.npy": "e77cbcd2ee61fdec89765f2f44365c324fef1f83766591c4d40e7124c72e4412",
+          "signal-010.npy": "f98cec0786b623b419c3f4d74d07f640ef820ace2671bbb4f9ac2073d5bfca89",
+          "signal-011.npy": "baa502d557e11bda28a3613b1f2883643966e395576363511f6cfe5e6f50c765",
+          "signal-012.npy": "a4ce4cf6f1455399e3384545d25ee3af933215efb94299b0fe4ccc1efd3eb2bf",
+          "signal-013.npy": "93e446f820db9b4b15773b58a1e2a24725ab0665fc4de0ed1fcbd0c07e9db99c",
+          "signal-014.npy": "a18002153519ccd614c2c2da55e7e8476e45bbbc5aa27dcc9220bc398917d1d8",
+          "signal-015.npy": "382f2472c0cfa026f150df0609848880d566567ee9173804871ab9b9db9f226c",
+          "signal-016.npy": "adaf5275a8886523efd4f57793969a017a4648716a903236352473bcc4bdcb01",
+          "signal-017.npy": "5874fa71aafe33c06b218ad0777610d488591bf9c45b6c744d8fe4b73baf7e24",
+          "signal-018.npy": "286652d14ca0fbcb47e4545e8862a674d53c5c1b417049dd03a78c7b7c8673e8",
+          "signal-019.npy": "5a93abe8bfd84701acd94ebc85ba41f6c725a74a92f34c33e732bc0a8945466e",
+          "signal-020.npy": "26a1a933d7c05abdc171050d2dbf1a7252cb9242be7de8ffce5d21461d9d516c",
+          "signal-021.npy": "acbaaf1b164117763b9da9ca775cb13e12a2e36abbd6699d57b5b063cf6effdb",
+          "signal-022.npy": "d0907c05d144914833290f80d442928411e35647727f8d41ffbf95a4c8ee01f5",
+          "signal-023.npy": "a2469025f88353a847dff3460bc1a2390b62eabf72dc35ff07d2a71b4d2edded",
+          "signal-024.npy": "963c60624fa736c4564fb183686e2f47ff1d9d2eccfb82a365ddec271136a6ae",
+          "signal-025.npy": "c4ccfe15c5f8411897744c56aca3db23d53ee1780e567ffdb07ac58fa1129e92",
+          "signal-026.npy": "2594a773ad16215c6c57882b6e5e74bb07df911ea4450baaea234ba7e99f8bae",
+          "signal-027.npy": "4e93d7759022acc7d45cd0af1d8c8af15cf9605cf4940df84239cd9710423ab5",
+          "signal-028.npy": "a4aab223ba79c537fd0b74d2f349751f00a9f4602a48d267d53721194c78a4e5",
+          "signal-029.npy": "d9ca70d9c3a250a35f34cbf91d39c1823a90e7e5024e15470cd7c5c531f7aa76",
+          "signal-030.npy": "7010c033d7b01582b41437ef4cf6fa48518bfcbf96c25ae20f9723c4cb7e732f",
+          "signal-031.npy": "61ca69835cc59e5f81434e3ce935e7678b2a966b8f10d5ce1d0a484011ccab04",
+          "window.npy": "c770185199df8f84990f8a462642ccce1745e9c946e09aa78cb995647294811d"
+        },
+        "tolerances": {
+          "double": 1e-10,
+          "single": 1e-05
+        },
+        "output": "filtered.npy"
+      },
+      "bundle": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n131072-w16384-f32-s2053\\fft_single",
+      "sources": "D:\\SCI2\\runs\\active\\fgcs-targeted-20261111\\mechanism-inputs\\evaluate\\lowpass\\n131072-w16384-f32-s2053",
+      "truth": {
+        "valid": true
+      },
+      "independent_reference": {
+        "id": "evaluate/lowpass/n131072-w16384-f32-s2053/fft_single",
+        "family": "lowpass",
+        "variant": "fft_single",
+        "entity": "lowpass/n131072-w16384-f32-s2053",
+        "clauses": {
+          "request_binding": "satisfied",
+          "input_identity": "satisfied",
+          "structure": "satisfied",
+          "numerical_tolerance": "satisfied"
+        },
+        "decision": "accept",
+        "details": {
+          "maximum_residual": 1.4760079247722047e-07,
+          "allowed_residual": 1.2490824997750283e-05
+        },
+        "errors": {},
+        "certificate_mechanism": "not applicable"
+      }
+    }
+  ],
+  "profiles": [
+    [
+      2048,
+      256,
+      1
+    ],
+    [
+      2048,
+      256,
+      32
+    ],
+    [
+      32768,
+      4096,
+      1
+    ],
+    [
+      32768,
+      4096,
+      32
+    ],
+    [
+      131072,
+      16384,
+      1
+    ],
+    [
+      131072,
+      16384,
+      32
+    ]
+  ],
+  "seed": 20261111,
+  "environment": {
+    "python": "3.12.13 (main, Mar 10 2026, 18:15:39) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "D:\\SCI2\\.lab\\envs\\comparators\\Scripts\\python.exe",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "framework3": "1.2.1",
+      "consist": "0.3.5",
+      "numpy": "1.26.4",
+      "scipy": "1.13.1",
+      "pandas": "2.2.3",
+      "torch": "2.6.0",
+      "duckdb": "2.0.0",
+      "sqlalchemy": "2.0.44",
+      "sciready-cf": "0.4.0"
+    },
+    "thread_limits": {
+      "native_recipe": 2,
+      "numerical_libraries": 1
+    },
+    "timing": "serial; fresh acquisition context; OS page cache not flushed"
+  }
+}

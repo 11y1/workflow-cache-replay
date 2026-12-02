@@ -1,0 +1,4 @@
+N E X T F L O W  ~  version 25.10.2
+Launching `/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/code/main.nf` [acc_pilot_register_valid_1795615339444394158] DSL2 - revision: f7fcc75c3c
+[5f/cff8c5] Submitted process > PRODUCE (case00)
+[f0/5c3573] Submitted process > CONSUME (case00)

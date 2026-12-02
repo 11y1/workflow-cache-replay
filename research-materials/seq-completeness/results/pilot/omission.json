@@ -1,0 +1,170 @@
+{
+  "accession": "DRR018436",
+  "removed": [
+    "final record of 1P",
+    "final record of 2P"
+  ],
+  "old_certificate_still_valid": false,
+  "original": {
+    "decision": "accept",
+    "retained_decision": "accept",
+    "retained_replay_valid": true,
+    "retained_replay_s": 0.7302508000029775,
+    "audit_including_replay_s": 1.1236973999984912,
+    "planning_s": 0.0032209999990300275,
+    "actions": [
+      "metadata",
+      "binding",
+      "orphans",
+      "inputs",
+      "qc",
+      "paired",
+      "lineage"
+    ],
+    "audit_and_replay_bytes": 34347950,
+    "replay_bytes": 17173975,
+    "consumer": {
+      "outputs": {
+        "1P": {
+          "records": 18803,
+          "bases": 2657841
+        },
+        "1U": {
+          "records": 1011,
+          "bases": 118188
+        },
+        "2P": {
+          "records": 18803,
+          "bases": 2555099
+        },
+        "2U": {
+          "records": 114,
+          "bases": 13872
+        }
+      },
+      "qc_totals": [
+        20000,
+        20000
+      ]
+    },
+    "consumer_s": 0.01384669999970356,
+    "consumer_extra_bytes": 0,
+    "full_evidence": {
+      "acquisition": {
+        "request_key": "0700f8be611d437860bb09cc9b1e1c6996081d245b9fcfa0cfbf3c9a3c8da2df",
+        "roles_match": {
+          "1P": true,
+          "1U": true,
+          "2P": true,
+          "2U": true
+        },
+        "accept": true,
+        "reference_check_s": 0.0006816999994043726
+      },
+      "replay": {
+        "request_key": "0700f8be611d437860bb09cc9b1e1c6996081d245b9fcfa0cfbf3c9a3c8da2df",
+        "roles_match": {
+          "1P": true,
+          "1U": true,
+          "2P": true,
+          "2U": true
+        },
+        "accept": true,
+        "reference_check_s": 0.0004030999989481643
+      }
+    }
+  },
+  "fresh_retained": {
+    "decision": "accept",
+    "retained_decision": "accept",
+    "retained_replay_valid": true,
+    "retained_replay_s": 0.9042977999997674,
+    "audit_including_replay_s": 1.4542946000001393,
+    "planning_s": 0.004701300000306219,
+    "actions": [
+      "metadata",
+      "binding",
+      "orphans",
+      "inputs",
+      "qc",
+      "paired",
+      "lineage"
+    ],
+    "audit_and_replay_bytes": 34346626,
+    "replay_bytes": 17173313,
+    "consumer": {
+      "outputs": {
+        "1P": {
+          "records": 18802,
+          "bases": 2657690
+        },
+        "1U": {
+          "records": 1011,
+          "bases": 118188
+        },
+        "2P": {
+          "records": 18802,
+          "bases": 2554948
+        },
+        "2U": {
+          "records": 114,
+          "bases": 13872
+        }
+      },
+      "qc_totals": [
+        20000,
+        20000
+      ]
+    },
+    "consumer_s": 0.07432970000081696,
+    "consumer_extra_bytes": 0,
+    "full_evidence": {}
+  },
+  "fresh_complete": {
+    "decision": "reject",
+    "retained_decision": "accept",
+    "retained_replay_valid": true,
+    "retained_replay_s": 1.2645699999993667,
+    "audit_including_replay_s": 2.948519400000805,
+    "planning_s": 0.01949650000096881,
+    "actions": [
+      "metadata",
+      "binding",
+      "orphans",
+      "inputs",
+      "qc",
+      "paired",
+      "lineage"
+    ],
+    "audit_and_replay_bytes": 34346626,
+    "replay_bytes": 17173313,
+    "consumer": null,
+    "consumer_s": null,
+    "consumer_extra_bytes": null,
+    "full_evidence": {
+      "acquisition": {
+        "request_key": "0700f8be611d437860bb09cc9b1e1c6996081d245b9fcfa0cfbf3c9a3c8da2df",
+        "roles_match": {
+          "1P": false,
+          "1U": true,
+          "2P": false,
+          "2U": true
+        },
+        "accept": false,
+        "reference_check_s": 0.0015333000010286923
+      },
+      "replay": {
+        "request_key": "0700f8be611d437860bb09cc9b1e1c6996081d245b9fcfa0cfbf3c9a3c8da2df",
+        "roles_match": {
+          "1P": false,
+          "1U": true,
+          "2P": false,
+          "2U": true
+        },
+        "accept": false,
+        "reference_check_s": 0.0004617000013240613
+      }
+    }
+  },
+  "different_request_lookup_absent": true
+}

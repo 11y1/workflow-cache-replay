@@ -1,0 +1,207 @@
+{
+  "seed": 20261126,
+  "schedule": [
+    [
+      [
+        1,
+        "fixed"
+      ],
+      [
+        4,
+        "fixed"
+      ],
+      [
+        1,
+        "adaptive"
+      ],
+      [
+        1,
+        "native"
+      ],
+      [
+        4,
+        "adaptive"
+      ],
+      [
+        4,
+        "native"
+      ]
+    ],
+    [
+      [
+        1,
+        "native"
+      ],
+      [
+        4,
+        "native"
+      ],
+      [
+        4,
+        "fixed"
+      ],
+      [
+        1,
+        "fixed"
+      ],
+      [
+        4,
+        "adaptive"
+      ],
+      [
+        1,
+        "adaptive"
+      ]
+    ],
+    [
+      [
+        1,
+        "fixed"
+      ],
+      [
+        4,
+        "fixed"
+      ],
+      [
+        4,
+        "adaptive"
+      ],
+      [
+        1,
+        "adaptive"
+      ],
+      [
+        4,
+        "native"
+      ],
+      [
+        1,
+        "native"
+      ]
+    ],
+    [
+      [
+        1,
+        "native"
+      ],
+      [
+        1,
+        "adaptive"
+      ],
+      [
+        1,
+        "fixed"
+      ],
+      [
+        4,
+        "native"
+      ],
+      [
+        4,
+        "adaptive"
+      ],
+      [
+        4,
+        "fixed"
+      ]
+    ],
+    [
+      [
+        4,
+        "fixed"
+      ],
+      [
+        4,
+        "adaptive"
+      ],
+      [
+        1,
+        "native"
+      ],
+      [
+        4,
+        "native"
+      ],
+      [
+        1,
+        "fixed"
+      ],
+      [
+        1,
+        "adaptive"
+      ]
+    ]
+  ],
+  "inputs": {
+    "case00": {
+      "entity": "lowpass/evaluate/n512-f1-s200",
+      "sha256": "7f4816bf705c1b09f91bac21857ddfbbf1fad0a94b985ee96c41032cd884a9e0"
+    },
+    "case01": {
+      "entity": "lowpass/evaluate/n512-f1-s201",
+      "sha256": "31b7dfed9ef0fd5e18cf72a4a7c50f7ecc9ecbefbb92a2382f375a54b2cb4603"
+    },
+    "case02": {
+      "entity": "lowpass/evaluate/n512-f8-s202",
+      "sha256": "f2cef8020db4ba9466287d996743e76bf9d065901fd5593d0bac2c280624a8c1"
+    },
+    "case03": {
+      "entity": "lowpass/evaluate/n512-f8-s203",
+      "sha256": "53d895fc3c9cbfbc5aa7cc9b23a1f8142aef76c7d4ce72541f9f397d45eff9db"
+    },
+    "case04": {
+      "entity": "lowpass/evaluate/n512-f32-s204",
+      "sha256": "d4ebfac4be0758b951ec4acc9e7c9d37b1e8255e223c4ff295bd241d918b52b2"
+    },
+    "case05": {
+      "entity": "lowpass/evaluate/n512-f32-s205",
+      "sha256": "a1d310a2ba16adc2a27765a7c0969ec4dd376deeaafda846a1f458c2242f06e0"
+    },
+    "case06": {
+      "entity": "lowpass/evaluate/n2048-f1-s206",
+      "sha256": "01d0b238944dcbd4d7841e2b9073b70d0baebb55ae308f522b2c04e2765d8c27"
+    },
+    "case07": {
+      "entity": "lowpass/evaluate/n2048-f1-s207",
+      "sha256": "0c99798663e5de6d2c1688cb33b27b8e64402b418ee1baf0e34ca754ec82815f"
+    },
+    "case08": {
+      "entity": "lowpass/evaluate/n2048-f8-s208",
+      "sha256": "2d0d8177fd67cd3e1b9b000a35ad6fb565ff4f4a0f3b7f3f8a1658a04c26e34f"
+    },
+    "case09": {
+      "entity": "lowpass/evaluate/n2048-f8-s209",
+      "sha256": "6ee216aa8b1c8ef999460ae53fbd3d6d3e2e265937ad92c69df66e39b032872b"
+    },
+    "case10": {
+      "entity": "lowpass/evaluate/n2048-f32-s210",
+      "sha256": "4de554bd1824f9668152f2ce19767e729e94036e592acd1e145eda8451899dd2"
+    },
+    "case11": {
+      "entity": "lowpass/evaluate/n2048-f32-s211",
+      "sha256": "996999c820ffd417e561b700d9f7e4f8e560ec13ef93f2359b885032c8a21b72"
+    }
+  },
+  "workers": [
+    1,
+    4
+  ],
+  "policies": [
+    "native",
+    "fixed",
+    "adaptive"
+  ],
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "kernel": "6.6.87.2-microsoft-standard-WSL2",
+  "cpu_affinity": 32,
+  "library_threads": 1,
+  "jvm_active_processors": 4,
+  "java": "openjdk version \"17.0.21.1\" 2026-11-17",
+  "nextflow": "25.10.2",
+  "filesystem": "tmpfs",
+  "timer": "before CLI creation through retrieval of twelve JSON receipts",
+  "condition": "eligible",
+  "warmup": "one registration and one untimed adaptive batch per slot count"
+}

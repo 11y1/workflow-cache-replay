@@ -1,0 +1,65 @@
+key	condition	repeat	fixed_ms	adaptive_ms	native_ms	indexed_ms	diff_ms	fixed_reason	adaptive_reason	fixed_route	adaptive_route	fixed_sequence	adaptive_sequence	fixed_audit_replay_bytes	adaptive_audit_replay_bytes
+cwltool/classify-tumor	matched	0	5.950899998424575	8.06429999647662	11.489999989862554	3.246499996748753	2.1133999980520457	certified	certified	reuse	reuse	mask,times,outputs,inputs,invocation	mask,times,outputs,inputs,invocation	123858	123858
+cwltool/classify-tumor	matched	1	6.407100008800626	8.440200006589293	9.307800006354228	19.600800005719066	2.0330999977886677	certified	certified	reuse	reuse	mask,times,outputs,inputs,invocation	mask,times,outputs,inputs,invocation	123858	123858
+cwltool/classify-tumor	matched	2	16.71780001197476	6.152499991003424	11.253200005739927	3.3755999902496114	-10.565300020971335	certified	certified	reuse	reuse	mask,times,outputs,inputs,invocation	mask,times,outputs,inputs,invocation	123858	123858
+cwltool/classify-tumor	matched	3	5.626300000585616	7.377400004770607	11.894700000993907	5.086100005428307	1.7511000041849911	certified	certified	reuse	reuse	mask,times,outputs,inputs,invocation	mask,times,outputs,inputs,invocation	123858	123858
+cwltool/classify-tumor	matched	4	5.180400010431185	7.914300003903918	9.956900001270697	3.119100001640618	2.7338999934727326	certified	certified	reuse	reuse	mask,times,outputs,inputs,invocation	mask,times,outputs,inputs,invocation	123858	123858
+cwltool/classify-tumor	matched	5	4.852199999731965	5.730699995183386	9.249099995940924	3.1061999907251447	0.8784999954514205	certified	certified	reuse	reuse	mask,times,outputs,inputs,invocation	mask,times,outputs,inputs,invocation	123858	123858
+cwltool/classify-tumor	matched	6	5.615699992631562	9.51560000248719	15.542499997536652	3.439699998125434	3.899900009855628	certified	certified	reuse	reuse	mask,times,outputs,inputs,invocation	mask,times,outputs,inputs,invocation	123858	123858
+cwltool/classify-tumor	matched	7	5.276899988530204	7.714300008956343	10.147099994355813	3.277600000728853	2.4374000204261392	certified	certified	reuse	reuse	mask,times,outputs,inputs,invocation	mask,times,outputs,inputs,invocation	123858	123858
+cwltool/classify-tumor	parent	0	16.233400005148724	14.50720000138972	14.01520000945311	3.39209999947343	-1.7262000037590042	rejected	rejected	regenerate	regenerate	mask,times	mask,times	124202	124202
+cwltool/classify-tumor	parent	1	14.01090000581462	15.437099995324388	11.970499996095896	3.2110000029206276	1.4261999895097688	rejected	rejected	regenerate	regenerate	mask,times	mask,times	124202	124202
+cwltool/classify-tumor	parent	2	14.76350000302773	15.419599993037991	12.498099997173995	3.7378999986685812	0.6560999900102615	rejected	rejected	regenerate	regenerate	mask,times	mask,times	124202	124202
+cwltool/classify-tumor	parent	3	13.699100003577769	19.272400008048862	10.402600004454143	4.277500003809109	5.573300004471093	rejected	rejected	regenerate	regenerate	mask,times	mask,times	124202	124202
+cwltool/classify-tumor	parent	4	17.259200001717545	39.85180000017863	11.776400002418086	3.888899998855777	22.592599998461083	rejected	rejected	regenerate	regenerate	mask,times	mask,times	124202	124202
+cwltool/classify-tumor	parent	5	14.033800005563535	17.129200001363643	11.385499994503334	4.29739999526646	3.0953999958001077	rejected	rejected	regenerate	regenerate	mask,times	mask,times	124202	124202
+cwltool/classify-tumor	parent	6	12.669300005654804	15.72580001084134	10.075400001369417	3.8160999974934384	3.0565000051865354	rejected	rejected	regenerate	regenerate	mask,times	mask,times	124202	124202
+cwltool/classify-tumor	parent	7	15.54420001048129	12.414500000886619	9.600299992598593	3.8549000018974766	-3.1297000095946714	rejected	rejected	regenerate	regenerate	mask,times	mask,times	124202	124202
+cwltool/extract-tissue-high	matched	0	34.447300000465475	48.90600001090206	40.78090000257362	29.014600004302338	14.458700010436587	economic	economic	regenerate	regenerate			0	0
+cwltool/extract-tissue-high	matched	1	50.80890000681393	47.47700000007171	39.63300000759773	36.46600000502076	-3.3319000067422166	economic	economic	regenerate	regenerate			0	0
+cwltool/extract-tissue-high	matched	2	43.822799998451956	45.112799998605624	53.24050001217984	35.348900011740625	1.2900000001536682	economic	economic	regenerate	regenerate			0	0
+cwltool/extract-tissue-high	matched	3	45.34840000269469	39.95859999849927	39.038900009472854	28.976500005228445	-5.389800004195422	economic	economic	regenerate	regenerate			0	0
+cwltool/extract-tissue-high	matched	4	44.984599997405894	37.66560000076424	47.403200005646795	27.51110000826884	-7.318999996641651	economic	economic	regenerate	regenerate			0	0
+cwltool/extract-tissue-high	matched	5	37.90970001136884	42.587400006596	36.51520000130404	26.73260000301525	4.677699995227158	economic	economic	regenerate	regenerate			0	0
+cwltool/extract-tissue-high	matched	6	40.17809999641031	35.69430000788998	35.89519999513868	29.555400004028343	-4.483799988520332	economic	economic	regenerate	regenerate			0	0
+cwltool/extract-tissue-high	matched	7	36.289099996793084	34.53730000182986	35.33620000234805	27.856600005179644	-1.7517999949632213	economic	economic	regenerate	regenerate			0	0
+cwltool/extract-tissue-high	parent	0	38.85169999557547	40.302399997017346	36.306099995272234	29.994700002134778	1.4507000014418736	economic	economic	regenerate	regenerate			0	0
+cwltool/extract-tissue-high	parent	1	38.0894999980228	44.85180000483524	43.8776999944821	31.945700000505894	6.762300006812438	economic	economic	regenerate	regenerate			0	0
+cwltool/extract-tissue-high	parent	2	45.02109999884851	45.591300004161894	37.82520000822842	33.11269999539945	0.5702000053133816	economic	economic	regenerate	regenerate			0	0
+cwltool/extract-tissue-high	parent	3	43.01929999201093	40.481899995938875	38.37539999221917	34.053199997288175	-2.537399996072054	economic	economic	regenerate	regenerate			0	0
+cwltool/extract-tissue-high	parent	4	33.51280000060797	43.72399998828769	47.90130000037607	29.633099999045953	10.21119998767972	economic	economic	regenerate	regenerate			0	0
+cwltool/extract-tissue-high	parent	5	42.05489999731071	44.57090000505559	44.520699986605905	35.504999992554076	2.5160000077448785	economic	economic	regenerate	regenerate			0	0
+cwltool/extract-tissue-high	parent	6	44.48739999497775	48.54620000696741	48.59520000172779	41.82129999389872	4.058800011989661	economic	economic	regenerate	regenerate			0	0
+cwltool/extract-tissue-high	parent	7	44.82290000305511	42.40529998787679	41.70200000226032	26.410299993585795	-2.417600015178323	economic	economic	regenerate	regenerate			0	0
+streamflow/classify-tumor	matched	0	4.938999991281889	5.363899996154942	11.882199993124232	3.004400001373142	0.42490000487305224	certified	certified	reuse	reuse	mask,times,outputs,inputs,invocation	mask,times,outputs,inputs,invocation	129924	129924
+streamflow/classify-tumor	matched	1	6.129000001237728	8.820200004265644	13.862599997082725	3.4589999995660037	2.691200003027916	certified	certified	reuse	reuse	mask,times,outputs,inputs,invocation	mask,times,outputs,inputs,invocation	129924	129924
+streamflow/classify-tumor	matched	2	4.938699988997541	5.432899997686036	14.014300002600066	2.516199994715862	0.49420000868849456	certified	certified	reuse	reuse	mask,times,outputs,inputs,invocation	mask,times,outputs,inputs,invocation	129924	129924
+streamflow/classify-tumor	matched	3	5.76409998757299	7.2093999915523455	8.706099994014949	2.807200013194233	1.445300003979355	certified	certified	reuse	reuse	mask,times,outputs,inputs,invocation	mask,times,outputs,inputs,invocation	129924	129924
+streamflow/classify-tumor	matched	4	7.222999993246049	7.909399995696731	13.516699997126125	3.4750000049825758	0.6864000024506822	certified	certified	reuse	reuse	mask,times,outputs,inputs,invocation	mask,times,outputs,inputs,invocation	129924	129924
+streamflow/classify-tumor	matched	5	4.712399997515604	5.335599998943508	11.116199995740317	2.7769000007538125	0.6232000014279038	certified	certified	reuse	reuse	mask,times,outputs,inputs,invocation	mask,times,outputs,inputs,invocation	129924	129924
+streamflow/classify-tumor	matched	6	7.216899990453385	9.641199998441152	13.06990000011865	4.060899998876266	2.4243000079877675	certified	certified	reuse	reuse	mask,times,outputs,inputs,invocation	mask,times,outputs,inputs,invocation	129924	129924
+streamflow/classify-tumor	matched	7	5.191300006117672	8.148599998094141	12.815099995350465	3.351799998199567	2.9572999919764698	certified	certified	reuse	reuse	mask,times,outputs,inputs,invocation	mask,times,outputs,inputs,invocation	129924	129924
+streamflow/classify-tumor	parent	0	16.758500001742505	16.287699996610172	12.23589999426622	4.2391000024508685	-0.47080000513233244	rejected	rejected	regenerate	regenerate	mask,times	mask,times	130418	130418
+streamflow/classify-tumor	parent	1	13.11139999597799	12.884800002211705	11.759000000893138	3.7669000012101606	-0.22659999376628548	rejected	rejected	regenerate	regenerate	mask,times	mask,times	130418	130418
+streamflow/classify-tumor	parent	2	14.181899998220615	40.99879998830147	12.587299992446788	3.6293999874033034	26.816899990080856	rejected	rejected	regenerate	regenerate	mask,times	mask,times	130418	130418
+streamflow/classify-tumor	parent	3	17.96570001170039	16.57839999825228	10.722100007114932	4.726500003016554	-1.3873000134481117	rejected	rejected	regenerate	regenerate	mask,times	mask,times	130418	130418
+streamflow/classify-tumor	parent	4	14.353799997479655	13.701599993510172	10.119699989445508	2.7006000018445775	-0.6522000039694831	rejected	rejected	regenerate	regenerate	mask,times	mask,times	130418	130418
+streamflow/classify-tumor	parent	5	15.748899997561239	14.75600000412669	11.250700001255609	3.5677999985637143	-0.9928999934345484	rejected	rejected	regenerate	regenerate	mask,times	mask,times	130418	130418
+streamflow/classify-tumor	parent	6	14.127499991445802	16.152100011822768	13.740599999437109	4.629099988960661	2.0246000203769654	rejected	rejected	regenerate	regenerate	mask,times	mask,times	130418	130418
+streamflow/classify-tumor	parent	7	12.858000001870096	12.593700012075715	9.832999989157543	3.522099999827333	-0.26429998979438096	rejected	rejected	regenerate	regenerate	mask,times	mask,times	130418	130418
+streamflow/extract-tissue-high	matched	0	35.49969999585301	38.83720000158064	35.38919999846257	31.526600010693073	3.337500005727634	economic	economic	regenerate	regenerate			0	0
+streamflow/extract-tissue-high	matched	1	42.9217999917455	40.72300001280382	35.71389999706298	39.175199999590404	-2.198799978941679	economic	economic	regenerate	regenerate			0	0
+streamflow/extract-tissue-high	matched	2	42.80510000535287	38.3704999985639	34.47430000232998	34.30610000214074	-4.434600006788969	economic	economic	regenerate	regenerate			0	0
+streamflow/extract-tissue-high	matched	3	36.888300004648045	48.259400005917996	40.01850000349805	30.506199997034855	11.371100001269951	economic	economic	regenerate	regenerate			0	0
+streamflow/extract-tissue-high	matched	4	33.93729998788331	42.55929999635555	32.41070000512991	28.088499995647	8.622000008472241	economic	economic	regenerate	regenerate			0	0
+streamflow/extract-tissue-high	matched	5	40.188599989051	41.93979999399744	43.609500004095025	28.34659999643918	1.7512000049464405	economic	economic	regenerate	regenerate			0	0
+streamflow/extract-tissue-high	matched	6	36.72599999117665	37.217100005364046	33.87569999904372	25.68310000060592	0.4911000141873956	economic	economic	regenerate	regenerate			0	0
+streamflow/extract-tissue-high	matched	7	41.01500000979286	41.727000003447756	36.63560000131838	41.9772000022931	0.7119999936548993	economic	economic	regenerate	regenerate			0	0
+streamflow/extract-tissue-high	parent	0	38.13129999616649	36.1581000033766	34.06900000118185	36.506599994027056	-1.973199992789887	economic	economic	regenerate	regenerate			0	0
+streamflow/extract-tissue-high	parent	1	43.33409998798743	51.71499999414664	37.350300000980496	38.765500008594245	8.380900006159209	economic	economic	regenerate	regenerate			0	0
+streamflow/extract-tissue-high	parent	2	44.25620000984054	46.09609999170061	45.00990000087768	34.10650001023896	1.8398999818600714	economic	economic	regenerate	regenerate			0	0
+streamflow/extract-tissue-high	parent	3	46.02840000006836	35.95419999328442	41.412500009755604	30.727199991815723	-10.07420000678394	economic	economic	regenerate	regenerate			0	0
+streamflow/extract-tissue-high	parent	4	49.64710000785999	43.762000001152046	39.339399998425506	35.407200004556216	-5.885100006707944	economic	economic	regenerate	regenerate			0	0
+streamflow/extract-tissue-high	parent	5	39.876700000604615	45.372099993983284	45.43280000507366	38.686300002154894	5.495399993378669	economic	economic	regenerate	regenerate			0	0
+streamflow/extract-tissue-high	parent	6	43.55149999901187	44.56489998847246	45.37140000320505	38.246099997195415	1.013399989460595	economic	economic	regenerate	regenerate			0	0
+streamflow/extract-tissue-high	parent	7	37.92000000248663	37.40499999548774	39.646100005484186	31.93959999771323	-0.5150000069988891	economic	economic	regenerate	regenerate			0	0

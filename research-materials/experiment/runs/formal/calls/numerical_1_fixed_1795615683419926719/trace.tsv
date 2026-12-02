@@ -1,0 +1,25 @@
+task_id	hash	name	status	workdir	duration
+1	dc/3d48d5	PRODUCE (case00)	CACHED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/dc/3d48d52adcb8f06af807953e15e213	768ms
+2	6c/6ef648	PRODUCE (case01)	CACHED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/6c/6ef6480b10ecca0e3af7cf0e5a3047	629ms
+3	d9/536cce	PRODUCE (case02)	CACHED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/d9/536cce514f75130b99ab8f0fdc3a4e	860ms
+6	75/a973d4	PRODUCE (case03)	CACHED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/75/a973d4095d07f502738373a404507d	677ms
+7	c6/63576d	PRODUCE (case04)	CACHED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/c6/63576d166b9d1718efe97ac30e42f3	625ms
+9	ff/483b0b	PRODUCE (case05)	CACHED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/ff/483b0ba08ccb5f510edce60792bdc8	661ms
+11	8d/e6a137	PRODUCE (case07)	CACHED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/8d/e6a13786649e0b0ab069215e2f66de	771ms
+10	09/d98124	PRODUCE (case06)	CACHED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/09/d981243967f4c8dd6d3d4d201e55aa	1s
+13	81/2b1389	PRODUCE (case09)	CACHED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/81/2b1389bcef845b426eb4785eb999bc	565ms
+12	5e/a83343	PRODUCE (case08)	CACHED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/5e/a833439fa3f2e21f4fb865da925ed7	548ms
+15	0e/579745	PRODUCE (case11)	CACHED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/0e/5797458f5896efcd5aa5c0f782ae4a	923ms
+14	32/014e50	PRODUCE (case10)	CACHED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/32/014e50916b2c293b78289b4c6c94ee	910ms
+5	5f/828aab	CONSUME (case00)	COMPLETED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/5f/828aabc8ebb266847a8d9f9c4de2c0	1.6s
+4	8a/613e87	CONSUME (case01)	COMPLETED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/8a/613e870f4d8553d5c6ed83c3cbf059	-
+8	8b/b26e5f	CONSUME (case02)	COMPLETED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/8b/b26e5f267e1ce2b3b109c3aabd19e7	1.8s
+16	81/601575	CONSUME (case03)	COMPLETED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/81/60157571a9222061b842727968931f	1.8s
+17	a2/1a2707	CONSUME (case04)	COMPLETED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/a2/1a270794c9aaa668e1e435a064fb2c	2.1s
+18	8b/377fd9	CONSUME (case05)	COMPLETED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/8b/377fd90d27c5c44436b01ae63560f0	1.8s
+19	8e/7ff486	CONSUME (case07)	COMPLETED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/8e/7ff4866156c7bcce75b3d9296bf42a	1.7s
+20	c7/57a0f9	CONSUME (case06)	COMPLETED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/c7/57a0f9f623d4f59f739c4b2deac798	1.4s
+21	22/1146f4	CONSUME (case08)	COMPLETED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/22/1146f4858bd00bca132febbbd5a81f	1.4s
+22	a7/cec530	CONSUME (case09)	COMPLETED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/a7/cec5302d8963e7832cc83a25caa612	1.7s
+23	f7/2aba8b	CONSUME (case10)	COMPLETED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/f7/2aba8b436eff7c5e329c29627586b5	1.9s
+24	e3/6a6287	CONSUME (case11)	COMPLETED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/e3/6a6287621f16a418dcea7a3f71b214	2.1s

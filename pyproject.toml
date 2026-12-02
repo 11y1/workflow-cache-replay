@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sciready-cf"
+version = "0.4.0"
+description = "Contract-guided active verification for scientific artifact reuse"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = ["numpy", "pandas", "scipy", "requests", "openpyxl", "xlrd", "matplotlib", "threadpoolctl"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+sciready-cf = "sciready_cf.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

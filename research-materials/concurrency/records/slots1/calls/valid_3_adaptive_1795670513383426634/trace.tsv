@@ -1,0 +1,25 @@
+task_id	hash	name	status	workdir	duration	start	complete
+4	21/4464dc	PRODUCE (case03)	CACHED	/mnt/d/SCI2/投稿/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/work/21/4464dce3ce1519c4403206093d8d94	671	1795670129326	1795670129903
+2	eb/71f61f	PRODUCE (case01)	CACHED	/mnt/d/SCI2/投稿/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/work/eb/71f61f2bfd0957ccf861fdeb4324c2	540	1795670128240	1795670128691
+3	be/a17a94	PRODUCE (case02)	CACHED	/mnt/d/SCI2/投稿/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/work/be/a17a94a37f46d6a4f41962ec6c0085	1165	1795670127062	1795670128140
+1	cf/581701	PRODUCE (case00)	CACHED	/mnt/d/SCI2/投稿/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/work/cf/581701ee5594d8511cf2b09f7eefc8	528	1795670128791	1795670129226
+5	e1/2b03d3	PRODUCE (case04)	CACHED	/mnt/d/SCI2/投稿/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/work/e1/2b03d388ddbfbfe2efc68e20d4ec05	662	1795670130004	1795670130586
+9	0e/aba1f1	PRODUCE (case06)	CACHED	/mnt/d/SCI2/投稿/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/work/0e/aba1f11080d5d0b420aff4b17bd8e9	561	1795670130686	1795670131158
+8	4d/eea2b7	PRODUCE (case05)	CACHED	/mnt/d/SCI2/投稿/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/work/4d/eea2b7acaeb06963b8d2f17ecc5c76	558	1795670131258	1795670131720
+10	ac/1a1473	PRODUCE (case07)	CACHED	/mnt/d/SCI2/投稿/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/work/ac/1a1473b7874b563ee65cba54a72310	512	1795670131820	1795670132236
+12	ee/7ee5b4	PRODUCE (case08)	CACHED	/mnt/d/SCI2/投稿/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/work/ee/7ee5b4984b2ffd92396868bbf8cb08	550	1795670132336	1795670132793
+15	e3/74211a	PRODUCE (case09)	CACHED	/mnt/d/SCI2/投稿/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/work/e3/74211a4c9bd34d8385e70fc332567f	612	1795670133508	1795670134024
+16	6c/4e2ebb	PRODUCE (case10)	CACHED	/mnt/d/SCI2/投稿/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/work/6c/4e2ebbed557ffeb2554f53b46eae28	610	1795670132893	1795670133408
+17	30/b331a6	PRODUCE (case11)	CACHED	/mnt/d/SCI2/投稿/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/work/30/b331a6c0e2146c27d8493041c46da4	677	1795670134125	1795670134707
+7	ce/7b2a00	CONSUME (case00)	COMPLETED	/mnt/d/SCI2/投稿/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/work/ce/7b2a00e2162848c3def128b99ceb30	847	1795670516313	1795670517126
+13	54/a66200	CONSUME (case03)	COMPLETED	/mnt/d/SCI2/投稿/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/work/54/a66200a7f4be14073939335d199974	828	1795670517226	1795670517966
+11	bd/08be7c	CONSUME (case01)	COMPLETED	/mnt/d/SCI2/投稿/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/work/bd/08be7c17a9011acfff809122340dd9	631	1795670518067	1795670518602
+6	a9/3b5e4a	CONSUME (case02)	COMPLETED	/mnt/d/SCI2/投稿/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/work/a9/3b5e4adb0eba1b431eb218807ff42b	975	1795670518702	1795670519581
+14	c7/2b62ac	CONSUME (case06)	COMPLETED	/mnt/d/SCI2/投稿/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/work/c7/2b62ac1f7ff53450e04c4aac50a29c	677	1795670519681	1795670520264
+18	67/cc4dac	CONSUME (case05)	COMPLETED	/mnt/d/SCI2/投稿/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/work/67/cc4dacfcb89a9e9e650e387e975c55	1616	1795670520364	1795670521885
+19	27/00f531	CONSUME (case04)	COMPLETED	/mnt/d/SCI2/投稿/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/work/27/00f53196cf4fbff0ef4d0d2f6a3ef3	1871	1795670521985	1795670523761
+20	93/1e2f37	CONSUME (case07)	COMPLETED	/mnt/d/SCI2/投稿/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/work/93/1e2f379340d9652922e1ab8afd6204	891	1795670523861	1795670524656
+21	bd/a5f59d	CONSUME (case08)	COMPLETED	/mnt/d/SCI2/投稿/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/work/bd/a5f59db02d31dd86fe037016be3378	1332	1795670524756	1795670525994
+22	32/c0bbd8	CONSUME (case09)	COMPLETED	/mnt/d/SCI2/投稿/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/work/32/c0bbd8b68e88936f6e7d873c70fb46	7598	1795670526095	1795670533620
+23	be/3a65e2	CONSUME (case10)	COMPLETED	/mnt/d/SCI2/投稿/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/work/be/3a65e280ed3d80140082ef0d9c6985	2919	1795670533721	1795670536573
+24	8e/abdf44	CONSUME (case11)	COMPLETED	/mnt/d/SCI2/投稿/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/work/8e/abdf443fa1dc62a7bd73d656b2034b	2013	1795670536674	1795670538591

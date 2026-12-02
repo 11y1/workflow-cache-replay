@@ -1,0 +1,206 @@
+[
+  {
+    "accession": "DRR018436",
+    "condition": "eligible",
+    "request_key": "0700f8be611d437860bb09cc9b1e1c6996081d245b9fcfa0cfbf3c9a3c8da2df",
+    "four_hashes": {
+      "DRR018436.trimmed.1P.fq": "f2a1c6ce7743640a1f0e210d764d55018e68b14cc9b572c522da37769337ba4d",
+      "DRR018436.trimmed.1U.fq": "74e6e057c7a5e0b8e4905fe3d126742e5b446f4f8e264b08ad91fbade39c1606",
+      "DRR018436.trimmed.2P.fq": "b58878efddaa4ae2e8750517f2c2214bf85269d76c5975fb99c7b7a7d5896cb7",
+      "DRR018436.trimmed.2U.fq": "dc1690615dd19309d7e06bf6b3c62bcf50c3c4d6d120df4fd1d1d90bafd52f63"
+    },
+    "roles_match": {
+      "1P": true,
+      "1U": true,
+      "2P": true,
+      "2U": true
+    }
+  },
+  {
+    "accession": "DRR018436",
+    "condition": "omitted",
+    "request_key": "0700f8be611d437860bb09cc9b1e1c6996081d245b9fcfa0cfbf3c9a3c8da2df",
+    "four_hashes": {
+      "DRR018436.trimmed.1P.fq": "dde945b3e2a2c691885fa72950ca928505dfefc33f9734f8d83acff6a9dd80d8",
+      "DRR018436.trimmed.1U.fq": "74e6e057c7a5e0b8e4905fe3d126742e5b446f4f8e264b08ad91fbade39c1606",
+      "DRR018436.trimmed.2P.fq": "978e7284759e51162db0c58aa7fee42e4e95c24e4b68f8bb6f11a33dca4ac268",
+      "DRR018436.trimmed.2U.fq": "dc1690615dd19309d7e06bf6b3c62bcf50c3c4d6d120df4fd1d1d90bafd52f63"
+    },
+    "roles_match": {
+      "1P": false,
+      "1U": true,
+      "2P": false,
+      "2U": true
+    }
+  },
+  {
+    "accession": "DRR018440",
+    "condition": "eligible",
+    "request_key": "4287998434bb869f39e0e4c7d117333d760b320c32dbc0d42c5c01b3e4583a10",
+    "four_hashes": {
+      "DRR018440.trimmed.1P.fq": "dfa23a73d7bb732968a9bf2a0147dd7f172a29fdfb2942d64255b21eb59b74e7",
+      "DRR018440.trimmed.1U.fq": "c0d645130f57e30b4e01bd12419fbbc7d80c629d152c15fc229364dc2f18339c",
+      "DRR018440.trimmed.2P.fq": "c2e02682c52aaa2b755fb530613debe2aad02489e0578d14605343989dcc71bd",
+      "DRR018440.trimmed.2U.fq": "659cd9f2551a874991abb1561bd5f74d261bccd30d77bb3fcc34edcdedf59869"
+    },
+    "roles_match": {
+      "1P": true,
+      "1U": true,
+      "2P": true,
+      "2U": true
+    }
+  },
+  {
+    "accession": "DRR018440",
+    "condition": "omitted",
+    "request_key": "4287998434bb869f39e0e4c7d117333d760b320c32dbc0d42c5c01b3e4583a10",
+    "four_hashes": {
+      "DRR018440.trimmed.1P.fq": "5ab9f205d8c45e39251024b5f7bd24ac9ed63e84cc074a85b33dba51db049a68",
+      "DRR018440.trimmed.1U.fq": "c0d645130f57e30b4e01bd12419fbbc7d80c629d152c15fc229364dc2f18339c",
+      "DRR018440.trimmed.2P.fq": "e84698d2ce7c31cd577903e1e658770c779e93bc54cd89568cfff08260e08bb6",
+      "DRR018440.trimmed.2U.fq": "659cd9f2551a874991abb1561bd5f74d261bccd30d77bb3fcc34edcdedf59869"
+    },
+    "roles_match": {
+      "1P": false,
+      "1U": true,
+      "2P": false,
+      "2U": true
+    }
+  },
+  {
+    "accession": "DRR021772",
+    "condition": "eligible",
+    "request_key": "6d1a5f1dd27c4a4ea763342c64db3d4afaf0aff9cefb5c51892ebabe1f052e47",
+    "four_hashes": {
+      "DRR021772.trimmed.1P.fq": "07bebf8b59901882b2de4c5f59c60b20f9246ce5ad5c7f0b01964664a843359f",
+      "DRR021772.trimmed.1U.fq": "95ab2b1cb579241c17ed42eccc703bf7904ffd3f18ec941428ad80d39320e223",
+      "DRR021772.trimmed.2P.fq": "0f50e2756b430193e982b3b849677d96273ab1e2e669a63a523698ad10bca555",
+      "DRR021772.trimmed.2U.fq": "4cb0353ef2eb663ca208b02ad536c6117bb3abf15bea042fda89decd841c885a"
+    },
+    "roles_match": {
+      "1P": true,
+      "1U": true,
+      "2P": true,
+      "2U": true
+    }
+  },
+  {
+    "accession": "DRR021772",
+    "condition": "omitted",
+    "request_key": "6d1a5f1dd27c4a4ea763342c64db3d4afaf0aff9cefb5c51892ebabe1f052e47",
+    "four_hashes": {
+      "DRR021772.trimmed.1P.fq": "b8645e3ff88b0a58fc20ec87cfeb442f73a7d5faebbfab522e275313388f673b",
+      "DRR021772.trimmed.1U.fq": "95ab2b1cb579241c17ed42eccc703bf7904ffd3f18ec941428ad80d39320e223",
+      "DRR021772.trimmed.2P.fq": "811ebfa796377ca397538775d9fb85e58d5596c5fc5a0d0285448581b22e4e83",
+      "DRR021772.trimmed.2U.fq": "4cb0353ef2eb663ca208b02ad536c6117bb3abf15bea042fda89decd841c885a"
+    },
+    "roles_match": {
+      "1P": false,
+      "1U": true,
+      "2P": false,
+      "2U": true
+    }
+  },
+  {
+    "accession": "DRR021784",
+    "condition": "eligible",
+    "request_key": "05e331868a37102340f6584e559d2cd2b9a2073c94de8f504923ebbd25ffac2e",
+    "four_hashes": {
+      "DRR021784.trimmed.1P.fq": "567d0e2605819d0d3d9e0a79ec06821bab696cffbd64e5f5cbc2bf20e660a4f0",
+      "DRR021784.trimmed.1U.fq": "dffef0f6abfc36c8a955080fe6eb9843f71e6fad1cd95ca0eca605d98ba29271",
+      "DRR021784.trimmed.2P.fq": "5f00156a4f86f986e1d14fb0419452fdde2a08aaab47aee5c6292683627a7441",
+      "DRR021784.trimmed.2U.fq": "a8a3d41000ba09516baa673a2fbf0a735faf12649cbca82e9de327734b61b91e"
+    },
+    "roles_match": {
+      "1P": true,
+      "1U": true,
+      "2P": true,
+      "2U": true
+    }
+  },
+  {
+    "accession": "DRR021784",
+    "condition": "omitted",
+    "request_key": "05e331868a37102340f6584e559d2cd2b9a2073c94de8f504923ebbd25ffac2e",
+    "four_hashes": {
+      "DRR021784.trimmed.1P.fq": "fa3a60b482c82053ed9b018e335b70533a0941c3b8c4df262b21591899f373ab",
+      "DRR021784.trimmed.1U.fq": "dffef0f6abfc36c8a955080fe6eb9843f71e6fad1cd95ca0eca605d98ba29271",
+      "DRR021784.trimmed.2P.fq": "f561394d21f191811ebcb86ef76455dd151e956ed7bddb470a70a14142a25ea7",
+      "DRR021784.trimmed.2U.fq": "a8a3d41000ba09516baa673a2fbf0a735faf12649cbca82e9de327734b61b91e"
+    },
+    "roles_match": {
+      "1P": false,
+      "1U": true,
+      "2P": false,
+      "2U": true
+    }
+  },
+  {
+    "accession": "DRR031243",
+    "condition": "eligible",
+    "request_key": "0e6e2a5c243764746fec9638b0206fb8f5541a57c9f83cbf962a33636bafeac4",
+    "four_hashes": {
+      "DRR031243.trimmed.1P.fq": "0072ad9a47b5b40bba26dfb006a5906acaedaed0c8d58a5aa5b22c529838beb6",
+      "DRR031243.trimmed.1U.fq": "14e1b3a7ca20d62890b4a2027c7c2fef4155c08d14e35bf868a4122eb7fa0e4d",
+      "DRR031243.trimmed.2P.fq": "69b71fee94c37789144794b32716b1ad5932fe99536bcfbb85b785599c3343de",
+      "DRR031243.trimmed.2U.fq": "07ecce183ace6bf1f76081954fb76e085d0cacfabc598cc9c17bcfa1efc5b70c"
+    },
+    "roles_match": {
+      "1P": true,
+      "1U": true,
+      "2P": true,
+      "2U": true
+    }
+  },
+  {
+    "accession": "DRR031243",
+    "condition": "omitted",
+    "request_key": "0e6e2a5c243764746fec9638b0206fb8f5541a57c9f83cbf962a33636bafeac4",
+    "four_hashes": {
+      "DRR031243.trimmed.1P.fq": "fe465970155809502227447e266f55e9072fc0a599158468804f848cc3c7a317",
+      "DRR031243.trimmed.1U.fq": "14e1b3a7ca20d62890b4a2027c7c2fef4155c08d14e35bf868a4122eb7fa0e4d",
+      "DRR031243.trimmed.2P.fq": "b5f3dc3f85dc4da5a326a777e842889800c889863daf98d3232561bfdd142a0e",
+      "DRR031243.trimmed.2U.fq": "07ecce183ace6bf1f76081954fb76e085d0cacfabc598cc9c17bcfa1efc5b70c"
+    },
+    "roles_match": {
+      "1P": false,
+      "1U": true,
+      "2P": false,
+      "2U": true
+    }
+  },
+  {
+    "accession": "DRR031246",
+    "condition": "eligible",
+    "request_key": "98ec0b55a6a4dd3d92a528a514c6315912b64d76ccc0b806a133a1f2121257a2",
+    "four_hashes": {
+      "DRR031246.trimmed.1P.fq": "54358ff714605f75627d5dc49e8323b7d810398fa073cfa4612d1d5e3214f0fb",
+      "DRR031246.trimmed.1U.fq": "9789b1b2ae9f2340291b749e0882231022ee167053e578e59cfba5e315e83495",
+      "DRR031246.trimmed.2P.fq": "dfe8106740b3e94e1c965032b7f12e025b8789e6cac8f8d8b476ad4ddeb3a33c",
+      "DRR031246.trimmed.2U.fq": "e3b86c694a1fafdffa4d2f2f5b4e6feaf4ce0e7500da803678bfe05e3e6f5ccc"
+    },
+    "roles_match": {
+      "1P": true,
+      "1U": true,
+      "2P": true,
+      "2U": true
+    }
+  },
+  {
+    "accession": "DRR031246",
+    "condition": "omitted",
+    "request_key": "98ec0b55a6a4dd3d92a528a514c6315912b64d76ccc0b806a133a1f2121257a2",
+    "four_hashes": {
+      "DRR031246.trimmed.1P.fq": "be581458f23a3323238b4cc85edb298dfdf261d1558a1b0a54823e9f07e0ae03",
+      "DRR031246.trimmed.1U.fq": "9789b1b2ae9f2340291b749e0882231022ee167053e578e59cfba5e315e83495",
+      "DRR031246.trimmed.2P.fq": "aa88d22697b452c2642e2cc557a4a987dc3e3d388ebba47a993624b7a54af89c",
+      "DRR031246.trimmed.2U.fq": "e3b86c694a1fafdffa4d2f2f5b4e6feaf4ce0e7500da803678bfe05e3e6f5ccc"
+    },
+    "roles_match": {
+      "1P": false,
+      "1U": true,
+      "2P": false,
+      "2U": true
+    }
+  }
+]

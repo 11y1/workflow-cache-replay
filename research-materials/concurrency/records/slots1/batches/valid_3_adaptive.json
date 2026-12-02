@@ -1,0 +1,138 @@
+{
+  "variant": "valid",
+  "repeat": 3,
+  "mode": "adaptive",
+  "wall_s": 25.44162083399999,
+  "engine_s": 25.436604347999946,
+  "cache_hits": 12,
+  "producer_jobs": 0,
+  "consumer_jobs": 12,
+  "started_utc": "2026-11-26T05:21:53.383544+00:00",
+  "finished_utc": "2026-11-26T05:22:18.825251+00:00",
+  "command": [
+    "/opt/fgcs/nextflow",
+    "-log",
+    "/mnt/d/SCI2/\u6295\u7a3f/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/calls/valid_3_adaptive_1795670513383426634/nextflow.log",
+    "run",
+    "-name",
+    "acc_slots1_valid_3_adaptive_1795670513383426634",
+    "-with-trace",
+    "/mnt/d/SCI2/\u6295\u7a3f/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/calls/valid_3_adaptive_1795670513383426634/trace.tsv",
+    "-w",
+    "/mnt/d/SCI2/\u6295\u7a3f/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/work",
+    "-resume",
+    "27171ad6-ff1f-4dc5-b79c-d55d417f6325",
+    "/mnt/d/SCI2/\u6295\u7a3f/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/code/main.nf",
+    "--mode",
+    "adaptive",
+    "--variant",
+    "valid",
+    "--keys",
+    "case00,case01,case02,case03,case04,case05,case06,case07,case08,case09,case10,case11",
+    "--input_dir",
+    "/mnt/d/SCI2/\u6295\u7a3f/CCPE/.lab/series/ccpe-slots/workspace/posix/inputs",
+    "--worker",
+    "/mnt/d/SCI2/\u6295\u7a3f/CCPE/.lab/series/ccpe-slots/workspace/posix/slots1/code/paper/scripts/native_cache_worker.py",
+    "--python",
+    "/opt/fgcs/worker/bin/python"
+  ],
+  "trace_file": "calls/valid_3_adaptive_1795670513383426634/trace.tsv",
+  "receipts": [
+    {
+      "key": "case00",
+      "entity": "lowpass/evaluate/n512-f1-s200",
+      "route": "reuse",
+      "receipt_file": "deliveries/valid_3_adaptive_1795670513383426634/case00/receipt.json",
+      "invocation_file": "deliveries/valid_3_adaptive_1795670513383426634/case00/invocation.json",
+      "array_file": "deliveries/valid_3_adaptive_1795670513383426634/case00/filtered.npy"
+    },
+    {
+      "key": "case01",
+      "entity": "lowpass/evaluate/n512-f1-s201",
+      "route": "reuse",
+      "receipt_file": "deliveries/valid_3_adaptive_1795670513383426634/case01/receipt.json",
+      "invocation_file": "deliveries/valid_3_adaptive_1795670513383426634/case01/invocation.json",
+      "array_file": "deliveries/valid_3_adaptive_1795670513383426634/case01/filtered.npy"
+    },
+    {
+      "key": "case02",
+      "entity": "lowpass/evaluate/n512-f8-s202",
+      "route": "reuse",
+      "receipt_file": "deliveries/valid_3_adaptive_1795670513383426634/case02/receipt.json",
+      "invocation_file": "deliveries/valid_3_adaptive_1795670513383426634/case02/invocation.json",
+      "array_file": "deliveries/valid_3_adaptive_1795670513383426634/case02/filtered.npy"
+    },
+    {
+      "key": "case03",
+      "entity": "lowpass/evaluate/n512-f8-s203",
+      "route": "reuse",
+      "receipt_file": "deliveries/valid_3_adaptive_1795670513383426634/case03/receipt.json",
+      "invocation_file": "deliveries/valid_3_adaptive_1795670513383426634/case03/invocation.json",
+      "array_file": "deliveries/valid_3_adaptive_1795670513383426634/case03/filtered.npy"
+    },
+    {
+      "key": "case04",
+      "entity": "lowpass/evaluate/n512-f32-s204",
+      "route": "reuse",
+      "receipt_file": "deliveries/valid_3_adaptive_1795670513383426634/case04/receipt.json",
+      "invocation_file": "deliveries/valid_3_adaptive_1795670513383426634/case04/invocation.json",
+      "array_file": "deliveries/valid_3_adaptive_1795670513383426634/case04/filtered.npy"
+    },
+    {
+      "key": "case05",
+      "entity": "lowpass/evaluate/n512-f32-s205",
+      "route": "reuse",
+      "receipt_file": "deliveries/valid_3_adaptive_1795670513383426634/case05/receipt.json",
+      "invocation_file": "deliveries/valid_3_adaptive_1795670513383426634/case05/invocation.json",
+      "array_file": "deliveries/valid_3_adaptive_1795670513383426634/case05/filtered.npy"
+    },
+    {
+      "key": "case06",
+      "entity": "lowpass/evaluate/n2048-f1-s206",
+      "route": "reuse",
+      "receipt_file": "deliveries/valid_3_adaptive_1795670513383426634/case06/receipt.json",
+      "invocation_file": "deliveries/valid_3_adaptive_1795670513383426634/case06/invocation.json",
+      "array_file": "deliveries/valid_3_adaptive_1795670513383426634/case06/filtered.npy"
+    },
+    {
+      "key": "case07",
+      "entity": "lowpass/evaluate/n2048-f1-s207",
+      "route": "reuse",
+      "receipt_file": "deliveries/valid_3_adaptive_1795670513383426634/case07/receipt.json",
+      "invocation_file": "deliveries/valid_3_adaptive_1795670513383426634/case07/invocation.json",
+      "array_file": "deliveries/valid_3_adaptive_1795670513383426634/case07/filtered.npy"
+    },
+    {
+      "key": "case08",
+      "entity": "lowpass/evaluate/n2048-f8-s208",
+      "route": "reuse",
+      "receipt_file": "deliveries/valid_3_adaptive_1795670513383426634/case08/receipt.json",
+      "invocation_file": "deliveries/valid_3_adaptive_1795670513383426634/case08/invocation.json",
+      "array_file": "deliveries/valid_3_adaptive_1795670513383426634/case08/filtered.npy"
+    },
+    {
+      "key": "case09",
+      "entity": "lowpass/evaluate/n2048-f8-s209",
+      "route": "reuse",
+      "receipt_file": "deliveries/valid_3_adaptive_1795670513383426634/case09/receipt.json",
+      "invocation_file": "deliveries/valid_3_adaptive_1795670513383426634/case09/invocation.json",
+      "array_file": "deliveries/valid_3_adaptive_1795670513383426634/case09/filtered.npy"
+    },
+    {
+      "key": "case10",
+      "entity": "lowpass/evaluate/n2048-f32-s210",
+      "route": "reuse",
+      "receipt_file": "deliveries/valid_3_adaptive_1795670513383426634/case10/receipt.json",
+      "invocation_file": "deliveries/valid_3_adaptive_1795670513383426634/case10/invocation.json",
+      "array_file": "deliveries/valid_3_adaptive_1795670513383426634/case10/filtered.npy"
+    },
+    {
+      "key": "case11",
+      "entity": "lowpass/evaluate/n2048-f32-s211",
+      "route": "reuse",
+      "receipt_file": "deliveries/valid_3_adaptive_1795670513383426634/case11/receipt.json",
+      "invocation_file": "deliveries/valid_3_adaptive_1795670513383426634/case11/invocation.json",
+      "array_file": "deliveries/valid_3_adaptive_1795670513383426634/case11/filtered.npy"
+    }
+  ]
+}

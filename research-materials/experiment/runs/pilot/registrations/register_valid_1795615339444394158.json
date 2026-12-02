@@ -1,0 +1,52 @@
+{
+  "variant": "valid",
+  "repeat": -1,
+  "mode": "consume",
+  "wall_s": 4.283514934999857,
+  "engine_s": 4.283270028000061,
+  "cache_hits": 0,
+  "producer_jobs": 1,
+  "consumer_jobs": 1,
+  "started_utc": "2026-11-25T14:02:19.444569+00:00",
+  "finished_utc": "2026-11-25T14:02:23.728208+00:00",
+  "command": [
+    "/opt/fgcs/nextflow",
+    "-log",
+    "/mnt/d/SCI2/\u6295\u7a3f/IEEE-Access/experiment/.runtime/workfs/pilot/calls/register_valid_1795615339444394158/nextflow.log",
+    "run",
+    "-name",
+    "acc_pilot_register_valid_1795615339444394158",
+    "-with-trace",
+    "/mnt/d/SCI2/\u6295\u7a3f/IEEE-Access/experiment/.runtime/workfs/pilot/calls/register_valid_1795615339444394158/trace.tsv",
+    "-w",
+    "/mnt/d/SCI2/\u6295\u7a3f/IEEE-Access/experiment/.runtime/workfs/pilot/work",
+    "/mnt/d/SCI2/\u6295\u7a3f/IEEE-Access/experiment/.runtime/workfs/code/main.nf",
+    "--mode",
+    "consume",
+    "--variant",
+    "valid",
+    "--keys",
+    "case00",
+    "--input_dir",
+    "/mnt/d/SCI2/\u6295\u7a3f/IEEE-Access/experiment/.runtime/workfs/inputs",
+    "--worker",
+    "/mnt/d/SCI2/\u6295\u7a3f/IEEE-Access/experiment/.runtime/workfs/code/paper/scripts/native_cache_worker.py",
+    "--python",
+    "/opt/fgcs/worker/bin/python"
+  ],
+  "trace_file": "calls/register_valid_1795615339444394158/trace.tsv",
+  "receipts": [
+    {
+      "key": "case00",
+      "entity": "lowpass/evaluate/n512-f1-s200",
+      "route": "consume",
+      "receipt_file": "deliveries/register_valid_1795615339444394158/case00/receipt.json",
+      "invocation_file": "deliveries/register_valid_1795615339444394158/case00/invocation.json",
+      "array_file": "deliveries/register_valid_1795615339444394158/case00/filtered.npy"
+    }
+  ],
+  "session_uuid": "b1b72a2b-1351-41d1-81d7-b779a30d1378",
+  "registered_files": {
+    "case00": "registered_inputs/register_valid_1795615339444394158/case00.tar"
+  }
+}

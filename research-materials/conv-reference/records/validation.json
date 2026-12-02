@@ -1,0 +1,7 @@
+{
+  "jobs": 792,
+  "checked_consumers": 792,
+  "native_arrays_equal": 444,
+  "certified_reuses": 348,
+  "evaluation_inputs": 24
+}

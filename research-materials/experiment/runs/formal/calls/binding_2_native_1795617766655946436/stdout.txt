@@ -1,0 +1,14 @@
+N E X T F L O W  ~  version 25.10.2
+Launching `/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/code/main.nf` [acc_formal_binding_2_native_1795617766655946436] DSL2 - revision: f7fcc75c3c
+[ab/025339] Submitted process > CONSUME (case01)
+[63/5f72a9] Submitted process > CONSUME (case00)
+[5b/34f621] Submitted process > CONSUME (case03)
+[83/96e848] Submitted process > CONSUME (case02)
+[00/754b21] Submitted process > CONSUME (case04)
+[27/987ba4] Submitted process > CONSUME (case05)
+[a2/4d6f7f] Submitted process > CONSUME (case06)
+[09/26e6d3] Submitted process > CONSUME (case07)
+[33/a658fa] Submitted process > CONSUME (case08)
+[a0/750e7b] Submitted process > CONSUME (case09)
+[3b/ab81c3] Submitted process > CONSUME (case10)
+[89/8a9780] Submitted process > CONSUME (case11)

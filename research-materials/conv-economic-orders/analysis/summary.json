@@ -1,0 +1,59 @@
+{
+  "jobs": 768,
+  "blocks": 192,
+  "inputs": 24,
+  "settings": 12,
+  "estimates": {
+    "adaptive_minus_fixed_ms": {
+      "mean": 0.20778177073073797,
+      "lo95": -2.793179166916578,
+      "hi95": 2.762223958511829
+    },
+    "adaptive_to_fixed": {
+      "mean": 1.125692548944923,
+      "lo95": 1.0871503935100855,
+      "hi95": 1.1650003756011305
+    },
+    "fixed_to_native": {
+      "mean": 0.8862497306535865,
+      "lo95": 0.8568434823073122,
+      "hi95": 0.9149705594457493
+    },
+    "adaptive_to_native": {
+      "mean": 1.0096762776190362,
+      "lo95": 0.9744217772967463,
+      "hi95": 1.0492466782028576
+    },
+    "reference_delivery_to_native": {
+      "mean": 1.0541434496441642,
+      "lo95": 1.0216053298258208,
+      "hi95": 1.0901045406768342
+    }
+  },
+  "matched_routes": 192,
+  "route_counts": {
+    "certified_fft/certified_fft": 80,
+    "native/native": 112
+  },
+  "matched_action_sequences": 192,
+  "matched_bytes": 192,
+  "reuse_blocks": {
+    "fixed": 80,
+    "adaptive": 80
+  },
+  "planner_limits": 0,
+  "plan_ms": {
+    "fixed": 1.340184374536572,
+    "adaptive": 5.264276041771154
+  },
+  "service_seconds": {
+    "fixed": 16.72082600001886,
+    "adaptive": 16.760720099999162,
+    "native": 31.76938460006204,
+    "reference_delivery": 7.546652300006826
+  },
+  "setup_seconds": 19.208616599993547,
+  "selection_seconds": 0.7282083000027342,
+  "checked": 768,
+  "worst_full_or_padding_error": 1.4419507111636975e-07
+}

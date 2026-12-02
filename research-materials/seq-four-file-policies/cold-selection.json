@@ -1,0 +1,78 @@
+{
+  "source": "runs/active/fgcs-submission-core-20261024/sapporo-freeze.json",
+  "source_sha256": "3931cb3c852eb673716d5c0de8afcb1d0f57646195de2d22eeed456b67f25549",
+  "fit_biosamples": [
+    "SAMD00013345",
+    "SAMD00019005"
+  ],
+  "prior_valid": 0.5,
+  "cost_model": "global per-cache medians across two distinct fit samples; fixed for every evaluation input",
+  "fixed_selection": {
+    "objective": "public_prior_economic_total_cost",
+    "order": [
+      "binding",
+      "lineage",
+      "metadata",
+      "orphans",
+      "inputs",
+      "qc",
+      "paired"
+    ],
+    "action_order": [
+      "binding",
+      "lineage",
+      "metadata",
+      "orphans",
+      "inputs",
+      "qc",
+      "paired"
+    ],
+    "expected_cost": 7.683138588848079,
+    "orders_examined": 5040,
+    "dp_nodes": 125,
+    "evaluation_outcomes_used": false,
+    "wall_s": 0.0446411999873817,
+    "terminal_costs": {
+      "rerun": 11.3688145000051,
+      "reuse": 0.03178659999684896,
+      "certificate": {
+        "base": 0.0005990999779896811,
+        "actions": {
+          "binding": 0.0010523500095587224,
+          "inputs": 0.47777314999257214,
+          "lineage": 0.6935302999918349,
+          "metadata": 0.00154084998939652,
+          "orphans": 0.10829350000130944,
+          "paired": 0.9449329000053694,
+          "qc": 0.024267600005259737
+        }
+      },
+      "future_plan": 0.0
+    }
+  },
+  "calibration": {
+    "costs": {
+      "paired": 0.4580780499964021,
+      "metadata": 0.0018197999888798222,
+      "binding": 0.0010921499924734235,
+      "inputs": 0.5885247000114759,
+      "qc": 0.008943150009145029,
+      "orphans": 0.06068034999771044,
+      "lineage": 0.16725419998692814
+    },
+    "rerun_s": 11.3688145000051,
+    "reuse_s": 0.03178659999684896,
+    "certificate_cost": {
+      "base": 0.0005990999779896811,
+      "actions": {
+        "paired": 0.9449329000053694,
+        "metadata": 0.00154084998939652,
+        "binding": 0.0010523500095587224,
+        "inputs": 0.47777314999257214,
+        "qc": 0.024267600005259737,
+        "orphans": 0.10829350000130944,
+        "lineage": 0.6935302999918349
+      }
+    }
+  }
+}

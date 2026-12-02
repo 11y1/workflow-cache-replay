@@ -1,0 +1,105 @@
+{
+  "eligible": {
+    "paired_blocks": 18,
+    "inputs": 6,
+    "jobs": 54,
+    "fixed_mean_s": 2.5045651555558126,
+    "adaptive_mean_s": 2.48358372222194,
+    "native_mean_s": 8.83876820000013,
+    "adaptive_minus_fixed_s": {
+      "mean": -0.02098143333387272,
+      "lo95": -0.22754401111160436,
+      "hi95": 0.24696906666576993
+    },
+    "adaptive_to_fixed": {
+      "mean": 0.9586522933505276,
+      "lo95": 0.899865937308283,
+      "hi95": 1.0319674730486557
+    },
+    "fixed_saving_pct": {
+      "mean": 74.20898004861093,
+      "lo95": 64.4985266914314,
+      "hi95": 83.76055286822343
+    },
+    "adaptive_saving_pct": {
+      "mean": 74.6578846796459,
+      "lo95": 63.901898299763765,
+      "hi95": 84.78918499286068
+    },
+    "adaptive_faster_inputs": 4,
+    "adaptive_faster_blocks": 11,
+    "identical_routes": 18,
+    "identical_sequences": 18,
+    "identical_audit_replay_bytes": 18,
+    "routes": {
+      "fixed": {
+        "reuse": 18
+      },
+      "adaptive": {
+        "reuse": 18
+      }
+    },
+    "replay_verdicts": {
+      "fixed": {
+        "True": 18
+      },
+      "adaptive": {
+        "True": 18
+      }
+    }
+  },
+  "omitted": {
+    "paired_blocks": 18,
+    "inputs": 6,
+    "jobs": 54,
+    "fixed_mean_s": 12.986546555555227,
+    "adaptive_mean_s": 12.964808922222598,
+    "native_mean_s": 10.427709866666394,
+    "adaptive_minus_fixed_s": {
+      "mean": -0.02173763333262742,
+      "lo95": -0.42906047222236765,
+      "hi95": 0.43198182777915556
+    },
+    "adaptive_to_fixed": {
+      "mean": 1.0017829883829559,
+      "lo95": 0.9623657926286278,
+      "hi95": 1.0554668925178075
+    },
+    "fixed_saving_pct": {
+      "mean": -22.371979811914926,
+      "lo95": -32.40317387306596,
+      "hi95": -12.583155667526576
+    },
+    "adaptive_saving_pct": {
+      "mean": -22.33139582198681,
+      "lo95": -30.322887281259444,
+      "hi95": -12.466626433308015
+    },
+    "adaptive_faster_inputs": 3,
+    "adaptive_faster_blocks": 8,
+    "identical_routes": 18,
+    "identical_sequences": 18,
+    "identical_audit_replay_bytes": 18,
+    "routes": {
+      "fixed": {
+        "native": 18
+      },
+      "adaptive": {
+        "native": 18
+      }
+    },
+    "replay_verdicts": {
+      "fixed": {
+        "False": 18
+      },
+      "adaptive": {
+        "False": 18
+      }
+    }
+  },
+  "evaluated_jobs": 108,
+  "native_productions": 72,
+  "certified_reuses": 36,
+  "paired_units": 6,
+  "empirical_resamples": 46656
+}

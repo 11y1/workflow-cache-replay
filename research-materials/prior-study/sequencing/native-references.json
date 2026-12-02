@@ -1,0 +1,338 @@
+{
+  "cold_policy": {
+    "order": [
+      "binding",
+      "lineage",
+      "metadata",
+      "orphans",
+      "inputs",
+      "qc",
+      "paired"
+    ],
+    "costs": {
+      "paired": 0.4580780499964021,
+      "metadata": 0.0018197999888798222,
+      "binding": 0.0010921499924734235,
+      "inputs": 0.5885247000114759,
+      "qc": 0.008943150009145029,
+      "orphans": 0.06068034999771044,
+      "lineage": 0.16725419998692814
+    },
+    "certificate_cost": {
+      "base": 0.0005990999779896811,
+      "actions": {
+        "paired": 0.9449329000053694,
+        "metadata": 0.00154084998939652,
+        "binding": 0.0010523500095587224,
+        "inputs": 0.47777314999257214,
+        "qc": 0.024267600005259737,
+        "orphans": 0.10829350000130944,
+        "lineage": 0.6935302999918349
+      }
+    },
+    "reuse_s": 0.03178659999684896,
+    "rerun_s": 11.3688145000051
+  },
+  "evaluation": {
+    "DRR018436": {
+      "request": {
+        "inputs": {
+          "DRR018436_1.fastq.gz": "2fb46ac64ed27aa7b1e86f44788c46b3f74d452fb9b1f3e774812b1e53ab3418",
+          "DRR018436_2.fastq.gz": "f91abb93a818d75e78f93b1a6e0b353ace927c9e469e61d45a177c8587289938"
+        },
+        "outputs": {
+          "1P": "DRR018436.trimmed.1P.fq",
+          "1U": "DRR018436.trimmed.1U.fq",
+          "2P": "DRR018436.trimmed.2P.fq",
+          "2U": "DRR018436.trimmed.2U.fq"
+        },
+        "qc_reports": [
+          "DRR018436_1_fastqc.html",
+          "DRR018436_2_fastqc.html"
+        ],
+        "scope": "published trimming/QC recipe; source identity; paired structure; retained sequence/quality provenance; FastQC input counts",
+        "scope_excludes": "full Trimmomatic algorithm equivalence and all QC statistics"
+      },
+      "consumer": {
+        "outputs": {
+          "1P": {
+            "records": 18803,
+            "bases": 2657841
+          },
+          "1U": {
+            "records": 1011,
+            "bases": 118188
+          },
+          "2P": {
+            "records": 18803,
+            "bases": 2555099
+          },
+          "2U": {
+            "records": 114,
+            "bases": 13872
+          }
+        },
+        "qc_totals": [
+          20000,
+          20000
+        ]
+      },
+      "trimmed_sha256": {
+        "DRR018436.trimmed.1P.fq": "f2a1c6ce7743640a1f0e210d764d55018e68b14cc9b572c522da37769337ba4d",
+        "DRR018436.trimmed.1U.fq": "74e6e057c7a5e0b8e4905fe3d126742e5b446f4f8e264b08ad91fbade39c1606",
+        "DRR018436.trimmed.2P.fq": "b58878efddaa4ae2e8750517f2c2214bf85269d76c5975fb99c7b7a7d5896cb7",
+        "DRR018436.trimmed.2U.fq": "dc1690615dd19309d7e06bf6b3c62bcf50c3c4d6d120df4fd1d1d90bafd52f63"
+      }
+    },
+    "DRR018440": {
+      "request": {
+        "inputs": {
+          "DRR018440_1.fastq.gz": "3c61e7a49d8b7d45002a12429683f9d3c597cc4036ef790ea3d12ce1e47f2d8d",
+          "DRR018440_2.fastq.gz": "26b9c2e70e474d3b235f53323bf083ce79cbfb70f3337026ccf05c64d8e3f58d"
+        },
+        "outputs": {
+          "1P": "DRR018440.trimmed.1P.fq",
+          "1U": "DRR018440.trimmed.1U.fq",
+          "2P": "DRR018440.trimmed.2P.fq",
+          "2U": "DRR018440.trimmed.2U.fq"
+        },
+        "qc_reports": [
+          "DRR018440_1_fastqc.html",
+          "DRR018440_2_fastqc.html"
+        ],
+        "scope": "published trimming/QC recipe; source identity; paired structure; retained sequence/quality provenance; FastQC input counts",
+        "scope_excludes": "full Trimmomatic algorithm equivalence and all QC statistics"
+      },
+      "consumer": {
+        "outputs": {
+          "1P": {
+            "records": 47029,
+            "bases": 6572311
+          },
+          "1U": {
+            "records": 2561,
+            "bases": 302697
+          },
+          "2P": {
+            "records": 47029,
+            "bases": 6292337
+          },
+          "2U": {
+            "records": 258,
+            "bases": 31130
+          }
+        },
+        "qc_totals": [
+          50000,
+          50000
+        ]
+      },
+      "trimmed_sha256": {
+        "DRR018440.trimmed.1P.fq": "dfa23a73d7bb732968a9bf2a0147dd7f172a29fdfb2942d64255b21eb59b74e7",
+        "DRR018440.trimmed.1U.fq": "c0d645130f57e30b4e01bd12419fbbc7d80c629d152c15fc229364dc2f18339c",
+        "DRR018440.trimmed.2P.fq": "c2e02682c52aaa2b755fb530613debe2aad02489e0578d14605343989dcc71bd",
+        "DRR018440.trimmed.2U.fq": "659cd9f2551a874991abb1561bd5f74d261bccd30d77bb3fcc34edcdedf59869"
+      }
+    },
+    "DRR021772": {
+      "request": {
+        "inputs": {
+          "DRR021772_1.fastq.gz": "90726ceb4a9bea09ea51c3ca846383f62c8ca6a4f336343c29220a3c852c2635",
+          "DRR021772_2.fastq.gz": "0cecc7493306c93d7018ad37885a83f6307aadb92ef4819dd767fc98ffcb9121"
+        },
+        "outputs": {
+          "1P": "DRR021772.trimmed.1P.fq",
+          "1U": "DRR021772.trimmed.1U.fq",
+          "2P": "DRR021772.trimmed.2P.fq",
+          "2U": "DRR021772.trimmed.2U.fq"
+        },
+        "qc_reports": [
+          "DRR021772_1_fastqc.html",
+          "DRR021772_2_fastqc.html"
+        ],
+        "scope": "published trimming/QC recipe; source identity; paired structure; retained sequence/quality provenance; FastQC input counts",
+        "scope_excludes": "full Trimmomatic algorithm equivalence and all QC statistics"
+      },
+      "consumer": {
+        "outputs": {
+          "1P": {
+            "records": 93631,
+            "bases": 17580851
+          },
+          "1U": {
+            "records": 4972,
+            "bases": 806885
+          },
+          "2P": {
+            "records": 93631,
+            "bases": 16153334
+          },
+          "2U": {
+            "records": 724,
+            "bases": 99167
+          }
+        },
+        "qc_totals": [
+          100000,
+          100000
+        ]
+      },
+      "trimmed_sha256": {
+        "DRR021772.trimmed.1P.fq": "07bebf8b59901882b2de4c5f59c60b20f9246ce5ad5c7f0b01964664a843359f",
+        "DRR021772.trimmed.1U.fq": "95ab2b1cb579241c17ed42eccc703bf7904ffd3f18ec941428ad80d39320e223",
+        "DRR021772.trimmed.2P.fq": "0f50e2756b430193e982b3b849677d96273ab1e2e669a63a523698ad10bca555",
+        "DRR021772.trimmed.2U.fq": "4cb0353ef2eb663ca208b02ad536c6117bb3abf15bea042fda89decd841c885a"
+      }
+    },
+    "DRR021784": {
+      "request": {
+        "inputs": {
+          "DRR021784_1.fastq.gz": "e5af0baecab868574fbb67aba121d6cb01a74c43f88102fdc147e51a89bcd251",
+          "DRR021784_2.fastq.gz": "286984d5ba89bf6c0f8a8f820814925c314d7d4b12e4c8dd5709d6125aecd1bb"
+        },
+        "outputs": {
+          "1P": "DRR021784.trimmed.1P.fq",
+          "1U": "DRR021784.trimmed.1U.fq",
+          "2P": "DRR021784.trimmed.2P.fq",
+          "2U": "DRR021784.trimmed.2U.fq"
+        },
+        "qc_reports": [
+          "DRR021784_1_fastqc.html",
+          "DRR021784_2_fastqc.html"
+        ],
+        "scope": "published trimming/QC recipe; source identity; paired structure; retained sequence/quality provenance; FastQC input counts",
+        "scope_excludes": "full Trimmomatic algorithm equivalence and all QC statistics"
+      },
+      "consumer": {
+        "outputs": {
+          "1P": {
+            "records": 18652,
+            "bases": 3623461
+          },
+          "1U": {
+            "records": 1143,
+            "bases": 196030
+          },
+          "2P": {
+            "records": 18652,
+            "bases": 3281759
+          },
+          "2U": {
+            "records": 92,
+            "bases": 12676
+          }
+        },
+        "qc_totals": [
+          20000,
+          20000
+        ]
+      },
+      "trimmed_sha256": {
+        "DRR021784.trimmed.1P.fq": "567d0e2605819d0d3d9e0a79ec06821bab696cffbd64e5f5cbc2bf20e660a4f0",
+        "DRR021784.trimmed.1U.fq": "dffef0f6abfc36c8a955080fe6eb9843f71e6fad1cd95ca0eca605d98ba29271",
+        "DRR021784.trimmed.2P.fq": "5f00156a4f86f986e1d14fb0419452fdde2a08aaab47aee5c6292683627a7441",
+        "DRR021784.trimmed.2U.fq": "a8a3d41000ba09516baa673a2fbf0a735faf12649cbca82e9de327734b61b91e"
+      }
+    },
+    "DRR031243": {
+      "request": {
+        "inputs": {
+          "DRR031243_1.fastq.gz": "c3564b550afd58e83e1d1e76e683311c4f7a38dbc63b9aef64cf40857dc37956",
+          "DRR031243_2.fastq.gz": "5e6738faec766b5e7d3d558d058960319ce7e764c15532a7aa76f2d264719c4a"
+        },
+        "outputs": {
+          "1P": "DRR031243.trimmed.1P.fq",
+          "1U": "DRR031243.trimmed.1U.fq",
+          "2P": "DRR031243.trimmed.2P.fq",
+          "2U": "DRR031243.trimmed.2U.fq"
+        },
+        "qc_reports": [
+          "DRR031243_1_fastqc.html",
+          "DRR031243_2_fastqc.html"
+        ],
+        "scope": "published trimming/QC recipe; source identity; paired structure; retained sequence/quality provenance; FastQC input counts",
+        "scope_excludes": "full Trimmomatic algorithm equivalence and all QC statistics"
+      },
+      "consumer": {
+        "outputs": {
+          "1P": {
+            "records": 48552,
+            "bases": 10634067
+          },
+          "1U": {
+            "records": 1327,
+            "bases": 269581
+          },
+          "2P": {
+            "records": 48552,
+            "bases": 9805608
+          },
+          "2U": {
+            "records": 47,
+            "bases": 5409
+          }
+        },
+        "qc_totals": [
+          50000,
+          50000
+        ]
+      },
+      "trimmed_sha256": {
+        "DRR031243.trimmed.1P.fq": "0072ad9a47b5b40bba26dfb006a5906acaedaed0c8d58a5aa5b22c529838beb6",
+        "DRR031243.trimmed.1U.fq": "14e1b3a7ca20d62890b4a2027c7c2fef4155c08d14e35bf868a4122eb7fa0e4d",
+        "DRR031243.trimmed.2P.fq": "69b71fee94c37789144794b32716b1ad5932fe99536bcfbb85b785599c3343de",
+        "DRR031243.trimmed.2U.fq": "07ecce183ace6bf1f76081954fb76e085d0cacfabc598cc9c17bcfa1efc5b70c"
+      }
+    },
+    "DRR031246": {
+      "request": {
+        "inputs": {
+          "DRR031246_1.fastq.gz": "f68cd5fa2acb9a1ac21dcf20969912de8177cc304f2fba8522b8c414902a9560",
+          "DRR031246_2.fastq.gz": "0312c25045a9c493301e402014a032b388a143228daba8b84728712988370e2b"
+        },
+        "outputs": {
+          "1P": "DRR031246.trimmed.1P.fq",
+          "1U": "DRR031246.trimmed.1U.fq",
+          "2P": "DRR031246.trimmed.2P.fq",
+          "2U": "DRR031246.trimmed.2U.fq"
+        },
+        "qc_reports": [
+          "DRR031246_1_fastqc.html",
+          "DRR031246_2_fastqc.html"
+        ],
+        "scope": "published trimming/QC recipe; source identity; paired structure; retained sequence/quality provenance; FastQC input counts",
+        "scope_excludes": "full Trimmomatic algorithm equivalence and all QC statistics"
+      },
+      "consumer": {
+        "outputs": {
+          "1P": {
+            "records": 97172,
+            "bases": 21437455
+          },
+          "1U": {
+            "records": 2589,
+            "bases": 531850
+          },
+          "2P": {
+            "records": 97172,
+            "bases": 19596738
+          },
+          "2U": {
+            "records": 120,
+            "bases": 14673
+          }
+        },
+        "qc_totals": [
+          100000,
+          100000
+        ]
+      },
+      "trimmed_sha256": {
+        "DRR031246.trimmed.1P.fq": "54358ff714605f75627d5dc49e8323b7d810398fa073cfa4612d1d5e3214f0fb",
+        "DRR031246.trimmed.1U.fq": "9789b1b2ae9f2340291b749e0882231022ee167053e578e59cfba5e315e83495",
+        "DRR031246.trimmed.2P.fq": "dfe8106740b3e94e1c965032b7f12e025b8789e6cac8f8d8b476ad4ddeb3a33c",
+        "DRR031246.trimmed.2U.fq": "e3b86c694a1fafdffa4d2f2f5b4e6feaf4ce0e7500da803678bfe05e3e6f5ccc"
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "matched": {
+    "fixed_ms": 23.297262498545024,
+    "adaptive_ms": 24.3857125010436,
+    "native_ms": 25.24359062545045,
+    "indexed_ms": 17.836693751632993,
+    "adaptive_minus_fixed_ms": 1.0884500024985755,
+    "range_of_action_differences_ms": [
+      -0.23123749815567862,
+      2.4564375053159893
+    ],
+    "fixed_reuses": 16,
+    "fixed_rejects": 0,
+    "fixed_economic": 16,
+    "adaptive_reuses": 16,
+    "adaptive_rejects": 0,
+    "adaptive_economic": 16,
+    "same_route": 32,
+    "same_order": 32
+  },
+  "parent": {
+    "fixed_ms": 28.43512500066936,
+    "adaptive_ms": 30.787871874053963,
+    "native_ms": 26.584603124319983,
+    "indexed_ms": 19.003696873824083,
+    "adaptive_minus_fixed_ms": 2.3527468733846035,
+    "range_of_action_differences_ms": [
+      -0.21473750530276448,
+      3.9430249962606467
+    ],
+    "fixed_reuses": 0,
+    "fixed_rejects": 16,
+    "fixed_economic": 16,
+    "adaptive_reuses": 0,
+    "adaptive_rejects": 16,
+    "adaptive_economic": 16,
+    "same_route": 32,
+    "same_order": 32
+  },
+  "formal_jobs": 256,
+  "blocks": 64,
+  "targets": [
+    "cwltool/classify-tumor",
+    "cwltool/extract-tissue-high",
+    "streamflow/classify-tumor",
+    "streamflow/extract-tissue-high"
+  ],
+  "setup_ms": {
+    "mean": 23.0284000026586,
+    "range": [
+      18.2284000038635,
+      28.422000003047287
+    ],
+    "by_request": {
+      "cwltool/classify-tumor": 18.2284000038635,
+      "cwltool/extract-tissue-high": 25.38999999524094,
+      "streamflow/classify-tumor": 20.073200008482672,
+      "streamflow/extract-tissue-high": 28.422000003047287
+    }
+  },
+  "written_mask_bytes": 726120064
+}

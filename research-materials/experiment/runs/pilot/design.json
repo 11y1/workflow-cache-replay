@@ -1,0 +1,50 @@
+{
+  "phase": "pilot",
+  "seed": 20261125,
+  "inputs": {
+    "case00": {
+      "entity": "lowpass/evaluate/n512-f1-s200",
+      "sha256": "7f4816bf705c1b09f91bac21857ddfbbf1fad0a94b985ee96c41032cd884a9e0"
+    }
+  },
+  "schedule": [
+    {
+      "variant": "valid",
+      "repeat": 0,
+      "modes": [
+        "native",
+        "consume",
+        "assertion",
+        "audit",
+        "fixed",
+        "adaptive"
+      ]
+    },
+    {
+      "variant": "binding",
+      "repeat": 0,
+      "modes": [
+        "assertion"
+      ]
+    },
+    {
+      "variant": "numerical",
+      "repeat": 0,
+      "modes": [
+        "assertion"
+      ]
+    }
+  ],
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "kernel": "6.6.87.2-microsoft-standard-WSL2",
+  "nextflow": "25.10.2",
+  "executor": "local",
+  "concurrent_tasks": 1,
+  "library_threads": 1,
+  "java_options": "-XX:ActiveProcessorCount=2 -XX:TieredStopAtLevel=1 -XX:-UsePerfData -Duser.home=/mnt/d/SCI2/\u6295\u7a3f/IEEE-Access/experiment/.runtime/workfs/user",
+  "executor_poll_ms": 100,
+  "timing": "before CLI process creation through JSON receipt retrieval from every trace workdir",
+  "secondary_archive": "actual task-local invocation and array copied after wall clock stops"
+}

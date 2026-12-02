@@ -1,0 +1,538 @@
+{
+  "costs_sha256": "8e3e305dedf52c73458876f1ecfe9c8575604c095966e6d9e6eca88ce0b30c5a",
+  "manifest_sha256": "e58712215e0aac7fdae07c7aacd0b82255d614f6e7907f4814eb514c30825130",
+  "fit_ids": [
+    "fit/lowpass/n2048-w256-f1-s1000/fft_single",
+    "fit/lowpass/n2048-w256-f1-s1001/fft_single",
+    "fit/lowpass/n2048-w256-f32-s1010/fft_single",
+    "fit/lowpass/n2048-w256-f32-s1011/fft_single",
+    "fit/lowpass/n32768-w4096-f1-s1020/fft_single",
+    "fit/lowpass/n32768-w4096-f1-s1021/fft_single",
+    "fit/lowpass/n32768-w4096-f32-s1030/fft_single",
+    "fit/lowpass/n32768-w4096-f32-s1031/fft_single",
+    "fit/lowpass/n131072-w16384-f1-s1040/fft_single",
+    "fit/lowpass/n131072-w16384-f1-s1041/fft_single",
+    "fit/lowpass/n131072-w16384-f32-s1050/fft_single",
+    "fit/lowpass/n131072-w16384-f32-s1051/fft_single"
+  ],
+  "prior": 0.5,
+  "orders": {
+    "lowpass/n2048-w256-f32/warm_inputs": {
+      "objective": "public_prior_economic_total_cost",
+      "order": [
+        "configuration",
+        "inputs",
+        "metadata",
+        "numeric",
+        "outputs",
+        "shape",
+        "sources"
+      ],
+      "action_order": [
+        "configuration",
+        "inputs",
+        "metadata",
+        "numeric",
+        "outputs",
+        "shape",
+        "sources"
+      ],
+      "expected_cost": 0.009129800000664545,
+      "orders_examined": 5040,
+      "dp_nodes": 278,
+      "evaluation_outcomes_used": false,
+      "wall_s": 0.05505970000376692,
+      "terminal_costs": {
+        "rerun": 0.009129800000664545,
+        "reuse": 0.0006816999994043726,
+        "certificate": {
+          "base": 0.000720599999112892,
+          "actions": {
+            "configuration": 0.0006166000002849614,
+            "inputs": 0.03771864999907848,
+            "metadata": 0.0007560499998362502,
+            "numeric": 0.022786849998738035,
+            "outputs": 0.0007852500002627494,
+            "shape": 0.000716800001100637,
+            "sources": 0.022765699999581557
+          }
+        },
+        "future_plan": 0.0
+      }
+    },
+    "lowpass/n131072-w16384-f32/warm_inputs": {
+      "objective": "public_prior_economic_total_cost",
+      "order": [
+        "configuration",
+        "metadata",
+        "numeric",
+        "inputs",
+        "outputs",
+        "shape",
+        "sources"
+      ],
+      "action_order": [
+        "configuration",
+        "metadata",
+        "numeric",
+        "inputs",
+        "outputs",
+        "shape",
+        "sources"
+      ],
+      "expected_cost": 0.2908117119617917,
+      "orders_examined": 5040,
+      "dp_nodes": 278,
+      "evaluation_outcomes_used": false,
+      "wall_s": 0.07133780000003753,
+      "terminal_costs": {
+        "rerun": 0.3389996500027337,
+        "reuse": 0.0009613000001991168,
+        "certificate": {
+          "base": 0.0008645000052638352,
+          "actions": {
+            "configuration": 0.0007081000003381632,
+            "inputs": 0.04328220000206784,
+            "metadata": 0.0009277499993913807,
+            "numeric": 0.023917249998703483,
+            "outputs": 0.0030675999987579416,
+            "shape": 0.002232299999377574,
+            "sources": 0.02556159999949159
+          }
+        },
+        "future_plan": 0.0
+      }
+    },
+    "lowpass/n32768-w4096-f1/cold": {
+      "objective": "public_prior_economic_total_cost",
+      "order": [
+        "configuration",
+        "inputs",
+        "metadata",
+        "numeric",
+        "outputs",
+        "shape",
+        "sources"
+      ],
+      "action_order": [
+        "configuration",
+        "inputs",
+        "metadata",
+        "numeric",
+        "outputs",
+        "shape",
+        "sources"
+      ],
+      "expected_cost": 0.03129975000047125,
+      "orders_examined": 5040,
+      "dp_nodes": 278,
+      "evaluation_outcomes_used": false,
+      "wall_s": 0.08359589999599848,
+      "terminal_costs": {
+        "rerun": 0.03129975000047125,
+        "reuse": 0.0008018000007723458,
+        "certificate": {
+          "base": 0.0007624500067322515,
+          "actions": {
+            "configuration": 0.0007714000003034016,
+            "inputs": 0.00308009999935166,
+            "metadata": 0.0008986500015453203,
+            "numeric": 0.005950400001893286,
+            "outputs": 0.0012528000006568618,
+            "shape": 0.0013775999996141763,
+            "sources": 0.0017418999977962812
+          }
+        },
+        "future_plan": 0.0
+      }
+    },
+    "lowpass/n131072-w16384-f1/warm_inputs": {
+      "objective": "public_prior_economic_total_cost",
+      "order": [
+        "configuration",
+        "inputs",
+        "metadata",
+        "numeric",
+        "outputs",
+        "shape",
+        "sources"
+      ],
+      "action_order": [
+        "configuration",
+        "inputs",
+        "metadata",
+        "numeric",
+        "outputs",
+        "shape",
+        "sources"
+      ],
+      "expected_cost": 0.19351092608509213,
+      "orders_examined": 5040,
+      "dp_nodes": 278,
+      "evaluation_outcomes_used": false,
+      "wall_s": 0.07822459999442799,
+      "terminal_costs": {
+        "rerun": 0.33333235000100103,
+        "reuse": 0.001131349999923259,
+        "certificate": {
+          "base": 0.0007694500018260442,
+          "actions": {
+            "configuration": 0.0007196499991550809,
+            "inputs": 0.0033092499998019775,
+            "metadata": 0.0008736499985388946,
+            "numeric": 0.005517699999472825,
+            "outputs": 0.0030136499990476295,
+            "shape": 0.0022394500010705087,
+            "sources": 0.002855549999367213
+          }
+        },
+        "future_plan": 0.0
+      }
+    },
+    "lowpass/n32768-w4096-f32/warm_inputs": {
+      "objective": "public_prior_economic_total_cost",
+      "order": [
+        "configuration",
+        "inputs",
+        "metadata",
+        "numeric",
+        "outputs",
+        "shape",
+        "sources"
+      ],
+      "action_order": [
+        "configuration",
+        "inputs",
+        "metadata",
+        "numeric",
+        "outputs",
+        "shape",
+        "sources"
+      ],
+      "expected_cost": 0.031129749999308842,
+      "orders_examined": 5040,
+      "dp_nodes": 278,
+      "evaluation_outcomes_used": false,
+      "wall_s": 0.0747343000039109,
+      "terminal_costs": {
+        "rerun": 0.031129749999308842,
+        "reuse": 0.0007799499999237014,
+        "certificate": {
+          "base": 0.0007390499977191212,
+          "actions": {
+            "configuration": 0.0006727999989379896,
+            "inputs": 0.03867854999771225,
+            "metadata": 0.0008265000014944235,
+            "numeric": 0.019940399999541114,
+            "outputs": 0.0012272999993001577,
+            "shape": 0.0011133999996673083,
+            "sources": 0.024041600001510233
+          }
+        },
+        "future_plan": 0.0
+      }
+    },
+    "lowpass/n131072-w16384-f32/cold": {
+      "objective": "public_prior_economic_total_cost",
+      "order": [
+        "configuration",
+        "metadata",
+        "numeric",
+        "inputs",
+        "outputs",
+        "shape",
+        "sources"
+      ],
+      "action_order": [
+        "configuration",
+        "metadata",
+        "numeric",
+        "inputs",
+        "outputs",
+        "shape",
+        "sources"
+      ],
+      "expected_cost": 0.2809155749910528,
+      "orders_examined": 5040,
+      "dp_nodes": 278,
+      "evaluation_outcomes_used": false,
+      "wall_s": 0.06305040000006557,
+      "terminal_costs": {
+        "rerun": 0.33368399999926623,
+        "reuse": 0.0012253499990038108,
+        "certificate": {
+          "base": 0.0008651999996800441,
+          "actions": {
+            "configuration": 0.0006471500000770902,
+            "inputs": 0.04055834999962826,
+            "metadata": 0.000875749998158426,
+            "numeric": 0.023402299999361276,
+            "outputs": 0.002575799999249284,
+            "shape": 0.0022710499997629086,
+            "sources": 0.025192150000293623
+          }
+        },
+        "future_plan": 0.0
+      }
+    },
+    "lowpass/n32768-w4096-f32/cold": {
+      "objective": "public_prior_economic_total_cost",
+      "order": [
+        "configuration",
+        "inputs",
+        "metadata",
+        "numeric",
+        "outputs",
+        "shape",
+        "sources"
+      ],
+      "action_order": [
+        "configuration",
+        "inputs",
+        "metadata",
+        "numeric",
+        "outputs",
+        "shape",
+        "sources"
+      ],
+      "expected_cost": 0.03727970000181813,
+      "orders_examined": 5040,
+      "dp_nodes": 278,
+      "evaluation_outcomes_used": false,
+      "wall_s": 0.06660520000150427,
+      "terminal_costs": {
+        "rerun": 0.03727970000181813,
+        "reuse": 0.0008362000007764436,
+        "certificate": {
+          "base": 0.0007236000019474886,
+          "actions": {
+            "configuration": 0.0006369000002450775,
+            "inputs": 0.03949829999874055,
+            "metadata": 0.0007801000010658754,
+            "numeric": 0.020613650000086636,
+            "outputs": 0.0011586499986151466,
+            "shape": 0.0011822500000562286,
+            "sources": 0.02246960000047693
+          }
+        },
+        "future_plan": 0.0
+      }
+    },
+    "lowpass/n2048-w256-f1/warm_inputs": {
+      "objective": "public_prior_economic_total_cost",
+      "order": [
+        "configuration",
+        "inputs",
+        "metadata",
+        "numeric",
+        "outputs",
+        "shape",
+        "sources"
+      ],
+      "action_order": [
+        "configuration",
+        "inputs",
+        "metadata",
+        "numeric",
+        "outputs",
+        "shape",
+        "sources"
+      ],
+      "expected_cost": 0.007273449999047443,
+      "orders_examined": 5040,
+      "dp_nodes": 278,
+      "evaluation_outcomes_used": false,
+      "wall_s": 0.051608900001156144,
+      "terminal_costs": {
+        "rerun": 0.007273449999047443,
+        "reuse": 0.0008514499986631563,
+        "certificate": {
+          "base": 0.0007717499993304955,
+          "actions": {
+            "configuration": 0.0006678499994450249,
+            "inputs": 0.002429649999612593,
+            "metadata": 0.0009036999999807449,
+            "numeric": 0.0031630000012228265,
+            "outputs": 0.0008067500020842999,
+            "shape": 0.0008074500019574771,
+            "sources": 0.0015375000002677552
+          }
+        },
+        "future_plan": 0.0
+      }
+    },
+    "lowpass/n2048-w256-f1/cold": {
+      "objective": "public_prior_economic_total_cost",
+      "order": [
+        "configuration",
+        "inputs",
+        "metadata",
+        "numeric",
+        "outputs",
+        "shape",
+        "sources"
+      ],
+      "action_order": [
+        "configuration",
+        "inputs",
+        "metadata",
+        "numeric",
+        "outputs",
+        "shape",
+        "sources"
+      ],
+      "expected_cost": 0.009582299999237875,
+      "orders_examined": 5040,
+      "dp_nodes": 278,
+      "evaluation_outcomes_used": false,
+      "wall_s": 0.05739819999871543,
+      "terminal_costs": {
+        "rerun": 0.009582299999237875,
+        "reuse": 0.0007637999988219235,
+        "certificate": {
+          "base": 0.0007387000023300061,
+          "actions": {
+            "configuration": 0.0006943000007595401,
+            "inputs": 0.002662750001036329,
+            "metadata": 0.0009422500006621704,
+            "numeric": 0.0035201500013499754,
+            "outputs": 0.000943199998800992,
+            "shape": 0.0008185000006051268,
+            "sources": 0.0015631999976903899
+          }
+        },
+        "future_plan": 0.0
+      }
+    },
+    "lowpass/n131072-w16384-f1/cold": {
+      "objective": "public_prior_economic_total_cost",
+      "order": [
+        "configuration",
+        "inputs",
+        "metadata",
+        "numeric",
+        "outputs",
+        "shape",
+        "sources"
+      ],
+      "action_order": [
+        "configuration",
+        "inputs",
+        "metadata",
+        "numeric",
+        "outputs",
+        "shape",
+        "sources"
+      ],
+      "expected_cost": 0.1977477032633428,
+      "orders_examined": 5040,
+      "dp_nodes": 278,
+      "evaluation_outcomes_used": false,
+      "wall_s": 0.03884749999997439,
+      "terminal_costs": {
+        "rerun": 0.3406477500011533,
+        "reuse": 0.0011508000025060028,
+        "certificate": {
+          "base": 0.00089664999723027,
+          "actions": {
+            "configuration": 0.0007657000005565351,
+            "inputs": 0.0031279000013455516,
+            "metadata": 0.00099804999990738,
+            "numeric": 0.005453899999338319,
+            "outputs": 0.002786200000628014,
+            "shape": 0.0020884500027023023,
+            "sources": 0.002737150000029942
+          }
+        },
+        "future_plan": 0.0
+      }
+    },
+    "lowpass/n32768-w4096-f1/warm_inputs": {
+      "objective": "public_prior_economic_total_cost",
+      "order": [
+        "configuration",
+        "inputs",
+        "metadata",
+        "numeric",
+        "outputs",
+        "shape",
+        "sources"
+      ],
+      "action_order": [
+        "configuration",
+        "inputs",
+        "metadata",
+        "numeric",
+        "outputs",
+        "shape",
+        "sources"
+      ],
+      "expected_cost": 0.03264647717593976,
+      "orders_examined": 5040,
+      "dp_nodes": 278,
+      "evaluation_outcomes_used": false,
+      "wall_s": 0.041669899997941684,
+      "terminal_costs": {
+        "rerun": 0.03298184999948717,
+        "reuse": 0.0008979000012914184,
+        "certificate": {
+          "base": 0.0009382000007462921,
+          "actions": {
+            "configuration": 0.000642850000076578,
+            "inputs": 0.002689999999347492,
+            "metadata": 0.0009666999994806247,
+            "numeric": 0.003620249999585212,
+            "outputs": 0.0012107499969715718,
+            "shape": 0.001187400001072092,
+            "sources": 0.0016709000010450836
+          }
+        },
+        "future_plan": 0.0
+      }
+    },
+    "lowpass/n2048-w256-f32/cold": {
+      "objective": "public_prior_economic_total_cost",
+      "order": [
+        "configuration",
+        "inputs",
+        "metadata",
+        "numeric",
+        "outputs",
+        "shape",
+        "sources"
+      ],
+      "action_order": [
+        "configuration",
+        "inputs",
+        "metadata",
+        "numeric",
+        "outputs",
+        "shape",
+        "sources"
+      ],
+      "expected_cost": 0.016353799999706098,
+      "orders_examined": 5040,
+      "dp_nodes": 278,
+      "evaluation_outcomes_used": false,
+      "wall_s": 0.04607590000523487,
+      "terminal_costs": {
+        "rerun": 0.016353799999706098,
+        "reuse": 0.0006614499998249812,
+        "certificate": {
+          "base": 0.0007302500052901451,
+          "actions": {
+            "configuration": 0.0006480999982159119,
+            "inputs": 0.04397714999868185,
+            "metadata": 0.0007566999993287027,
+            "numeric": 0.020730800000819727,
+            "outputs": 0.0007666000001336215,
+            "shape": 0.0006955499993637204,
+            "sources": 0.02621959999851242
+          }
+        },
+        "future_plan": 0.0
+      }
+    }
+  },
+  "frozen_epoch": 1795698658.5102584
+}

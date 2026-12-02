@@ -1,0 +1,7 @@
+profile	fit_entity	timed_fit_repeats	common_fit_components_s	fixed_selection_s	orders_examined	priority
+512-1	lowpass/fit/n512-f1-s0	3	15.880510051999991	0.2291248699999997	5040	configuration metadata numeric inputs outputs shape sources
+512-8	lowpass/fit/n512-f8-s2	3	12.993130639999976	0.23707222400000205	5040	configuration metadata numeric inputs outputs shape sources
+512-32	lowpass/fit/n512-f32-s4	3	14.585653646000026	0.23461109800000202	5040	configuration metadata numeric inputs outputs shape sources
+2048-1	lowpass/fit/n2048-f1-s6	3	15.469946986999958	0.2902361169999921	5040	configuration metadata numeric inputs outputs shape sources
+2048-8	lowpass/fit/n2048-f8-s8	3	14.062446436999963	0.12551851400000658	5040	configuration metadata numeric inputs outputs shape sources
+2048-32	lowpass/fit/n2048-f32-s10	3	7.2473806760000485	0.23418396900000005	5040	configuration metadata numeric inputs outputs shape sources

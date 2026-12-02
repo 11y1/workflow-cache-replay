@@ -1,0 +1,19 @@
+\begin{tabular}{@{}l rr rr rr@{}}
+\toprule
+ & \multicolumn{2}{c}{Eligible} & \multicolumn{2}{c}{Cutoff mismatch} & \multicolumn{2}{c}{Numerical violation} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Strategy & Met/60 & Mean s & Met/60 & Mean s & Met/60 & Mean s \\
+\midrule
+Recompute & 60 & 40.89 & 60 & 34.58 & 60 & 26.01 \\
+Direct cache & 60 & 14.29 & 0 & 22.25 & 0 & 17.52 \\
+Independent assertions & 60 & 13.91 & 60 & 36.71 & 60 & 29.12 \\
+Fixed audit & 60 & 23.01 & 60 & 32.20 & 60 & 37.44 \\
+Economic fixed & 60 & 21.35 & 60 & 33.61 & 60 & 32.21 \\
+CAV-Plan & 60 & 25.28 & 60 & 34.21 & 60 & 36.45 \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{CAV-Plan paired with economic fixed order}} \\
+Identical action sequence & \multicolumn{2}{c}{40/60} & \multicolumn{2}{c}{60/60} & \multicolumn{2}{c}{40/60} \\
+CAV-Plan faster & \multicolumn{2}{c}{1/5} & \multicolumn{2}{c}{3/5} & \multicolumn{2}{c}{2/5} \\
+Mean paired difference (s) & \multicolumn{2}{c}{+3.93} & \multicolumn{2}{c}{+0.60} & \multicolumn{2}{c}{+4.24} \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,3 @@
+2026-11-25T14:15:37.281357+00:00 Terminating the single stalled consumer after documenting the kernel wait and outstanding stat path.
+2026-11-25T14:15:47.208712+00:00 Terminating its Nextflow CLI after the stalled consumer failed to exit promptly.
+2026-11-25T14:15:50.704180+00:00 Restarting from validated complete blocks in the same live runtime and original cache sessions.

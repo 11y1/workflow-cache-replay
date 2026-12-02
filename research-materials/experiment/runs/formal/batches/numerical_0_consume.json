@@ -1,0 +1,138 @@
+{
+  "variant": "numerical",
+  "repeat": 0,
+  "mode": "consume",
+  "wall_s": 24.358060094999928,
+  "engine_s": 24.320826817999887,
+  "cache_hits": 12,
+  "producer_jobs": 0,
+  "consumer_jobs": 12,
+  "started_utc": "2026-11-25T14:16:48.349278+00:00",
+  "finished_utc": "2026-11-25T14:17:10.268986+00:00",
+  "command": [
+    "/opt/fgcs/nextflow",
+    "-log",
+    "/mnt/d/SCI2/\u6295\u7a3f/IEEE-Access/experiment/.runtime/workfs/formal/calls/numerical_0_consume_1795616208349102405/nextflow.log",
+    "run",
+    "-name",
+    "acc_formal_numerical_0_consume_1795616208349102405",
+    "-with-trace",
+    "/mnt/d/SCI2/\u6295\u7a3f/IEEE-Access/experiment/.runtime/workfs/formal/calls/numerical_0_consume_1795616208349102405/trace.tsv",
+    "-w",
+    "/mnt/d/SCI2/\u6295\u7a3f/IEEE-Access/experiment/.runtime/workfs/formal/work",
+    "-resume",
+    "272e110a-4b4e-4225-85df-9ff941d5274e",
+    "/mnt/d/SCI2/\u6295\u7a3f/IEEE-Access/experiment/.runtime/workfs/code/main.nf",
+    "--mode",
+    "consume",
+    "--variant",
+    "numerical",
+    "--keys",
+    "case00,case01,case02,case03,case04,case05,case06,case07,case08,case09,case10,case11",
+    "--input_dir",
+    "/mnt/d/SCI2/\u6295\u7a3f/IEEE-Access/experiment/.runtime/workfs/inputs",
+    "--worker",
+    "/mnt/d/SCI2/\u6295\u7a3f/IEEE-Access/experiment/.runtime/workfs/code/paper/scripts/native_cache_worker.py",
+    "--python",
+    "/opt/fgcs/worker/bin/python"
+  ],
+  "trace_file": "calls/numerical_0_consume_1795616208349102405/trace.tsv",
+  "receipts": [
+    {
+      "key": "case00",
+      "entity": "lowpass/evaluate/n512-f1-s200",
+      "route": "consume",
+      "receipt_file": "deliveries/numerical_0_consume_1795616208349102405/case00/receipt.json",
+      "invocation_file": "deliveries/numerical_0_consume_1795616208349102405/case00/invocation.json",
+      "array_file": "deliveries/numerical_0_consume_1795616208349102405/case00/filtered.npy"
+    },
+    {
+      "key": "case01",
+      "entity": "lowpass/evaluate/n512-f1-s201",
+      "route": "consume",
+      "receipt_file": "deliveries/numerical_0_consume_1795616208349102405/case01/receipt.json",
+      "invocation_file": "deliveries/numerical_0_consume_1795616208349102405/case01/invocation.json",
+      "array_file": "deliveries/numerical_0_consume_1795616208349102405/case01/filtered.npy"
+    },
+    {
+      "key": "case02",
+      "entity": "lowpass/evaluate/n512-f8-s202",
+      "route": "consume",
+      "receipt_file": "deliveries/numerical_0_consume_1795616208349102405/case02/receipt.json",
+      "invocation_file": "deliveries/numerical_0_consume_1795616208349102405/case02/invocation.json",
+      "array_file": "deliveries/numerical_0_consume_1795616208349102405/case02/filtered.npy"
+    },
+    {
+      "key": "case03",
+      "entity": "lowpass/evaluate/n512-f8-s203",
+      "route": "consume",
+      "receipt_file": "deliveries/numerical_0_consume_1795616208349102405/case03/receipt.json",
+      "invocation_file": "deliveries/numerical_0_consume_1795616208349102405/case03/invocation.json",
+      "array_file": "deliveries/numerical_0_consume_1795616208349102405/case03/filtered.npy"
+    },
+    {
+      "key": "case04",
+      "entity": "lowpass/evaluate/n512-f32-s204",
+      "route": "consume",
+      "receipt_file": "deliveries/numerical_0_consume_1795616208349102405/case04/receipt.json",
+      "invocation_file": "deliveries/numerical_0_consume_1795616208349102405/case04/invocation.json",
+      "array_file": "deliveries/numerical_0_consume_1795616208349102405/case04/filtered.npy"
+    },
+    {
+      "key": "case05",
+      "entity": "lowpass/evaluate/n512-f32-s205",
+      "route": "consume",
+      "receipt_file": "deliveries/numerical_0_consume_1795616208349102405/case05/receipt.json",
+      "invocation_file": "deliveries/numerical_0_consume_1795616208349102405/case05/invocation.json",
+      "array_file": "deliveries/numerical_0_consume_1795616208349102405/case05/filtered.npy"
+    },
+    {
+      "key": "case06",
+      "entity": "lowpass/evaluate/n2048-f1-s206",
+      "route": "consume",
+      "receipt_file": "deliveries/numerical_0_consume_1795616208349102405/case06/receipt.json",
+      "invocation_file": "deliveries/numerical_0_consume_1795616208349102405/case06/invocation.json",
+      "array_file": "deliveries/numerical_0_consume_1795616208349102405/case06/filtered.npy"
+    },
+    {
+      "key": "case07",
+      "entity": "lowpass/evaluate/n2048-f1-s207",
+      "route": "consume",
+      "receipt_file": "deliveries/numerical_0_consume_1795616208349102405/case07/receipt.json",
+      "invocation_file": "deliveries/numerical_0_consume_1795616208349102405/case07/invocation.json",
+      "array_file": "deliveries/numerical_0_consume_1795616208349102405/case07/filtered.npy"
+    },
+    {
+      "key": "case08",
+      "entity": "lowpass/evaluate/n2048-f8-s208",
+      "route": "consume",
+      "receipt_file": "deliveries/numerical_0_consume_1795616208349102405/case08/receipt.json",
+      "invocation_file": "deliveries/numerical_0_consume_1795616208349102405/case08/invocation.json",
+      "array_file": "deliveries/numerical_0_consume_1795616208349102405/case08/filtered.npy"
+    },
+    {
+      "key": "case09",
+      "entity": "lowpass/evaluate/n2048-f8-s209",
+      "route": "consume",
+      "receipt_file": "deliveries/numerical_0_consume_1795616208349102405/case09/receipt.json",
+      "invocation_file": "deliveries/numerical_0_consume_1795616208349102405/case09/invocation.json",
+      "array_file": "deliveries/numerical_0_consume_1795616208349102405/case09/filtered.npy"
+    },
+    {
+      "key": "case10",
+      "entity": "lowpass/evaluate/n2048-f32-s210",
+      "route": "consume",
+      "receipt_file": "deliveries/numerical_0_consume_1795616208349102405/case10/receipt.json",
+      "invocation_file": "deliveries/numerical_0_consume_1795616208349102405/case10/invocation.json",
+      "array_file": "deliveries/numerical_0_consume_1795616208349102405/case10/filtered.npy"
+    },
+    {
+      "key": "case11",
+      "entity": "lowpass/evaluate/n2048-f32-s211",
+      "route": "consume",
+      "receipt_file": "deliveries/numerical_0_consume_1795616208349102405/case11/receipt.json",
+      "invocation_file": "deliveries/numerical_0_consume_1795616208349102405/case11/invocation.json",
+      "array_file": "deliveries/numerical_0_consume_1795616208349102405/case11/filtered.npy"
+    }
+  ]
+}

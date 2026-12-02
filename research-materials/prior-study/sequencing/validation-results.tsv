@@ -1,0 +1,7 @@
+accession	prefix_source	input_sha256_matches	qc1_exit	trimming_exit	qc2_exit	sha256_1P	sha256_1U	sha256_2P	sha256_2U	native_pairs	qc_mate1	qc_mate2	contract_verdict	consumer_match	pairs_after_omission	qc_mate1_after_omission	qc_mate2_after_omission	original_replay_after_omission	fresh_audit_after_omission	fresh_replay_after_omission
+DRR018436	ENA HTTPS	2	0	0	0	match	match	match	match	18803	20000	20000	pass	match	18802	20000	20000	fail	accept	pass
+DRR018440	stored ENA prefix	2	0	0	0	match	match	match	match	47029	50000	50000	pass	match						
+DRR021772	stored ENA prefix	2	0	0	0	match	match	match	match	93631	100000	100000	pass	match						
+DRR021784	stored ENA prefix	2	0	0	0	match	match	match	match	18652	20000	20000	pass	match						
+DRR031243	stored ENA prefix	2	0	0	0	match	match	match	match	48552	50000	50000	pass	match						
+DRR031246	stored ENA prefix	2	0	0	0	match	match	match	match	97172	100000	100000	pass	match						

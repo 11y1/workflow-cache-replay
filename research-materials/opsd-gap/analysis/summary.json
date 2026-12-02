@@ -1,0 +1,126 @@
+{
+  "formal_jobs": 10440,
+  "targets": 145,
+  "areas": 27,
+  "months": 8,
+  "filled": 134,
+  "publication_matches": 145,
+  "by_resolution": {
+    "15": {
+      "targets": 32,
+      "months": 3,
+      "areas": 3,
+      "filled": 32,
+      "diff_point": 0,
+      "saved_point": 0,
+      "diff_any": 0,
+      "adaptive_window": 32,
+      "fixed_window": 32,
+      "priorities_compatible": 1,
+      "branching_states": 1,
+      "development": 0,
+      "price_probes": 40
+    },
+    "30": {
+      "targets": 49,
+      "months": 8,
+      "areas": 6,
+      "filled": 45,
+      "diff_point": 0,
+      "saved_point": 0,
+      "diff_any": 0,
+      "adaptive_window": 49,
+      "fixed_window": 49,
+      "priorities_compatible": 1,
+      "branching_states": 1,
+      "development": 43,
+      "price_probes": 21
+    },
+    "60": {
+      "targets": 64,
+      "months": 8,
+      "areas": 18,
+      "filled": 57,
+      "diff_point": 0,
+      "saved_point": 0,
+      "diff_any": 0,
+      "adaptive_window": 64,
+      "fixed_window": 64,
+      "priorities_compatible": 1,
+      "branching_states": 1,
+      "development": 59,
+      "price_probes": 96
+    }
+  },
+  "branches": {
+    "15": [
+      {
+        "state": "uuuu",
+        "check": "2",
+        "outcomes": {
+          "1": [
+            "1",
+            "LU",
+            "2018-10-21T17:45:00Z"
+          ],
+          "2": [
+            "1",
+            "LU",
+            "2018-10-24T21:30:00Z"
+          ],
+          "3": [
+            "1",
+            "LU",
+            "2018-10-20T09:15:00Z"
+          ],
+          "0": [
+            "3",
+            "LU",
+            "2018-10-23T13:30:00Z"
+          ]
+        }
+      }
+    ],
+    "30": [
+      {
+        "state": "uuuu",
+        "check": "1",
+        "outcomes": {
+          "2": [
+            "2",
+            "GB_NIR",
+            "2018-10-27T23:30:00Z"
+          ],
+          "1": [
+            "2",
+            "CY",
+            "2018-10-27T23:30:00Z"
+          ],
+          "0": [
+            "0",
+            "GB_UKM",
+            "2018-10-28T00:30:00Z"
+          ]
+        }
+      }
+    ],
+    "60": [
+      {
+        "state": "uuuu",
+        "check": "2",
+        "outcomes": {
+          "1": [
+            "1",
+            "EE",
+            "2018-10-18T00:00:00Z"
+          ],
+          "0": [
+            "3",
+            "FR",
+            "2018-10-04T05:00:00Z"
+          ]
+        }
+      }
+    ]
+  }
+}

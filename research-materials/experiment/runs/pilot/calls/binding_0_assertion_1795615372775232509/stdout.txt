@@ -1,0 +1,4 @@
+N E X T F L O W  ~  version 25.10.2
+Launching `/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/code/main.nf` [acc_pilot_binding_0_assertion_1795615372775232509] DSL2 - revision: f7fcc75c3c
+[f5/ccac31] Cached process > PRODUCE (case00)
+[14/d948be] Submitted process > CONSUME (case00)

@@ -1,0 +1,10 @@
+variant	files	inputs	same_route_inputs	same_sequence_inputs	same_check_count_inputs	same_byte_count_inputs	fixed_checks	adaptive_checks	fixed_check_replay_bytes	adaptive_check_replay_bytes	adaptive_only_input_checks	extra_check_mean_s	extra_replay_mean_s	extra_check_and_replay_mean_s	extra_check_and_replay_min_input_mean_s	extra_check_and_replay_max_input_mean_s
+valid	1	4	4	0	4	4	28	28	268508	268508	0	na	na	na	na	na
+valid	8	4	4	4	4	4	28	28	280492	280492	0	na	na	na	na	na
+valid	32	4	4	4	4	4	28	28	321580	321580	0	na	na	na	na	na
+binding	1	4	4	4	4	4	8	8	3356	3356	0	na	na	na	na	na
+binding	8	4	4	4	4	4	8	8	8172	8172	0	na	na	na	na	na
+binding	32	4	4	4	4	4	8	8	24684	24684	0	na	na	na	na	na
+numerical	1	4	4	0	0	4	24	28	268508	268508	4	0.025724062149924974	0.02580189955001515	0.05152596169994013	0.04409720620010375	0.062241683199818
+numerical	8	4	4	4	4	4	24	24	280492	280492	0	na	na	na	na	na
+numerical	32	4	4	4	4	4	24	24	321580	321580	0	na	na	na	na	na

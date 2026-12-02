@@ -1,0 +1,13 @@
+minutes	mode	arm	compile_ms	order
+15	point	fixed	19.136300004902296	2,3,1,0
+15	point	adaptive	18.60159999341704	conditional
+15	unrestricted	fixed	17.866399997728877	0,1,2,3
+15	unrestricted	adaptive	11.25490000413265	conditional
+30	point	fixed	4.767100006574765	1,0,2,3
+30	point	adaptive	3.1562000076519325	conditional
+30	unrestricted	fixed	4.480999996303581	0,1,2,3
+30	unrestricted	adaptive	6.830500002251938	conditional
+60	point	fixed	1.5473999956157058	2,3,1,0
+60	point	adaptive	1.4130000054137781	conditional
+60	unrestricted	fixed	1.44680000084918	0,1,2,3
+60	unrestricted	adaptive	0.5996999971102923	conditional

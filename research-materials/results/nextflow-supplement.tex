@@ -1,0 +1,26 @@
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Condition & Strategy & Summary & Array & Met & Replay A/R & Mean [min, max] s \\
+\midrule
+Eligible & Recompute & 60 & 60 & 60 & -- & 40.89 [18.63, 107.35] \\
+ & Direct cache & 60 & 60 & 60 & -- & 14.29 [9.09, 21.86] \\
+ & Independent assertions & 60 & 60 & 60 & -- & 13.91 [9.97, 20.21] \\
+ & Fixed audit & 60 & 60 & 60 & 60/0 & 23.01 [13.85, 36.48] \\
+ & Economic fixed & 60 & 60 & 60 & 60/0 & 21.35 [14.03, 30.47] \\
+ & CAV-Plan & 60 & 60 & 60 & 60/0 & 25.28 [13.48, 38.87] \\
+\midrule
+Cutoff mismatch & Recompute & 60 & 60 & 60 & -- & 34.58 [23.88, 51.80] \\
+ & Direct cache & 60 & 60 & 0 & -- & 22.25 [16.86, 26.89] \\
+ & Independent assertions & 60 & 60 & 60 & -- & 36.71 [21.14, 49.04] \\
+ & Fixed audit & 60 & 60 & 60 & 0/60 & 32.20 [23.79, 38.84] \\
+ & Economic fixed & 60 & 60 & 60 & 0/60 & 33.61 [21.25, 44.78] \\
+ & CAV-Plan & 60 & 60 & 60 & 0/60 & 34.21 [26.43, 53.16] \\
+\midrule
+Numerical violation & Recompute & 60 & 60 & 60 & -- & 26.01 [22.87, 30.13] \\
+ & Direct cache & 0 & 0 & 0 & -- & 17.52 [13.19, 24.36] \\
+ & Independent assertions & 60 & 60 & 60 & -- & 29.12 [22.17, 42.49] \\
+ & Fixed audit & 60 & 60 & 60 & 0/60 & 37.44 [29.37, 43.19] \\
+ & Economic fixed & 60 & 60 & 60 & 0/60 & 32.21 [23.83, 41.94] \\
+ & CAV-Plan & 60 & 60 & 60 & 0/60 & 36.45 [27.56, 51.92] \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,58 @@
+action: #5d08a759-9b0e-434f-a5f0-ac95dc0ad619
+  instrument: packed.cwl (['File', 'SoftwareSourceCode', 'ComputationalWorkflow', 'HowTo'])
+  started: 2023-02-21T12:44:53.363530
+  ended: 2023-02-21T12:45:11.260305
+  inputs:
+    tissue_low>0.9 <- packed.cwl#main/tissue-high-filter
+    tissue_high <- packed.cwl#main/tissue-high-label
+    4 <- packed.cwl#main/tissue-high-level
+    tissue_low <- packed.cwl#main/tissue-low-label
+    9 <- packed.cwl#main/tissue-low-level
+    tissue_low>0.99 <- packed.cwl#main/tumor-filter
+    tumor <- packed.cwl#main/tumor-label
+    1 <- packed.cwl#main/tumor-level
+    #b6b5f30b-d459-4b37-ad6c-3cab115d138d <- packed.cwl#main/slide
+  outputs:
+    254eb2d60fd6705c88a6b7746336ba86e09e23c7 <- packed.cwl#main/tissue
+    a1e03e58562319274d4ff792d2090763b7926d72 <- packed.cwl#main/tumor
+
+action: #cf0a0a63-5eb2-4f3d-8c62-7a575aab0799
+  step: packed.cwl#main/extract-tissue-low
+  instrument: packed.cwl#extract_tissue.cwl (SoftwareApplication)
+  started: 2023-02-21T12:44:54.774746
+  ended: 2023-02-21T12:44:56.740995
+  inputs:
+    tissue_low <- packed.cwl#extract_tissue.cwl/label
+    9 <- packed.cwl#extract_tissue.cwl/level
+    #b6b5f30b-d459-4b37-ad6c-3cab115d138d <- packed.cwl#extract_tissue.cwl/src
+  outputs:
+    8cdd835383bcc344a0dbc6892ac6949765400b5c <- packed.cwl#extract_tissue.cwl/tissue
+
+action: #21ca24a9-66a9-4c3a-911c-51c235bcd2ed
+  step: packed.cwl#main/extract-tissue-high
+  instrument: packed.cwl#extract_tissue.cwl (SoftwareApplication)
+  started: 2023-02-21T12:44:56.753244
+  ended: 2023-02-21T12:44:58.538525
+  inputs:
+    tissue_low>0.9 <- packed.cwl#extract_tissue.cwl/filter
+    8cdd835383bcc344a0dbc6892ac6949765400b5c <- packed.cwl#extract_tissue.cwl/filter_slide
+    tissue_high <- packed.cwl#extract_tissue.cwl/label
+    4 <- packed.cwl#extract_tissue.cwl/level
+    #b6b5f30b-d459-4b37-ad6c-3cab115d138d <- packed.cwl#extract_tissue.cwl/src
+  outputs:
+    254eb2d60fd6705c88a6b7746336ba86e09e23c7 <- packed.cwl#extract_tissue.cwl/tissue
+
+action: #db496cbd-3e6d-4c6a-8766-acc7d6a6bd3f
+  step: packed.cwl#main/classify-tumor
+  instrument: packed.cwl#classify_tumor.cwl (SoftwareApplication)
+  started: 2023-02-21T12:44:58.553005
+  ended: 2023-02-21T12:45:11.256012
+  inputs:
+    tissue_low>0.99 <- packed.cwl#classify_tumor.cwl/filter
+    8cdd835383bcc344a0dbc6892ac6949765400b5c <- packed.cwl#classify_tumor.cwl/filter_slide
+    tumor <- packed.cwl#classify_tumor.cwl/label
+    1 <- packed.cwl#classify_tumor.cwl/level
+    #b6b5f30b-d459-4b37-ad6c-3cab115d138d <- packed.cwl#classify_tumor.cwl/src
+  outputs:
+    a1e03e58562319274d4ff792d2090763b7926d72 <- packed.cwl#classify_tumor.cwl/tumor
+

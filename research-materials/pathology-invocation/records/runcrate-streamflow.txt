@@ -1,0 +1,58 @@
+action: #30a65cba-1b75-47dc-ad47-1d33819cf156
+  instrument: predictions.cwl (['SoftwareSourceCode', 'ComputationalWorkflow', 'HowTo', 'File'])
+  started: 2023-05-09T05:10:53.937305+00:00
+  ended: 2023-05-09T05:11:07.521396+00:00
+  inputs:
+    #af0253d688f3409a2c6d24bf6b35df7c4e271292 <- predictions.cwl#slide
+    tissue_low <- predictions.cwl#tissue-low-label
+    9 <- predictions.cwl#tissue-low-level
+    tissue_low>0.9 <- predictions.cwl#tissue-high-filter
+    tissue_high <- predictions.cwl#tissue-high-label
+    4 <- predictions.cwl#tissue-high-level
+    tissue_low>0.99 <- predictions.cwl#tumor-filter
+    tumor <- predictions.cwl#tumor-label
+    1 <- predictions.cwl#tumor-level
+  outputs:
+    06133ec5f8973ec3cc5281e5df56421c3228c221 <- predictions.cwl#tissue
+    4fd6110ee3c544182027f82ffe84b5ae7db5fb81 <- predictions.cwl#tumor
+
+action: #457c80d0-75e8-46d6-bada-b3fe82ea0ef1
+  step: predictions.cwl#extract-tissue-low
+  instrument: extract_tissue.cwl (['SoftwareApplication', 'File'])
+  started: 2023-05-09T05:10:55.236742+00:00
+  ended: 2023-05-09T05:10:55.910025+00:00
+  inputs:
+    tissue_low <- extract_tissue.cwl#label
+    9 <- extract_tissue.cwl#level
+    #af0253d688f3409a2c6d24bf6b35df7c4e271292 <- extract_tissue.cwl#src
+  outputs:
+    6b15de40dd0ee3234062d0f261c77575a60de0f2 <- extract_tissue.cwl#tissue
+
+action: #d09a8355-1a14-4ea4-b00b-122e010e5cc9
+  step: predictions.cwl#extract-tissue-high
+  instrument: extract_tissue.cwl (['SoftwareApplication', 'File'])
+  started: 2023-05-09T05:10:58.417760+00:00
+  ended: 2023-05-09T05:11:03.153912+00:00
+  inputs:
+    tissue_low>0.9 <- extract_tissue.cwl#filter
+    6b15de40dd0ee3234062d0f261c77575a60de0f2 <- extract_tissue.cwl#filter_slide
+    tissue_high <- extract_tissue.cwl#label
+    4 <- extract_tissue.cwl#level
+    #af0253d688f3409a2c6d24bf6b35df7c4e271292 <- extract_tissue.cwl#src
+  outputs:
+    06133ec5f8973ec3cc5281e5df56421c3228c221 <- extract_tissue.cwl#tissue
+
+action: #ae2163a8-1a2a-4d78-9c81-caad76a72e47
+  step: predictions.cwl#classify-tumor
+  instrument: classify_tumor.cwl (['SoftwareApplication', 'File'])
+  started: 2023-05-09T05:10:58.420654+00:00
+  ended: 2023-05-09T05:11:06.708344+00:00
+  inputs:
+    tissue_low>0.99 <- classify_tumor.cwl#filter
+    6b15de40dd0ee3234062d0f261c77575a60de0f2 <- classify_tumor.cwl#filter_slide
+    tumor <- classify_tumor.cwl#label
+    1 <- classify_tumor.cwl#level
+    #af0253d688f3409a2c6d24bf6b35df7c4e271292 <- classify_tumor.cwl#src
+  outputs:
+    4fd6110ee3c544182027f82ffe84b5ae7db5fb81 <- classify_tumor.cwl#tumor
+

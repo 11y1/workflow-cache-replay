@@ -1,0 +1,239 @@
+{
+  "evaluation": {
+    "jobs": 792,
+    "checked_consumers": 792,
+    "native_arrays_equal": 444,
+    "certified_reuses": 348,
+    "evaluation_inputs": 24
+  },
+  "possible_input_contexts": 48,
+  "paired_input_count": 24,
+  "pairs": {
+    "file_vs_direct_replay": {
+      "mean_input_ratio": 0.7271594612168526,
+      "stratified_input_95": [
+        0.6689651212129815,
+        0.7852359490925208
+      ],
+      "faster_input_contexts": 33,
+      "mean_job_s_current": 0.13695344166646667,
+      "mean_job_s_baseline": 0.2668023034721298,
+      "total_wall_ratio": 0.5133143150721442,
+      "total_s_current_for_144": 19.7212955999712,
+      "total_s_baseline_for_144": 38.41953169998669
+    },
+    "file_vs_native": {
+      "mean_input_ratio": 3.811539529106593,
+      "stratified_input_95": [
+        3.379800918805659,
+        4.20021609031232
+      ],
+      "faster_input_contexts": 22,
+      "mean_job_s_current": 0.13695344166646667,
+      "mean_job_s_baseline": 0.14297686388896283,
+      "total_wall_ratio": 0.9578713502404557,
+      "total_s_current_for_144": 19.7212955999712,
+      "total_s_baseline_for_144": 20.588668400010647
+    },
+    "direct_replay_vs_native": {
+      "mean_input_ratio": 4.3881457537303215,
+      "stratified_input_95": [
+        4.036972996555682,
+        4.880291549342156
+      ],
+      "faster_input_contexts": 2,
+      "mean_job_s_current": 0.2668023034721298,
+      "mean_job_s_baseline": 0.14297686388896283,
+      "total_wall_ratio": 1.866052284370505,
+      "total_s_current_for_144": 38.41953169998669,
+      "total_s_baseline_for_144": 20.588668400010647
+    },
+    "file_plan_vs_native": {
+      "mean_input_ratio": 0.9761011652429317,
+      "stratified_input_95": [
+        0.8985789351367066,
+        1.0592606850078945
+      ],
+      "faster_input_contexts": 22,
+      "mean_job_s_current": 0.0689973972221954,
+      "mean_job_s_baseline": 0.14297686388896283,
+      "total_wall_ratio": 0.4825773579407885,
+      "total_s_current_for_144": 9.935625199996139,
+      "total_s_baseline_for_144": 20.588668400010647
+    },
+    "direct_plan_vs_native": {
+      "mean_input_ratio": 1.1584242511126748,
+      "stratified_input_95": [
+        1.1034118447334145,
+        1.2107029433711436
+      ],
+      "faster_input_contexts": 12,
+      "mean_job_s_current": 0.1464208930554681,
+      "mean_job_s_baseline": 0.14297686388896283,
+      "total_wall_ratio": 1.0240880172695628,
+      "total_s_current_for_144": 21.084608599987405,
+      "total_s_baseline_for_144": 20.588668400010647
+    },
+    "file_plan_vs_direct_plan": {
+      "mean_input_ratio": 0.8330758168330427,
+      "stratified_input_95": [
+        0.7778815335253508,
+        0.8963189467253956
+      ],
+      "faster_input_contexts": 31,
+      "mean_job_s_current": 0.0689973972221954,
+      "mean_job_s_baseline": 0.1464208930554681,
+      "total_wall_ratio": 0.4712264471441065,
+      "total_s_current_for_144": 9.935625199996139,
+      "total_s_baseline_for_144": 21.084608599987405
+    }
+  },
+  "file_components_mean": {
+    "file_acquire_s": 0.06702016111103148,
+    "file_certificate_s": 0.06743691805554085,
+    "file_consume_s": 0.0010317388887667927,
+    "direct_certificate_s": 0.19849869999992129,
+    "direct_numeric_action_s": 0.14552204513878073,
+    "file_numeric_action_s": 0.017246448611280763,
+    "reference_read_s": 0.0032139652776347954,
+    "reference_validate_s": 0.0008136555557787991,
+    "reference_compare_s": 0.000610056944474814,
+    "reference_pin_bytes": 65,
+    "reference_manifest_bytes": 2504.5,
+    "reference_array_bytes": 497784
+  },
+  "build": {
+    "n_inputs": 24,
+    "all_s": 15.333071199998813,
+    "mean_s": 0.6388779666666172,
+    "median_s": 0.6209139500006131,
+    "range_s": [
+      0.3407341999991331,
+      1.4841439999981958
+    ],
+    "mean_worker_s": 0.2928267666661668,
+    "mean_kernel_s": 0.13225462916640632,
+    "array_bytes": 11946816,
+    "fit_build_s": 9.715324400011013,
+    "fit_probe_matrix_wall_s": 31.848757799998566
+  },
+  "plan_file_reused": 60,
+  "plan_direct_reused": 0,
+  "plan_file_immediate_reruns": 84,
+  "plan_direct_immediate_reruns": 144,
+  "planner_limit_fallbacks": 0,
+  "candidate_controls": {
+    "accept": 12,
+    "reject": 24
+  },
+  "reference_controls": 5,
+  "break_even_file_vs_force_direct": {
+    "finite_input_contexts": 33,
+    "no_finite": 15,
+    "finite_range": [
+      2,
+      159
+    ],
+    "finite_median": 4
+  },
+  "break_even_file_vs_native": {
+    "finite_input_contexts": 22,
+    "no_finite": 26,
+    "finite_range": [
+      3,
+      380
+    ],
+    "finite_median": 5.0
+  },
+  "planned_break_even_vs_native": {
+    "reference_used_contexts": 20,
+    "finite": 18,
+    "no_finite_among_users": 2,
+    "reference_unused_contexts": 28,
+    "finite_range": [
+      3,
+      277
+    ],
+    "finite_median": 4.0
+  },
+  "full_matrix_amortization": {
+    "cold": {
+      "jobs_per_pass": 24,
+      "unique_references": 24,
+      "build_once_s": 15.333071199998813,
+      "recurring_s": {
+        "force_direct": 6.59903136666738,
+        "force_file": 3.162620433329721,
+        "plan_direct": 3.422807766665452,
+        "plan_file": 1.675700066666953,
+        "native": 3.6563757000003534
+      },
+      "break_even_full_passes_vs_force_direct": 5,
+      "break_even_full_passes_vs_native": 32,
+      "planned_unique_references_used": 8,
+      "planned_build_s_only_if_used": 7.098474199992779,
+      "planned_passes_vs_native_if_all_provisioned": 8,
+      "planned_passes_vs_native_if_only_used_provisioned": 4,
+      "measured_three_repetitions": {
+        "native_service_s": 10.96912710000106,
+        "file_plan_service_s": 5.027100200000859,
+        "file_plan_with_all_builds_s": 20.360171399999672,
+        "file_plan_with_observed_used_builds_s": 12.125574399993639,
+        "forced_file_service_s": 9.487861299989163,
+        "forced_file_with_all_builds_s": 24.820932499987975
+      }
+    },
+    "warm_inputs": {
+      "jobs_per_pass": 24,
+      "unique_references": 24,
+      "build_once_s": 15.333071199998813,
+      "recurring_s": {
+        "force_direct": 6.20747919999485,
+        "force_file": 3.4111447666606787,
+        "plan_direct": 3.6053950999970157,
+        "plan_file": 1.6361749999984265,
+        "native": 3.2065137666698624
+      },
+      "break_even_full_passes_vs_force_direct": 6,
+      "break_even_full_passes_vs_native": null,
+      "planned_unique_references_used": 12,
+      "planned_build_s_only_if_used": 8.626151999993454,
+      "planned_passes_vs_native_if_all_provisioned": 10,
+      "planned_passes_vs_native_if_only_used_provisioned": 6,
+      "measured_three_repetitions": {
+        "native_service_s": 9.619541300009587,
+        "file_plan_service_s": 4.908524999995279,
+        "file_plan_with_all_builds_s": 20.241596199994092,
+        "file_plan_with_observed_used_builds_s": 13.534676999988733,
+        "forced_file_service_s": 10.233434299982036,
+        "forced_file_with_all_builds_s": 25.56650549998085
+      }
+    },
+    "one_job_in_each_context": {
+      "jobs_per_pass": 48,
+      "unique_references": 24,
+      "build_once_s": 15.333071199998813,
+      "recurring_s": {
+        "force_direct": 12.806510566662231,
+        "force_file": 6.5737651999904,
+        "plan_direct": 7.028202866662468,
+        "plan_file": 3.3118750666653796,
+        "native": 6.862889466670215
+      },
+      "break_even_full_passes_vs_force_direct": 3,
+      "break_even_full_passes_vs_native": 54,
+      "planned_unique_references_used": 12,
+      "planned_build_s_only_if_used": 8.626151999993454,
+      "planned_passes_vs_native_if_all_provisioned": 5,
+      "planned_passes_vs_native_if_only_used_provisioned": 3,
+      "measured_three_repetitions": {
+        "native_service_s": 20.588668400010647,
+        "file_plan_service_s": 9.935625199996139,
+        "file_plan_with_all_builds_s": 25.26869639999495,
+        "file_plan_with_observed_used_builds_s": 18.561777199989592,
+        "forced_file_service_s": 19.7212955999712,
+        "forced_file_with_all_builds_s": 35.05436679997001
+      }
+    }
+  }
+}

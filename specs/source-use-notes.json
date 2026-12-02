@@ -1,0 +1,77 @@
+{
+  "scope": "Local research acquisition and attribution register; not a raw-data redistribution authorization",
+  "sources": {
+    "H01": {
+      "version": "attributes v2.0; forcing/flow v1p2",
+      "official_entry": "https://zenodo.org/records/15529996",
+      "license_record": "CC-BY-4.0 on original-author deposit",
+      "local_citation_record": "data/raw/H01/readme.txt",
+      "attribution": [
+        "Addor et al.2017, DOI10.5194/hess-21-5293-2017",
+        "Newman et al.2015, DOI10.5194/hess-19-209-2015"
+      ],
+      "release_policy": "Retain author attribution; use versioned acquisition recipe",
+      "license_evidence": {
+        "path": "data/literature/source-availability/camels-zenodo-15529996.json",
+        "url": "https://zenodo.org/api/records/15529996",
+        "field": "metadata.license.id",
+        "value": "cc-by-4.0"
+      },
+      "time_series_doi": "10.5065/D6MW2F4D"
+    },
+    "H02": {
+      "version": "1.0.0",
+      "official_entry": "https://physionet.org/content/bidmc/1.0.0/",
+      "license_record": "Open Data Commons Attribution License 1.0",
+      "local_citation_record": "data/raw/H02/LICENSE",
+      "release_policy": "Retain attribution and modifications notice; patient grouping uses original subject IDs",
+      "license_evidence": {
+        "path": "data/literature/source-availability/bidmc-page.html",
+        "url": "https://physionet.org/content/bidmc/1.0.0/",
+        "section": "Access/License"
+      },
+      "dataset_doi": "10.13026/C2208R",
+      "actual_model_input": "Up to64 nonmissing digital values from first waveform channel plus native headers; no full recording or clinical prediction task",
+      "modification_notice": "data/raw/H02/LICENSE"
+    },
+    "H03": {
+      "version": "CMAPSS FD001 from official PCoE-linked distribution",
+      "official_entry": "https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/",
+      "local_citation_record": "data/raw/H03/FD001/readme.txt",
+      "attribution": [
+        "Saxena et al. PHM 2008"
+      ],
+      "license_record": "No blanket redistribution entitlement inferred from public access",
+      "release_policy": "Acquisition/processing recipe and results only until applicable redistribution terms are confirmed",
+      "source_evidence": {
+        "path": "data/literature/source-availability/nasa-pcoe.html",
+        "url": "https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/",
+        "basis": "Official PCoE entry links the exact retained source archive and requests original-producer acknowledgment"
+      },
+      "acquisition_url": "https://phm-datasets.s3.amazonaws.com/NASA/6.+Turbofan+Engine+Degradation+Simulation+Data+Set.zip"
+    },
+    "H04": {
+      "version": "2020-10-06",
+      "official_entry": "https://data.open-power-system-data.org/time_series/2020-10-06",
+      "local_citation_record": "data/raw/H04/README.md; data/raw/H04/datapackage.json",
+      "attribution": [
+        "Open Power System Data. 2020. Time series. DOI 10.25832/time_series/2020-10-06; upstream sources in metadata"
+      ],
+      "license_record": "Preserve package and upstream attribution; no blanket redistribution license assumed",
+      "release_policy": "Acquisition/processing recipe and results only until source-specific redistribution terms confirmed",
+      "source_evidence": {
+        "path": "data/raw/H04/datapackage.json",
+        "url": "https://data.open-power-system-data.org/time_series/2020-10-06/datapackage.json",
+        "limitation": "Retained package metadata has no blanket license grant; preserve original upstream source list"
+      },
+      "context_source": {
+        "url": "https://open-power-system-data.org/legal/",
+        "path": "data/literature/source-availability/opsd-legal.html",
+        "scope": "General context, not a substitute for source-specific terms"
+      }
+    }
+  },
+  "raw_data_published": false,
+  "licenses_not_replaced_by_hashes": true,
+  "primary_source_verification_date": "2026-10-20"
+}

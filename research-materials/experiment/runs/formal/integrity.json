@@ -1,0 +1,28 @@
+{
+  "formal_batches": 90,
+  "distinct_sources": 12,
+  "verified_source_hashes_and_interventions": 12,
+  "registered_sessions": 3,
+  "used_sessions": 3,
+  "fresh_consumers": 1080,
+  "verified_cached_producer_identities": 900,
+  "deliveries_by_route": {
+    "native": 660,
+    "assertion": 60,
+    "reuse": 180,
+    "consume": 180
+  },
+  "archived_deliveries_matching_route_bytes": {
+    "native": 660,
+    "assertion": 60,
+    "reuse": 180,
+    "consume": 180
+  },
+  "route_or_cached_content_issues": [],
+  "native_byte_identity": "descriptive comparison. Native deliveries are scored against the scientific contract.",
+  "maximum_utc_vs_monotonic_difference_s": 6.136729109000171,
+  "utc_order_reversals": 1,
+  "completed_engine_calls_in_declared_serial_order": true,
+  "peak_outstanding_consumers_in_engine_logs": 1,
+  "elapsed_source": "time.perf_counter"
+}

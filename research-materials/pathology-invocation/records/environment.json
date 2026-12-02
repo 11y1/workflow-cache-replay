@@ -1,0 +1,1 @@
+{"imported_model":"experiment/code/src/sciready_cf/active","packages":{"numpy":"1.26.4","rdflib":"7.6.0","rocrate":"0.16.0","runcrate":"0.6.2"},"pid":31400,"pilot":false,"platform":"Windows-11-10.0.26300-SP0","processor":"AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD","python":"3.12.13 (main, Mar 10 2026, 18:15:39) [MSC v.1944 64 bit (AMD64)]","repeats":8,"seed":273194}

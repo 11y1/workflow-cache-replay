@@ -1,0 +1,170 @@
+{
+  "accession": "DRR018436",
+  "removed": [
+    "final record of 1P",
+    "final record of 2P"
+  ],
+  "old_certificate_still_valid": false,
+  "original": {
+    "decision": "accept",
+    "retained_decision": "accept",
+    "retained_replay_valid": true,
+    "retained_replay_s": 0.5417651999996451,
+    "audit_including_replay_s": 0.8073512000009941,
+    "planning_s": 0.0022583000027225353,
+    "actions": [
+      "metadata",
+      "binding",
+      "orphans",
+      "inputs",
+      "qc",
+      "paired",
+      "lineage"
+    ],
+    "audit_and_replay_bytes": 34347950,
+    "replay_bytes": 17173975,
+    "consumer": {
+      "outputs": {
+        "1P": {
+          "records": 18803,
+          "bases": 2657841
+        },
+        "1U": {
+          "records": 1011,
+          "bases": 118188
+        },
+        "2P": {
+          "records": 18803,
+          "bases": 2555099
+        },
+        "2U": {
+          "records": 114,
+          "bases": 13872
+        }
+      },
+      "qc_totals": [
+        20000,
+        20000
+      ]
+    },
+    "consumer_s": 0.04471679999915068,
+    "consumer_extra_bytes": 0,
+    "full_evidence": {
+      "acquisition": {
+        "request_key": "0700f8be611d437860bb09cc9b1e1c6996081d245b9fcfa0cfbf3c9a3c8da2df",
+        "roles_match": {
+          "1P": true,
+          "1U": true,
+          "2P": true,
+          "2U": true
+        },
+        "accept": true,
+        "reference_check_s": 0.000780099999246886
+      },
+      "replay": {
+        "request_key": "0700f8be611d437860bb09cc9b1e1c6996081d245b9fcfa0cfbf3c9a3c8da2df",
+        "roles_match": {
+          "1P": true,
+          "1U": true,
+          "2P": true,
+          "2U": true
+        },
+        "accept": true,
+        "reference_check_s": 0.00083470000026864
+      }
+    }
+  },
+  "fresh_retained": {
+    "decision": "accept",
+    "retained_decision": "accept",
+    "retained_replay_valid": true,
+    "retained_replay_s": 2.395240100002411,
+    "audit_including_replay_s": 2.94642489999751,
+    "planning_s": 0.0018815999937942252,
+    "actions": [
+      "metadata",
+      "binding",
+      "orphans",
+      "inputs",
+      "qc",
+      "paired",
+      "lineage"
+    ],
+    "audit_and_replay_bytes": 34346626,
+    "replay_bytes": 17173313,
+    "consumer": {
+      "outputs": {
+        "1P": {
+          "records": 18802,
+          "bases": 2657690
+        },
+        "1U": {
+          "records": 1011,
+          "bases": 118188
+        },
+        "2P": {
+          "records": 18802,
+          "bases": 2554948
+        },
+        "2U": {
+          "records": 114,
+          "bases": 13872
+        }
+      },
+      "qc_totals": [
+        20000,
+        20000
+      ]
+    },
+    "consumer_s": 0.06575410000004922,
+    "consumer_extra_bytes": 0,
+    "full_evidence": {}
+  },
+  "fresh_complete": {
+    "decision": "reject",
+    "retained_decision": "accept",
+    "retained_replay_valid": true,
+    "retained_replay_s": 0.6071339000009175,
+    "audit_including_replay_s": 1.0713222000013047,
+    "planning_s": 0.008799900006124517,
+    "actions": [
+      "metadata",
+      "binding",
+      "orphans",
+      "inputs",
+      "qc",
+      "paired",
+      "lineage"
+    ],
+    "audit_and_replay_bytes": 34346626,
+    "replay_bytes": 17173313,
+    "consumer": null,
+    "consumer_s": null,
+    "consumer_extra_bytes": null,
+    "full_evidence": {
+      "acquisition": {
+        "request_key": "0700f8be611d437860bb09cc9b1e1c6996081d245b9fcfa0cfbf3c9a3c8da2df",
+        "roles_match": {
+          "1P": false,
+          "1U": true,
+          "2P": false,
+          "2U": true
+        },
+        "accept": false,
+        "reference_check_s": 0.0008415999982389621
+      },
+      "replay": {
+        "request_key": "0700f8be611d437860bb09cc9b1e1c6996081d245b9fcfa0cfbf3c9a3c8da2df",
+        "roles_match": {
+          "1P": false,
+          "1U": true,
+          "2P": false,
+          "2U": true
+        },
+        "accept": false,
+        "reference_check_s": 0.0005875999995623715
+      }
+    }
+  },
+  "different_request_lookup_absent": true
+}

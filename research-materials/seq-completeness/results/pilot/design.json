@@ -1,0 +1,54 @@
+{
+  "pilot": true,
+  "start_utc": "2026-11-26T06:10:50.224060+00:00",
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:09:58) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "logical_cpus": 32,
+  "java": "java version \"17.0.7\" 2023-04-18 LTS\nJava(TM) SE Runtime Environment (build 17.0.7+8-LTS-224)\nJava HotSpot(TM) 64-Bit Server VM (build 17.0.7+8-LTS-224, mixed mode, sharing)",
+  "tool_archives_sha256": {
+    "fastqc_v0.11.9.zip": "15510a176ef798e40325b717cac556509fb218268cfdb9a35ea6776498321369",
+    "Trimmomatic-0.38.zip": "dbef403d339b7767531159c01faa2d89d1bcf2ddd07e57b51df50e8787f16159"
+  },
+  "extracted_tool_files_verified": {
+    "fastqc_v0.11.9.zip": 254,
+    "Trimmomatic-0.38.zip": 8
+  },
+  "implementation_sha256": {
+    "__init__.py": "1be6adce6c928dc88fbb798781aa16a4a25dceddff8daad1702d9e03a1ea4db0",
+    "costs.py": "41110d6d2c916883bc063cc6920a3d374de784276792478273d64c7712621045",
+    "external_replay.py": "3181e09b015e0af04f7a75d4a7041bc2d70f10dfb02b9b945afb7b02f5064bd8",
+    "external_workflows.py": "8125b76816059d9057e006cc49473a8aa8f965b3c241567a9f0a7bfcde6e5ecd",
+    "io.py": "2a679517746a77252b0a7f882c1ad034c770fa39d44f72ae415c9bd330ea8740",
+    "lowpass.py": "e7734bf747318a0fba72dbfc05e0a1059e1b356e233b9f601da24474dc166597",
+    "model.py": "a9f4f47ee4eb6e11848cc3fbc57c40d79445140079b3ef774ddb2910b84ba979",
+    "planner.py": "25a44ca5e1f29da25c5006b6cf7a8f21fa3ce0d99c5a679e1e25eb88894f66cb"
+  },
+  "source_manifest_sha256": "1176658a7e2250e8e00295dcb3527ce708a115e4533a8b5ac04ad53d4eb8306a",
+  "benchmark_sha256": "aa62cb5cf36ea76f85258ba660bc3a8b479dfe486db3ac3af4ac6633b4451007",
+  "order_seed": 261126,
+  "clock": "namespace(implementation='QueryPerformanceCounter()', monotonic=True, adjustable=False, resolution=1e-07)",
+  "accessions": [
+    "DRR018436"
+  ],
+  "schedule": [
+    {
+      "accession": "DRR018436",
+      "repeat": 1,
+      "position": 1,
+      "mode": "retained"
+    },
+    {
+      "accession": "DRR018436",
+      "repeat": 1,
+      "position": 2,
+      "mode": "complete"
+    },
+    {
+      "accession": "DRR018436",
+      "repeat": 1,
+      "position": 3,
+      "mode": "native"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "year": 2016,
+    "month": 1,
+    "url": "https://data.open-power-system-data.org/time_series/2020-10-06/original_data/ENTSO-E%20Transparency%20FTP/Actual%20Total%20Load/2016-01-01_2016-01-31/2016_1_ActualTotalLoad.csv",
+    "name": "2016_1_ActualTotalLoad.csv",
+    "sha256": "057df2a9ec677ce1a281206d92d0ea075283f56256566cf0cedcf9fd114cda93"
+  },
+  {
+    "year": 2016,
+    "month": 4,
+    "url": "https://data.open-power-system-data.org/time_series/2020-10-06/original_data/ENTSO-E%20Transparency%20FTP/Actual%20Total%20Load/2016-04-01_2016-04-30/2016_4_ActualTotalLoad.csv",
+    "name": "2016_4_ActualTotalLoad.csv",
+    "sha256": "74037151caa04434116e6f49f37853c6366263ce11fd55516721fef993110854"
+  },
+  {
+    "year": 2016,
+    "month": 7,
+    "url": "https://data.open-power-system-data.org/time_series/2020-10-06/original_data/ENTSO-E%20Transparency%20FTP/Actual%20Total%20Load/2016-07-01_2016-07-31/2016_7_ActualTotalLoad.csv",
+    "name": "2016_7_ActualTotalLoad.csv",
+    "sha256": "3910a4dbcb01a77622fd4e11a9fef3391fd2da41d2c195789afd3ff56e819a8f"
+  },
+  {
+    "year": 2016,
+    "month": 10,
+    "url": "https://data.open-power-system-data.org/time_series/2020-10-06/original_data/ENTSO-E%20Transparency%20FTP/Actual%20Total%20Load/2016-10-01_2016-10-31/2016_10_ActualTotalLoad.csv",
+    "name": "2016_10_ActualTotalLoad.csv",
+    "sha256": "a7134c3318263c3cea80d1da0516e3329a7abb258fa025ff0e624dd9a6992808"
+  },
+  {
+    "year": 2017,
+    "month": 1,
+    "url": "https://data.open-power-system-data.org/time_series/2020-10-06/original_data/ENTSO-E%20Transparency%20FTP/Actual%20Total%20Load/2017-01-01_2017-01-31/2017_1_ActualTotalLoad.csv",
+    "name": "2017_1_ActualTotalLoad.csv",
+    "sha256": "5b968bd235e87e332d493f86a4664e52d217b48e5f695e3556075767b47a46dd"
+  },
+  {
+    "year": 2017,
+    "month": 4,
+    "url": "https://data.open-power-system-data.org/time_series/2020-10-06/original_data/ENTSO-E%20Transparency%20FTP/Actual%20Total%20Load/2017-04-01_2017-04-30/2017_4_ActualTotalLoad.csv",
+    "name": "2017_4_ActualTotalLoad.csv",
+    "sha256": "9210d2eff3f1acf572046a5d3b04546bac49faac6f9b44822c6f834d5eb0ef81"
+  },
+  {
+    "year": 2017,
+    "month": 7,
+    "url": "https://data.open-power-system-data.org/time_series/2020-10-06/original_data/ENTSO-E%20Transparency%20FTP/Actual%20Total%20Load/2017-07-01_2017-07-31/2017_7_ActualTotalLoad.csv",
+    "name": "2017_7_ActualTotalLoad.csv",
+    "sha256": "50e9e3a8fedc383b7bbaab7e83dd322a8c4a645cedd83a794ac8ef87c1188989"
+  },
+  {
+    "year": 2017,
+    "month": 10,
+    "url": "https://data.open-power-system-data.org/time_series/2020-10-06/original_data/ENTSO-E%20Transparency%20FTP/Actual%20Total%20Load/2017-10-01_2017-10-31/2017_10_ActualTotalLoad.csv",
+    "name": "2017_10_ActualTotalLoad.csv",
+    "sha256": "0fc8a92bf3c4baa146ab99bc4b0fd4d8799c2ae1eeeb4503029d3f708a1962c9"
+  },
+  {
+    "year": 2018,
+    "month": 1,
+    "url": "https://data.open-power-system-data.org/time_series/2020-10-06/original_data/ENTSO-E%20Transparency%20FTP/Actual%20Total%20Load/2018-01-01_2018-01-31/2018_1_ActualTotalLoad.csv",
+    "name": "2018_1_ActualTotalLoad.csv",
+    "sha256": "37573cd2b3ffe91347d09ee4e1599a31b1c61788d3ab347bbb22903fee811223"
+  },
+  {
+    "year": 2018,
+    "month": 4,
+    "url": "https://data.open-power-system-data.org/time_series/2020-10-06/original_data/ENTSO-E%20Transparency%20FTP/Actual%20Total%20Load/2018-04-01_2018-04-30/2018_4_ActualTotalLoad.csv",
+    "name": "2018_4_ActualTotalLoad.csv",
+    "sha256": "5acce29b75fba0e94628368c173a91a92927a95503d20bf1dc939c56707289c0"
+  },
+  {
+    "year": 2018,
+    "month": 7,
+    "url": "https://data.open-power-system-data.org/time_series/2020-10-06/original_data/ENTSO-E%20Transparency%20FTP/Actual%20Total%20Load/2018-07-01_2018-07-31/2018_7_ActualTotalLoad.csv",
+    "name": "2018_7_ActualTotalLoad.csv",
+    "sha256": "5205779daebbcd6b6f716fbf4ea24eb0b44e82e47fd6ac7d22c7cf4338a39caa"
+  },
+  {
+    "year": 2018,
+    "month": 10,
+    "url": "https://data.open-power-system-data.org/time_series/2020-10-06/original_data/ENTSO-E%20Transparency%20FTP/Actual%20Total%20Load/2018-10-01_2018-10-31/2018_10_ActualTotalLoad.csv",
+    "name": "2018_10_ActualTotalLoad.csv",
+    "sha256": "f4632dc58d841374c1ce191f749519ed9a472a511b5e96d3fb4b3a9646cd5100"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "variant": "binding",
+    "session_uuid": "9322e461-1fc8-4bd9-b980-59c11d235db2",
+    "run_name": "acc_formal_register_binding_1795615400113145518",
+    "command": [
+      "/opt/fgcs/nextflow",
+      "-log",
+      "/mnt/d/SCI2/\u6295\u7a3f/IEEE-Access/experiment/runs/formal/registration_cache/binding_9322e461-1fc8-4bd9-b980-59c11d235db2.nextflow.log",
+      "log",
+      "acc_formal_register_binding_1795615400113145518",
+      "-f",
+      "hash,name,status,exit,workdir"
+    ],
+    "fields": [
+      "hash",
+      "name",
+      "status",
+      "exit",
+      "workdir"
+    ],
+    "raw_output": "binding_9322e461-1fc8-4bd9-b980-59c11d235db2.tsv",
+    "producer_identities_matching_trace": 12,
+    "exit_code": 0
+  },
+  {
+    "variant": "numerical",
+    "session_uuid": "272e110a-4b4e-4225-85df-9ff941d5274e",
+    "run_name": "acc_formal_register_numerical_1795615428197647890",
+    "command": [
+      "/opt/fgcs/nextflow",
+      "-log",
+      "/mnt/d/SCI2/\u6295\u7a3f/IEEE-Access/experiment/runs/formal/registration_cache/numerical_272e110a-4b4e-4225-85df-9ff941d5274e.nextflow.log",
+      "log",
+      "acc_formal_register_numerical_1795615428197647890",
+      "-f",
+      "hash,name,status,exit,workdir"
+    ],
+    "fields": [
+      "hash",
+      "name",
+      "status",
+      "exit",
+      "workdir"
+    ],
+    "raw_output": "numerical_272e110a-4b4e-4225-85df-9ff941d5274e.tsv",
+    "producer_identities_matching_trace": 12,
+    "exit_code": 0
+  },
+  {
+    "variant": "valid",
+    "session_uuid": "abbd2d0b-2fe9-4973-87a6-db948097335b",
+    "run_name": "acc_formal_register_valid_1795615381226711072",
+    "command": [
+      "/opt/fgcs/nextflow",
+      "-log",
+      "/mnt/d/SCI2/\u6295\u7a3f/IEEE-Access/experiment/runs/formal/registration_cache/valid_abbd2d0b-2fe9-4973-87a6-db948097335b.nextflow.log",
+      "log",
+      "acc_formal_register_valid_1795615381226711072",
+      "-f",
+      "hash,name,status,exit,workdir"
+    ],
+    "fields": [
+      "hash",
+      "name",
+      "status",
+      "exit",
+      "workdir"
+    ],
+    "raw_output": "valid_abbd2d0b-2fe9-4973-87a6-db948097335b.tsv",
+    "producer_identities_matching_trace": 12,
+    "exit_code": 0
+  }
+]

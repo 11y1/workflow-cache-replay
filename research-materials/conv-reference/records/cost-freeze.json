@@ -1,0 +1,2928 @@
+{
+  "seed": 20261126,
+  "prior_valid": 0.5,
+  "fit_ids": [
+    "fit/lowpass/n2048-w256-f1-s1000/fft_single",
+    "fit/lowpass/n2048-w256-f1-s1001/fft_single",
+    "fit/lowpass/n2048-w256-f32-s1010/fft_single",
+    "fit/lowpass/n2048-w256-f32-s1011/fft_single",
+    "fit/lowpass/n32768-w4096-f1-s1020/fft_single",
+    "fit/lowpass/n32768-w4096-f1-s1021/fft_single",
+    "fit/lowpass/n32768-w4096-f32-s1030/fft_single",
+    "fit/lowpass/n32768-w4096-f32-s1031/fft_single",
+    "fit/lowpass/n131072-w16384-f1-s1040/fft_single",
+    "fit/lowpass/n131072-w16384-f1-s1041/fft_single",
+    "fit/lowpass/n131072-w16384-f32-s1050/fft_single",
+    "fit/lowpass/n131072-w16384-f32-s1051/fft_single"
+  ],
+  "fit_blocks": 72,
+  "default_future_plan_s": 0.0,
+  "policies": {
+    "lowpass/n2048-w256-f32/warm_inputs": {
+      "direct": {
+        "costs": {
+          "metadata": 0.0007059500039758859,
+          "outputs": 0.0006945000004634494,
+          "shape": 0.0008631999990029726,
+          "sources": 0.02015824999944016,
+          "numeric": 0.020824250001169275,
+          "configuration": 0.0006187500002852175,
+          "inputs": 0.03932139999960782
+        },
+        "resources": {
+          "metadata": [
+            "bundle:invocation.json"
+          ],
+          "outputs": [
+            "bundle:filtered.npy"
+          ],
+          "shape": [
+            "bundle:filtered.npy"
+          ],
+          "sources": [
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ],
+          "numeric": [
+            "bundle:filtered.npy",
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ],
+          "configuration": [
+            "bundle:invocation.json"
+          ],
+          "inputs": [
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ]
+        },
+        "resource_costs": {
+          "bundle:invocation.json": 0.00014394999925571028,
+          "bundle:filtered.npy": 0.00015080000048328657,
+          "source:signal-000.npy": 0.0,
+          "source:signal-001.npy": 0.0,
+          "source:signal-002.npy": 0.0,
+          "source:signal-003.npy": 0.0,
+          "source:signal-004.npy": 0.0,
+          "source:signal-005.npy": 0.0,
+          "source:signal-006.npy": 0.0,
+          "source:signal-007.npy": 0.0,
+          "source:signal-008.npy": 0.0,
+          "source:signal-009.npy": 0.0,
+          "source:signal-010.npy": 0.0,
+          "source:signal-011.npy": 0.0,
+          "source:signal-012.npy": 0.0,
+          "source:signal-013.npy": 0.0,
+          "source:signal-014.npy": 0.0,
+          "source:signal-015.npy": 0.0,
+          "source:signal-016.npy": 0.0,
+          "source:signal-017.npy": 0.0,
+          "source:signal-018.npy": 0.0,
+          "source:signal-019.npy": 0.0,
+          "source:signal-020.npy": 0.0,
+          "source:signal-021.npy": 0.0,
+          "source:signal-022.npy": 0.0,
+          "source:signal-023.npy": 0.0,
+          "source:signal-024.npy": 0.0,
+          "source:signal-025.npy": 0.0,
+          "source:signal-026.npy": 0.0,
+          "source:signal-027.npy": 0.0,
+          "source:signal-028.npy": 0.0,
+          "source:signal-029.npy": 0.0,
+          "source:signal-030.npy": 0.0,
+          "source:signal-031.npy": 0.0,
+          "source:window.npy": 0.0
+        },
+        "certificate_cost": {
+          "base": 0.000820099998236401,
+          "actions": {
+            "metadata": 0.0007746000010229181,
+            "outputs": 0.0008383000003959751,
+            "shape": 0.0007053999997879146,
+            "sources": 0.022208900001714937,
+            "numeric": 0.020239300001776428,
+            "configuration": 0.000661000000036438,
+            "inputs": 0.039872949999335106
+          }
+        },
+        "rerun_s": 0.009129800000664545,
+        "reuse_s": 0.0006816999994043726
+      },
+      "file": {
+        "costs": {
+          "metadata": 0.0007059500039758859,
+          "outputs": 0.0006945000004634494,
+          "shape": 0.0008631999990029726,
+          "sources": 0.02015824999944016,
+          "numeric": 0.020824250001169275,
+          "configuration": 0.0006187500002852175,
+          "inputs": 0.03932139999960782
+        },
+        "resources": {
+          "metadata": [
+            "bundle:invocation.json"
+          ],
+          "outputs": [
+            "bundle:filtered.npy"
+          ],
+          "shape": [
+            "bundle:filtered.npy"
+          ],
+          "sources": [
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ],
+          "numeric": [
+            "bundle:filtered.npy",
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ],
+          "configuration": [
+            "bundle:invocation.json"
+          ],
+          "inputs": [
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ]
+        },
+        "resource_costs": {
+          "bundle:invocation.json": 0.00014394999925571028,
+          "bundle:filtered.npy": 0.00015080000048328657,
+          "source:signal-000.npy": 0.0,
+          "source:signal-001.npy": 0.0,
+          "source:signal-002.npy": 0.0,
+          "source:signal-003.npy": 0.0,
+          "source:signal-004.npy": 0.0,
+          "source:signal-005.npy": 0.0,
+          "source:signal-006.npy": 0.0,
+          "source:signal-007.npy": 0.0,
+          "source:signal-008.npy": 0.0,
+          "source:signal-009.npy": 0.0,
+          "source:signal-010.npy": 0.0,
+          "source:signal-011.npy": 0.0,
+          "source:signal-012.npy": 0.0,
+          "source:signal-013.npy": 0.0,
+          "source:signal-014.npy": 0.0,
+          "source:signal-015.npy": 0.0,
+          "source:signal-016.npy": 0.0,
+          "source:signal-017.npy": 0.0,
+          "source:signal-018.npy": 0.0,
+          "source:signal-019.npy": 0.0,
+          "source:signal-020.npy": 0.0,
+          "source:signal-021.npy": 0.0,
+          "source:signal-022.npy": 0.0,
+          "source:signal-023.npy": 0.0,
+          "source:signal-024.npy": 0.0,
+          "source:signal-025.npy": 0.0,
+          "source:signal-026.npy": 0.0,
+          "source:signal-027.npy": 0.0,
+          "source:signal-028.npy": 0.0,
+          "source:signal-029.npy": 0.0,
+          "source:signal-030.npy": 0.0,
+          "source:signal-031.npy": 0.0,
+          "source:window.npy": 0.0
+        },
+        "certificate_cost": {
+          "base": 0.000720599999112892,
+          "actions": {
+            "metadata": 0.0007560499998362502,
+            "outputs": 0.0007852500002627494,
+            "shape": 0.000716800001100637,
+            "sources": 0.022765699999581557,
+            "numeric": 0.022786849998738035,
+            "configuration": 0.0006166000002849614,
+            "inputs": 0.03771864999907848
+          }
+        },
+        "rerun_s": 0.009129800000664545,
+        "reuse_s": 0.0006816999994043726
+      }
+    },
+    "lowpass/n131072-w16384-f32/warm_inputs": {
+      "direct": {
+        "costs": {
+          "metadata": 0.0007456500006810529,
+          "outputs": 0.0022396999993361533,
+          "shape": 0.0026468500000191852,
+          "sources": 0.02534919999925478,
+          "numeric": 0.031947249997756444,
+          "configuration": 0.0008361499985767296,
+          "inputs": 0.0489850000012666
+        },
+        "resources": {
+          "metadata": [
+            "bundle:invocation.json"
+          ],
+          "outputs": [
+            "bundle:filtered.npy"
+          ],
+          "shape": [
+            "bundle:filtered.npy"
+          ],
+          "sources": [
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ],
+          "numeric": [
+            "bundle:filtered.npy",
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ],
+          "configuration": [
+            "bundle:invocation.json"
+          ],
+          "inputs": [
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ]
+        },
+        "resource_costs": {
+          "bundle:invocation.json": 0.0001509000012447359,
+          "bundle:filtered.npy": 0.0007825500015314901,
+          "source:signal-000.npy": 0.0,
+          "source:signal-001.npy": 0.0,
+          "source:signal-002.npy": 0.0,
+          "source:signal-003.npy": 0.0,
+          "source:signal-004.npy": 0.0,
+          "source:signal-005.npy": 0.0,
+          "source:signal-006.npy": 0.0,
+          "source:signal-007.npy": 0.0,
+          "source:signal-008.npy": 0.0,
+          "source:signal-009.npy": 0.0,
+          "source:signal-010.npy": 0.0,
+          "source:signal-011.npy": 0.0,
+          "source:signal-012.npy": 0.0,
+          "source:signal-013.npy": 0.0,
+          "source:signal-014.npy": 0.0,
+          "source:signal-015.npy": 0.0,
+          "source:signal-016.npy": 0.0,
+          "source:signal-017.npy": 0.0,
+          "source:signal-018.npy": 0.0,
+          "source:signal-019.npy": 0.0,
+          "source:signal-020.npy": 0.0,
+          "source:signal-021.npy": 0.0,
+          "source:signal-022.npy": 0.0,
+          "source:signal-023.npy": 0.0,
+          "source:signal-024.npy": 0.0,
+          "source:signal-025.npy": 0.0,
+          "source:signal-026.npy": 0.0,
+          "source:signal-027.npy": 0.0,
+          "source:signal-028.npy": 0.0,
+          "source:signal-029.npy": 0.0,
+          "source:signal-030.npy": 0.0,
+          "source:signal-031.npy": 0.0,
+          "source:window.npy": 0.0
+        },
+        "certificate_cost": {
+          "base": 0.0008586500025558053,
+          "actions": {
+            "metadata": 0.0008748499985813396,
+            "outputs": 0.0026460499975655694,
+            "shape": 0.0021063000003778143,
+            "sources": 0.028797799999665585,
+            "numeric": 0.35613725000075647,
+            "configuration": 0.000848749999931897,
+            "inputs": 0.04703209999934188
+          }
+        },
+        "rerun_s": 0.3389996500027337,
+        "reuse_s": 0.0009613000001991168
+      },
+      "file": {
+        "costs": {
+          "metadata": 0.0007456500006810529,
+          "outputs": 0.0022396999993361533,
+          "shape": 0.0026468500000191852,
+          "sources": 0.02534919999925478,
+          "numeric": 0.031947249997756444,
+          "configuration": 0.0008361499985767296,
+          "inputs": 0.0489850000012666
+        },
+        "resources": {
+          "metadata": [
+            "bundle:invocation.json"
+          ],
+          "outputs": [
+            "bundle:filtered.npy"
+          ],
+          "shape": [
+            "bundle:filtered.npy"
+          ],
+          "sources": [
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ],
+          "numeric": [
+            "bundle:filtered.npy",
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ],
+          "configuration": [
+            "bundle:invocation.json"
+          ],
+          "inputs": [
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ]
+        },
+        "resource_costs": {
+          "bundle:invocation.json": 0.0001509000012447359,
+          "bundle:filtered.npy": 0.0007825500015314901,
+          "source:signal-000.npy": 0.0,
+          "source:signal-001.npy": 0.0,
+          "source:signal-002.npy": 0.0,
+          "source:signal-003.npy": 0.0,
+          "source:signal-004.npy": 0.0,
+          "source:signal-005.npy": 0.0,
+          "source:signal-006.npy": 0.0,
+          "source:signal-007.npy": 0.0,
+          "source:signal-008.npy": 0.0,
+          "source:signal-009.npy": 0.0,
+          "source:signal-010.npy": 0.0,
+          "source:signal-011.npy": 0.0,
+          "source:signal-012.npy": 0.0,
+          "source:signal-013.npy": 0.0,
+          "source:signal-014.npy": 0.0,
+          "source:signal-015.npy": 0.0,
+          "source:signal-016.npy": 0.0,
+          "source:signal-017.npy": 0.0,
+          "source:signal-018.npy": 0.0,
+          "source:signal-019.npy": 0.0,
+          "source:signal-020.npy": 0.0,
+          "source:signal-021.npy": 0.0,
+          "source:signal-022.npy": 0.0,
+          "source:signal-023.npy": 0.0,
+          "source:signal-024.npy": 0.0,
+          "source:signal-025.npy": 0.0,
+          "source:signal-026.npy": 0.0,
+          "source:signal-027.npy": 0.0,
+          "source:signal-028.npy": 0.0,
+          "source:signal-029.npy": 0.0,
+          "source:signal-030.npy": 0.0,
+          "source:signal-031.npy": 0.0,
+          "source:window.npy": 0.0
+        },
+        "certificate_cost": {
+          "base": 0.0008645000052638352,
+          "actions": {
+            "metadata": 0.0009277499993913807,
+            "outputs": 0.0030675999987579416,
+            "shape": 0.002232299999377574,
+            "sources": 0.02556159999949159,
+            "numeric": 0.023917249998703483,
+            "configuration": 0.0007081000003381632,
+            "inputs": 0.04328220000206784
+          }
+        },
+        "rerun_s": 0.3389996500027337,
+        "reuse_s": 0.0009613000001991168
+      }
+    },
+    "lowpass/n32768-w4096-f1/cold": {
+      "direct": {
+        "costs": {
+          "outputs": 0.0010492999990674434,
+          "shape": 0.0013312999981280882,
+          "metadata": 0.0008502999990014359,
+          "sources": 0.0014479500005109003,
+          "inputs": 0.003013850000570528,
+          "configuration": 0.0008219999999710126,
+          "numeric": 0.004029099998660968
+        },
+        "resources": {
+          "outputs": [
+            "bundle:filtered.npy"
+          ],
+          "shape": [
+            "bundle:filtered.npy"
+          ],
+          "metadata": [
+            "bundle:invocation.json"
+          ],
+          "sources": [
+            "source:signal-000.npy",
+            "source:window.npy"
+          ],
+          "inputs": [
+            "source:signal-000.npy",
+            "source:window.npy"
+          ],
+          "configuration": [
+            "bundle:invocation.json"
+          ],
+          "numeric": [
+            "bundle:filtered.npy",
+            "source:signal-000.npy",
+            "source:window.npy"
+          ]
+        },
+        "resource_costs": {
+          "bundle:filtered.npy": 0.0002485999993950827,
+          "bundle:invocation.json": 0.00016074999984994065,
+          "source:signal-000.npy": 0.0001885999990918208,
+          "source:window.npy": 0.00017335000120510813
+        },
+        "certificate_cost": {
+          "base": 0.0010092499942402355,
+          "actions": {
+            "outputs": 0.0013054499995632796,
+            "shape": 0.0012607999979081796,
+            "metadata": 0.0009213500015903264,
+            "sources": 0.0017825499999162275,
+            "inputs": 0.002748799999608309,
+            "configuration": 0.0006910499996592989,
+            "numeric": 0.023674949999985984
+          }
+        },
+        "rerun_s": 0.03129975000047125,
+        "reuse_s": 0.0008018000007723458
+      },
+      "file": {
+        "costs": {
+          "outputs": 0.0010492999990674434,
+          "shape": 0.0013312999981280882,
+          "metadata": 0.0008502999990014359,
+          "sources": 0.0014479500005109003,
+          "inputs": 0.003013850000570528,
+          "configuration": 0.0008219999999710126,
+          "numeric": 0.004029099998660968
+        },
+        "resources": {
+          "outputs": [
+            "bundle:filtered.npy"
+          ],
+          "shape": [
+            "bundle:filtered.npy"
+          ],
+          "metadata": [
+            "bundle:invocation.json"
+          ],
+          "sources": [
+            "source:signal-000.npy",
+            "source:window.npy"
+          ],
+          "inputs": [
+            "source:signal-000.npy",
+            "source:window.npy"
+          ],
+          "configuration": [
+            "bundle:invocation.json"
+          ],
+          "numeric": [
+            "bundle:filtered.npy",
+            "source:signal-000.npy",
+            "source:window.npy"
+          ]
+        },
+        "resource_costs": {
+          "bundle:filtered.npy": 0.0002485999993950827,
+          "bundle:invocation.json": 0.00016074999984994065,
+          "source:signal-000.npy": 0.0001885999990918208,
+          "source:window.npy": 0.00017335000120510813
+        },
+        "certificate_cost": {
+          "base": 0.0007624500067322515,
+          "actions": {
+            "outputs": 0.0012528000006568618,
+            "shape": 0.0013775999996141763,
+            "metadata": 0.0008986500015453203,
+            "sources": 0.0017418999977962812,
+            "inputs": 0.00308009999935166,
+            "configuration": 0.0007714000003034016,
+            "numeric": 0.005950400001893286
+          }
+        },
+        "rerun_s": 0.03129975000047125,
+        "reuse_s": 0.0008018000007723458
+      }
+    },
+    "lowpass/n131072-w16384-f1/warm_inputs": {
+      "direct": {
+        "costs": {
+          "metadata": 0.0007738999993307516,
+          "outputs": 0.0018762500003504101,
+          "shape": 0.0022188000002643093,
+          "sources": 0.0022289000007731374,
+          "numeric": 0.010294650001014816,
+          "configuration": 0.0008272999984910712,
+          "inputs": 0.0030720499980816385
+        },
+        "resources": {
+          "metadata": [
+            "bundle:invocation.json"
+          ],
+          "outputs": [
+            "bundle:filtered.npy"
+          ],
+          "shape": [
+            "bundle:filtered.npy"
+          ],
+          "sources": [
+            "source:signal-000.npy",
+            "source:window.npy"
+          ],
+          "numeric": [
+            "bundle:filtered.npy",
+            "source:signal-000.npy",
+            "source:window.npy"
+          ],
+          "configuration": [
+            "bundle:invocation.json"
+          ],
+          "inputs": [
+            "source:signal-000.npy",
+            "source:window.npy"
+          ]
+        },
+        "resource_costs": {
+          "bundle:invocation.json": 0.00015560000065306667,
+          "bundle:filtered.npy": 0.0007027999999991152,
+          "source:signal-000.npy": 0.0,
+          "source:window.npy": 0.0
+        },
+        "certificate_cost": {
+          "base": 0.0009555999968142714,
+          "actions": {
+            "metadata": 0.000960299999860581,
+            "outputs": 0.003305250000266824,
+            "shape": 0.0023416500007442664,
+            "sources": 0.002738750001299195,
+            "numeric": 0.3357883499993477,
+            "configuration": 0.0009315500010416145,
+            "inputs": 0.0031224499998643296
+          }
+        },
+        "rerun_s": 0.33333235000100103,
+        "reuse_s": 0.001131349999923259
+      },
+      "file": {
+        "costs": {
+          "metadata": 0.0007738999993307516,
+          "outputs": 0.0018762500003504101,
+          "shape": 0.0022188000002643093,
+          "sources": 0.0022289000007731374,
+          "numeric": 0.010294650001014816,
+          "configuration": 0.0008272999984910712,
+          "inputs": 0.0030720499980816385
+        },
+        "resources": {
+          "metadata": [
+            "bundle:invocation.json"
+          ],
+          "outputs": [
+            "bundle:filtered.npy"
+          ],
+          "shape": [
+            "bundle:filtered.npy"
+          ],
+          "sources": [
+            "source:signal-000.npy",
+            "source:window.npy"
+          ],
+          "numeric": [
+            "bundle:filtered.npy",
+            "source:signal-000.npy",
+            "source:window.npy"
+          ],
+          "configuration": [
+            "bundle:invocation.json"
+          ],
+          "inputs": [
+            "source:signal-000.npy",
+            "source:window.npy"
+          ]
+        },
+        "resource_costs": {
+          "bundle:invocation.json": 0.00015560000065306667,
+          "bundle:filtered.npy": 0.0007027999999991152,
+          "source:signal-000.npy": 0.0,
+          "source:window.npy": 0.0
+        },
+        "certificate_cost": {
+          "base": 0.0007694500018260442,
+          "actions": {
+            "metadata": 0.0008736499985388946,
+            "outputs": 0.0030136499990476295,
+            "shape": 0.0022394500010705087,
+            "sources": 0.002855549999367213,
+            "numeric": 0.005517699999472825,
+            "configuration": 0.0007196499991550809,
+            "inputs": 0.0033092499998019775
+          }
+        },
+        "rerun_s": 0.33333235000100103,
+        "reuse_s": 0.001131349999923259
+      }
+    },
+    "lowpass/n32768-w4096-f32/warm_inputs": {
+      "direct": {
+        "costs": {
+          "metadata": 0.0007610999982716748,
+          "outputs": 0.0010194500009674812,
+          "configuration": 0.0006297500021901214,
+          "sources": 0.01912494999851333,
+          "inputs": 0.04240535000099044,
+          "shape": 0.0011055499999201857,
+          "numeric": 0.020261699999537086
+        },
+        "resources": {
+          "metadata": [
+            "bundle:invocation.json"
+          ],
+          "outputs": [
+            "bundle:filtered.npy"
+          ],
+          "configuration": [
+            "bundle:invocation.json"
+          ],
+          "sources": [
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ],
+          "inputs": [
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ],
+          "shape": [
+            "bundle:filtered.npy"
+          ],
+          "numeric": [
+            "bundle:filtered.npy",
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ]
+        },
+        "resource_costs": {
+          "bundle:invocation.json": 0.00014845000077912118,
+          "bundle:filtered.npy": 0.00026774999969347846,
+          "source:signal-000.npy": 0.0,
+          "source:signal-001.npy": 0.0,
+          "source:signal-002.npy": 0.0,
+          "source:signal-003.npy": 0.0,
+          "source:signal-004.npy": 0.0,
+          "source:signal-005.npy": 0.0,
+          "source:signal-006.npy": 0.0,
+          "source:signal-007.npy": 0.0,
+          "source:signal-008.npy": 0.0,
+          "source:signal-009.npy": 0.0,
+          "source:signal-010.npy": 0.0,
+          "source:signal-011.npy": 0.0,
+          "source:signal-012.npy": 0.0,
+          "source:signal-013.npy": 0.0,
+          "source:signal-014.npy": 0.0,
+          "source:signal-015.npy": 0.0,
+          "source:signal-016.npy": 0.0,
+          "source:signal-017.npy": 0.0,
+          "source:signal-018.npy": 0.0,
+          "source:signal-019.npy": 0.0,
+          "source:signal-020.npy": 0.0,
+          "source:signal-021.npy": 0.0,
+          "source:signal-022.npy": 0.0,
+          "source:signal-023.npy": 0.0,
+          "source:signal-024.npy": 0.0,
+          "source:signal-025.npy": 0.0,
+          "source:signal-026.npy": 0.0,
+          "source:signal-027.npy": 0.0,
+          "source:signal-028.npy": 0.0,
+          "source:signal-029.npy": 0.0,
+          "source:signal-030.npy": 0.0,
+          "source:signal-031.npy": 0.0,
+          "source:window.npy": 0.0
+        },
+        "certificate_cost": {
+          "base": 0.0007191999975475483,
+          "actions": {
+            "metadata": 0.000779050000346615,
+            "outputs": 0.001160899999376852,
+            "configuration": 0.0007016000017756596,
+            "sources": 0.02277200000025914,
+            "inputs": 0.03750180000133696,
+            "shape": 0.0011037000003852881,
+            "numeric": 0.03847040000073321
+          }
+        },
+        "rerun_s": 0.031129749999308842,
+        "reuse_s": 0.0007799499999237014
+      },
+      "file": {
+        "costs": {
+          "metadata": 0.0007610999982716748,
+          "outputs": 0.0010194500009674812,
+          "configuration": 0.0006297500021901214,
+          "sources": 0.01912494999851333,
+          "inputs": 0.04240535000099044,
+          "shape": 0.0011055499999201857,
+          "numeric": 0.020261699999537086
+        },
+        "resources": {
+          "metadata": [
+            "bundle:invocation.json"
+          ],
+          "outputs": [
+            "bundle:filtered.npy"
+          ],
+          "configuration": [
+            "bundle:invocation.json"
+          ],
+          "sources": [
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ],
+          "inputs": [
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ],
+          "shape": [
+            "bundle:filtered.npy"
+          ],
+          "numeric": [
+            "bundle:filtered.npy",
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ]
+        },
+        "resource_costs": {
+          "bundle:invocation.json": 0.00014845000077912118,
+          "bundle:filtered.npy": 0.00026774999969347846,
+          "source:signal-000.npy": 0.0,
+          "source:signal-001.npy": 0.0,
+          "source:signal-002.npy": 0.0,
+          "source:signal-003.npy": 0.0,
+          "source:signal-004.npy": 0.0,
+          "source:signal-005.npy": 0.0,
+          "source:signal-006.npy": 0.0,
+          "source:signal-007.npy": 0.0,
+          "source:signal-008.npy": 0.0,
+          "source:signal-009.npy": 0.0,
+          "source:signal-010.npy": 0.0,
+          "source:signal-011.npy": 0.0,
+          "source:signal-012.npy": 0.0,
+          "source:signal-013.npy": 0.0,
+          "source:signal-014.npy": 0.0,
+          "source:signal-015.npy": 0.0,
+          "source:signal-016.npy": 0.0,
+          "source:signal-017.npy": 0.0,
+          "source:signal-018.npy": 0.0,
+          "source:signal-019.npy": 0.0,
+          "source:signal-020.npy": 0.0,
+          "source:signal-021.npy": 0.0,
+          "source:signal-022.npy": 0.0,
+          "source:signal-023.npy": 0.0,
+          "source:signal-024.npy": 0.0,
+          "source:signal-025.npy": 0.0,
+          "source:signal-026.npy": 0.0,
+          "source:signal-027.npy": 0.0,
+          "source:signal-028.npy": 0.0,
+          "source:signal-029.npy": 0.0,
+          "source:signal-030.npy": 0.0,
+          "source:signal-031.npy": 0.0,
+          "source:window.npy": 0.0
+        },
+        "certificate_cost": {
+          "base": 0.0007390499977191212,
+          "actions": {
+            "metadata": 0.0008265000014944235,
+            "outputs": 0.0012272999993001577,
+            "configuration": 0.0006727999989379896,
+            "sources": 0.024041600001510233,
+            "inputs": 0.03867854999771225,
+            "shape": 0.0011133999996673083,
+            "numeric": 0.019940399999541114
+          }
+        },
+        "rerun_s": 0.031129749999308842,
+        "reuse_s": 0.0007799499999237014
+      }
+    },
+    "lowpass/n131072-w16384-f32/cold": {
+      "direct": {
+        "costs": {
+          "metadata": 0.0008379000028071459,
+          "outputs": 0.0017610499999136664,
+          "configuration": 0.0007000999976298772,
+          "sources": 0.023510700000770157,
+          "inputs": 0.04145435000100406,
+          "shape": 0.0024586000017734477,
+          "numeric": 0.02740079999966838
+        },
+        "resources": {
+          "metadata": [
+            "bundle:invocation.json"
+          ],
+          "outputs": [
+            "bundle:filtered.npy"
+          ],
+          "configuration": [
+            "bundle:invocation.json"
+          ],
+          "sources": [
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ],
+          "inputs": [
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ],
+          "shape": [
+            "bundle:filtered.npy"
+          ],
+          "numeric": [
+            "bundle:filtered.npy",
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ]
+        },
+        "resource_costs": {
+          "bundle:invocation.json": 0.00015784999777679332,
+          "bundle:filtered.npy": 0.0008036999988689786,
+          "source:signal-000.npy": 0.00016510000023117755,
+          "source:signal-001.npy": 0.00015759999951114878,
+          "source:signal-002.npy": 0.0001475000008213101,
+          "source:signal-003.npy": 0.00014969999938330147,
+          "source:signal-004.npy": 0.00016465000044263434,
+          "source:signal-005.npy": 0.0001600499999767635,
+          "source:signal-006.npy": 0.00017870000010589138,
+          "source:signal-007.npy": 0.00016274999870802276,
+          "source:signal-008.npy": 0.00019499999871186446,
+          "source:signal-009.npy": 0.00017255000057048164,
+          "source:signal-010.npy": 0.00016415000027336646,
+          "source:signal-011.npy": 0.00015794999853824265,
+          "source:signal-012.npy": 0.00016800000048533548,
+          "source:signal-013.npy": 0.0001733999997668434,
+          "source:signal-014.npy": 0.00017889999980980065,
+          "source:signal-015.npy": 0.000182549998498871,
+          "source:signal-016.npy": 0.00018829999862646218,
+          "source:signal-017.npy": 0.00017140000090876129,
+          "source:signal-018.npy": 0.00016959999993559904,
+          "source:signal-019.npy": 0.0001693499980319757,
+          "source:signal-020.npy": 0.0001581999986228766,
+          "source:signal-021.npy": 0.00015445000099134631,
+          "source:signal-022.npy": 0.00015580000035697594,
+          "source:signal-023.npy": 0.00015189999976428226,
+          "source:signal-024.npy": 0.00014695000027131755,
+          "source:signal-025.npy": 0.00016544999925827142,
+          "source:signal-026.npy": 0.00015079999866429716,
+          "source:signal-027.npy": 0.00016065000090748072,
+          "source:signal-028.npy": 0.00015605000044160988,
+          "source:signal-029.npy": 0.00015220000022964086,
+          "source:signal-030.npy": 0.000146399999721325,
+          "source:signal-031.npy": 0.0001483999985794071,
+          "source:window.npy": 0.00017145000128948595
+        },
+        "certificate_cost": {
+          "base": 0.0007606000017403858,
+          "actions": {
+            "metadata": 0.000815999997939798,
+            "outputs": 0.0025479999985691393,
+            "configuration": 0.0007461500008503208,
+            "sources": 0.02422830000068643,
+            "inputs": 0.04268729999967036,
+            "shape": 0.0021331499992811587,
+            "numeric": 0.33700750000025437
+          }
+        },
+        "rerun_s": 0.33368399999926623,
+        "reuse_s": 0.0012253499990038108
+      },
+      "file": {
+        "costs": {
+          "metadata": 0.0008379000028071459,
+          "outputs": 0.0017610499999136664,
+          "configuration": 0.0007000999976298772,
+          "sources": 0.023510700000770157,
+          "inputs": 0.04145435000100406,
+          "shape": 0.0024586000017734477,
+          "numeric": 0.02740079999966838
+        },
+        "resources": {
+          "metadata": [
+            "bundle:invocation.json"
+          ],
+          "outputs": [
+            "bundle:filtered.npy"
+          ],
+          "configuration": [
+            "bundle:invocation.json"
+          ],
+          "sources": [
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ],
+          "inputs": [
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ],
+          "shape": [
+            "bundle:filtered.npy"
+          ],
+          "numeric": [
+            "bundle:filtered.npy",
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ]
+        },
+        "resource_costs": {
+          "bundle:invocation.json": 0.00015784999777679332,
+          "bundle:filtered.npy": 0.0008036999988689786,
+          "source:signal-000.npy": 0.00016510000023117755,
+          "source:signal-001.npy": 0.00015759999951114878,
+          "source:signal-002.npy": 0.0001475000008213101,
+          "source:signal-003.npy": 0.00014969999938330147,
+          "source:signal-004.npy": 0.00016465000044263434,
+          "source:signal-005.npy": 0.0001600499999767635,
+          "source:signal-006.npy": 0.00017870000010589138,
+          "source:signal-007.npy": 0.00016274999870802276,
+          "source:signal-008.npy": 0.00019499999871186446,
+          "source:signal-009.npy": 0.00017255000057048164,
+          "source:signal-010.npy": 0.00016415000027336646,
+          "source:signal-011.npy": 0.00015794999853824265,
+          "source:signal-012.npy": 0.00016800000048533548,
+          "source:signal-013.npy": 0.0001733999997668434,
+          "source:signal-014.npy": 0.00017889999980980065,
+          "source:signal-015.npy": 0.000182549998498871,
+          "source:signal-016.npy": 0.00018829999862646218,
+          "source:signal-017.npy": 0.00017140000090876129,
+          "source:signal-018.npy": 0.00016959999993559904,
+          "source:signal-019.npy": 0.0001693499980319757,
+          "source:signal-020.npy": 0.0001581999986228766,
+          "source:signal-021.npy": 0.00015445000099134631,
+          "source:signal-022.npy": 0.00015580000035697594,
+          "source:signal-023.npy": 0.00015189999976428226,
+          "source:signal-024.npy": 0.00014695000027131755,
+          "source:signal-025.npy": 0.00016544999925827142,
+          "source:signal-026.npy": 0.00015079999866429716,
+          "source:signal-027.npy": 0.00016065000090748072,
+          "source:signal-028.npy": 0.00015605000044160988,
+          "source:signal-029.npy": 0.00015220000022964086,
+          "source:signal-030.npy": 0.000146399999721325,
+          "source:signal-031.npy": 0.0001483999985794071,
+          "source:window.npy": 0.00017145000128948595
+        },
+        "certificate_cost": {
+          "base": 0.0008651999996800441,
+          "actions": {
+            "metadata": 0.000875749998158426,
+            "outputs": 0.002575799999249284,
+            "configuration": 0.0006471500000770902,
+            "sources": 0.025192150000293623,
+            "inputs": 0.04055834999962826,
+            "shape": 0.0022710499997629086,
+            "numeric": 0.023402299999361276
+          }
+        },
+        "rerun_s": 0.33368399999926623,
+        "reuse_s": 0.0012253499990038108
+      }
+    },
+    "lowpass/n32768-w4096-f32/cold": {
+      "direct": {
+        "costs": {
+          "outputs": 0.0010482500001671724,
+          "shape": 0.0011255999979766784,
+          "metadata": 0.0008387500001845183,
+          "sources": 0.022971599992160918,
+          "inputs": 0.04137735000040266,
+          "configuration": 0.0006637999995291466,
+          "numeric": 0.02330229999824951
+        },
+        "resources": {
+          "outputs": [
+            "bundle:filtered.npy"
+          ],
+          "shape": [
+            "bundle:filtered.npy"
+          ],
+          "metadata": [
+            "bundle:invocation.json"
+          ],
+          "sources": [
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ],
+          "inputs": [
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ],
+          "configuration": [
+            "bundle:invocation.json"
+          ],
+          "numeric": [
+            "bundle:filtered.npy",
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ]
+        },
+        "resource_costs": {
+          "bundle:filtered.npy": 0.0002949999998236308,
+          "bundle:invocation.json": 0.0001797499990061624,
+          "source:signal-000.npy": 0.0001642499992158264,
+          "source:signal-001.npy": 0.0001794500003597932,
+          "source:signal-002.npy": 0.0002059500002360437,
+          "source:signal-003.npy": 0.00018855000053008553,
+          "source:signal-004.npy": 0.00017320000006293412,
+          "source:signal-005.npy": 0.00016404999951191712,
+          "source:signal-006.npy": 0.00015069999972183723,
+          "source:signal-007.npy": 0.00015619999976479448,
+          "source:signal-008.npy": 0.00014790000022912864,
+          "source:signal-009.npy": 0.00015000000166764949,
+          "source:signal-010.npy": 0.0001458000006095972,
+          "source:signal-011.npy": 0.0001451499992981553,
+          "source:signal-012.npy": 0.00013765000221610535,
+          "source:signal-013.npy": 0.00015309999980672728,
+          "source:signal-014.npy": 0.00016084999879240058,
+          "source:signal-015.npy": 0.00015009999879112002,
+          "source:signal-016.npy": 0.00016929999947024044,
+          "source:signal-017.npy": 0.00019280000014987309,
+          "source:signal-018.npy": 0.0001654999996389961,
+          "source:signal-019.npy": 0.00014604999887524173,
+          "source:signal-020.npy": 0.00014544999976351392,
+          "source:signal-021.npy": 0.00015010000061010942,
+          "source:signal-022.npy": 0.00014664999798696954,
+          "source:signal-023.npy": 0.0001522999991721008,
+          "source:signal-024.npy": 0.00015285000154108275,
+          "source:signal-025.npy": 0.0001476500001444947,
+          "source:signal-026.npy": 0.00015460000031453092,
+          "source:signal-027.npy": 0.00014435000048251823,
+          "source:signal-028.npy": 0.00014605000069423113,
+          "source:signal-029.npy": 0.00014564999946742319,
+          "source:signal-030.npy": 0.00013704999946639873,
+          "source:signal-031.npy": 0.00015220000022964086,
+          "source:window.npy": 0.00015379999967990443
+        },
+        "certificate_cost": {
+          "base": 0.000692449993948685,
+          "actions": {
+            "outputs": 0.0011815000016213162,
+            "shape": 0.0010985499993694248,
+            "metadata": 0.0007988500001374632,
+            "sources": 0.022509049998916453,
+            "inputs": 0.03834725000160688,
+            "configuration": 0.000645349999103928,
+            "numeric": 0.038617249998424086
+          }
+        },
+        "rerun_s": 0.03727970000181813,
+        "reuse_s": 0.0008362000007764436
+      },
+      "file": {
+        "costs": {
+          "outputs": 0.0010482500001671724,
+          "shape": 0.0011255999979766784,
+          "metadata": 0.0008387500001845183,
+          "sources": 0.022971599992160918,
+          "inputs": 0.04137735000040266,
+          "configuration": 0.0006637999995291466,
+          "numeric": 0.02330229999824951
+        },
+        "resources": {
+          "outputs": [
+            "bundle:filtered.npy"
+          ],
+          "shape": [
+            "bundle:filtered.npy"
+          ],
+          "metadata": [
+            "bundle:invocation.json"
+          ],
+          "sources": [
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ],
+          "inputs": [
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ],
+          "configuration": [
+            "bundle:invocation.json"
+          ],
+          "numeric": [
+            "bundle:filtered.npy",
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ]
+        },
+        "resource_costs": {
+          "bundle:filtered.npy": 0.0002949999998236308,
+          "bundle:invocation.json": 0.0001797499990061624,
+          "source:signal-000.npy": 0.0001642499992158264,
+          "source:signal-001.npy": 0.0001794500003597932,
+          "source:signal-002.npy": 0.0002059500002360437,
+          "source:signal-003.npy": 0.00018855000053008553,
+          "source:signal-004.npy": 0.00017320000006293412,
+          "source:signal-005.npy": 0.00016404999951191712,
+          "source:signal-006.npy": 0.00015069999972183723,
+          "source:signal-007.npy": 0.00015619999976479448,
+          "source:signal-008.npy": 0.00014790000022912864,
+          "source:signal-009.npy": 0.00015000000166764949,
+          "source:signal-010.npy": 0.0001458000006095972,
+          "source:signal-011.npy": 0.0001451499992981553,
+          "source:signal-012.npy": 0.00013765000221610535,
+          "source:signal-013.npy": 0.00015309999980672728,
+          "source:signal-014.npy": 0.00016084999879240058,
+          "source:signal-015.npy": 0.00015009999879112002,
+          "source:signal-016.npy": 0.00016929999947024044,
+          "source:signal-017.npy": 0.00019280000014987309,
+          "source:signal-018.npy": 0.0001654999996389961,
+          "source:signal-019.npy": 0.00014604999887524173,
+          "source:signal-020.npy": 0.00014544999976351392,
+          "source:signal-021.npy": 0.00015010000061010942,
+          "source:signal-022.npy": 0.00014664999798696954,
+          "source:signal-023.npy": 0.0001522999991721008,
+          "source:signal-024.npy": 0.00015285000154108275,
+          "source:signal-025.npy": 0.0001476500001444947,
+          "source:signal-026.npy": 0.00015460000031453092,
+          "source:signal-027.npy": 0.00014435000048251823,
+          "source:signal-028.npy": 0.00014605000069423113,
+          "source:signal-029.npy": 0.00014564999946742319,
+          "source:signal-030.npy": 0.00013704999946639873,
+          "source:signal-031.npy": 0.00015220000022964086,
+          "source:window.npy": 0.00015379999967990443
+        },
+        "certificate_cost": {
+          "base": 0.0007236000019474886,
+          "actions": {
+            "outputs": 0.0011586499986151466,
+            "shape": 0.0011822500000562286,
+            "metadata": 0.0007801000010658754,
+            "sources": 0.02246960000047693,
+            "inputs": 0.03949829999874055,
+            "configuration": 0.0006369000002450775,
+            "numeric": 0.020613650000086636
+          }
+        },
+        "rerun_s": 0.03727970000181813,
+        "reuse_s": 0.0008362000007764436
+      }
+    },
+    "lowpass/n2048-w256-f1/warm_inputs": {
+      "direct": {
+        "costs": {
+          "metadata": 0.0007052999972074758,
+          "outputs": 0.0006934000030014431,
+          "configuration": 0.0007770500014885329,
+          "sources": 0.00129324999943492,
+          "inputs": 0.0026915999987977557,
+          "shape": 0.0008255999982793583,
+          "numeric": 0.0024200000007112976
+        },
+        "resources": {
+          "metadata": [
+            "bundle:invocation.json"
+          ],
+          "outputs": [
+            "bundle:filtered.npy"
+          ],
+          "configuration": [
+            "bundle:invocation.json"
+          ],
+          "sources": [
+            "source:signal-000.npy",
+            "source:window.npy"
+          ],
+          "inputs": [
+            "source:signal-000.npy",
+            "source:window.npy"
+          ],
+          "shape": [
+            "bundle:filtered.npy"
+          ],
+          "numeric": [
+            "bundle:filtered.npy",
+            "source:signal-000.npy",
+            "source:window.npy"
+          ]
+        },
+        "resource_costs": {
+          "bundle:invocation.json": 0.00014675000056740828,
+          "bundle:filtered.npy": 0.00015269999857991934,
+          "source:signal-000.npy": 0.0,
+          "source:window.npy": 0.0
+        },
+        "certificate_cost": {
+          "base": 0.0007511500007240102,
+          "actions": {
+            "metadata": 0.0008021499997994397,
+            "outputs": 0.0007947499998408603,
+            "configuration": 0.0008401499999308726,
+            "sources": 0.0016800999983388465,
+            "inputs": 0.0025777000009838957,
+            "shape": 0.0007724000006419374,
+            "numeric": 0.002101500000208034
+          }
+        },
+        "rerun_s": 0.007273449999047443,
+        "reuse_s": 0.0008514499986631563
+      },
+      "file": {
+        "costs": {
+          "metadata": 0.0007052999972074758,
+          "outputs": 0.0006934000030014431,
+          "configuration": 0.0007770500014885329,
+          "sources": 0.00129324999943492,
+          "inputs": 0.0026915999987977557,
+          "shape": 0.0008255999982793583,
+          "numeric": 0.0024200000007112976
+        },
+        "resources": {
+          "metadata": [
+            "bundle:invocation.json"
+          ],
+          "outputs": [
+            "bundle:filtered.npy"
+          ],
+          "configuration": [
+            "bundle:invocation.json"
+          ],
+          "sources": [
+            "source:signal-000.npy",
+            "source:window.npy"
+          ],
+          "inputs": [
+            "source:signal-000.npy",
+            "source:window.npy"
+          ],
+          "shape": [
+            "bundle:filtered.npy"
+          ],
+          "numeric": [
+            "bundle:filtered.npy",
+            "source:signal-000.npy",
+            "source:window.npy"
+          ]
+        },
+        "resource_costs": {
+          "bundle:invocation.json": 0.00014675000056740828,
+          "bundle:filtered.npy": 0.00015269999857991934,
+          "source:signal-000.npy": 0.0,
+          "source:window.npy": 0.0
+        },
+        "certificate_cost": {
+          "base": 0.0007717499993304955,
+          "actions": {
+            "metadata": 0.0009036999999807449,
+            "outputs": 0.0008067500020842999,
+            "configuration": 0.0006678499994450249,
+            "sources": 0.0015375000002677552,
+            "inputs": 0.002429649999612593,
+            "shape": 0.0008074500019574771,
+            "numeric": 0.0031630000012228265
+          }
+        },
+        "rerun_s": 0.007273449999047443,
+        "reuse_s": 0.0008514499986631563
+      }
+    },
+    "lowpass/n2048-w256-f1/cold": {
+      "direct": {
+        "costs": {
+          "outputs": 0.0008484000009048032,
+          "shape": 0.0007806000012351433,
+          "metadata": 0.0008612499987066258,
+          "sources": 0.0014608999990741722,
+          "inputs": 0.002782199999273871,
+          "configuration": 0.0006998000008024974,
+          "numeric": 0.002255850000437931
+        },
+        "resources": {
+          "outputs": [
+            "bundle:filtered.npy"
+          ],
+          "shape": [
+            "bundle:filtered.npy"
+          ],
+          "metadata": [
+            "bundle:invocation.json"
+          ],
+          "sources": [
+            "source:signal-000.npy",
+            "source:window.npy"
+          ],
+          "inputs": [
+            "source:signal-000.npy",
+            "source:window.npy"
+          ],
+          "configuration": [
+            "bundle:invocation.json"
+          ],
+          "numeric": [
+            "bundle:filtered.npy",
+            "source:signal-000.npy",
+            "source:window.npy"
+          ]
+        },
+        "resource_costs": {
+          "bundle:filtered.npy": 0.0001783499992598081,
+          "bundle:invocation.json": 0.00019269999938842375,
+          "source:signal-000.npy": 0.00016805000086606015,
+          "source:window.npy": 0.00015700000039942097
+        },
+        "certificate_cost": {
+          "base": 0.0007204000012279721,
+          "actions": {
+            "outputs": 0.0008643000001029577,
+            "shape": 0.0008799499992164783,
+            "metadata": 0.0011313999984849943,
+            "sources": 0.0018899000006058486,
+            "inputs": 0.0027974500007985625,
+            "configuration": 0.0008272499999293359,
+            "numeric": 0.002229850002549938
+          }
+        },
+        "rerun_s": 0.009582299999237875,
+        "reuse_s": 0.0007637999988219235
+      },
+      "file": {
+        "costs": {
+          "outputs": 0.0008484000009048032,
+          "shape": 0.0007806000012351433,
+          "metadata": 0.0008612499987066258,
+          "sources": 0.0014608999990741722,
+          "inputs": 0.002782199999273871,
+          "configuration": 0.0006998000008024974,
+          "numeric": 0.002255850000437931
+        },
+        "resources": {
+          "outputs": [
+            "bundle:filtered.npy"
+          ],
+          "shape": [
+            "bundle:filtered.npy"
+          ],
+          "metadata": [
+            "bundle:invocation.json"
+          ],
+          "sources": [
+            "source:signal-000.npy",
+            "source:window.npy"
+          ],
+          "inputs": [
+            "source:signal-000.npy",
+            "source:window.npy"
+          ],
+          "configuration": [
+            "bundle:invocation.json"
+          ],
+          "numeric": [
+            "bundle:filtered.npy",
+            "source:signal-000.npy",
+            "source:window.npy"
+          ]
+        },
+        "resource_costs": {
+          "bundle:filtered.npy": 0.0001783499992598081,
+          "bundle:invocation.json": 0.00019269999938842375,
+          "source:signal-000.npy": 0.00016805000086606015,
+          "source:window.npy": 0.00015700000039942097
+        },
+        "certificate_cost": {
+          "base": 0.0007387000023300061,
+          "actions": {
+            "outputs": 0.000943199998800992,
+            "shape": 0.0008185000006051268,
+            "metadata": 0.0009422500006621704,
+            "sources": 0.0015631999976903899,
+            "inputs": 0.002662750001036329,
+            "configuration": 0.0006943000007595401,
+            "numeric": 0.0035201500013499754
+          }
+        },
+        "rerun_s": 0.009582299999237875,
+        "reuse_s": 0.0007637999988219235
+      }
+    },
+    "lowpass/n131072-w16384-f1/cold": {
+      "direct": {
+        "costs": {
+          "metadata": 0.000858050001625088,
+          "outputs": 0.002089650000925758,
+          "configuration": 0.0007106499997462379,
+          "sources": 0.0024780500007182127,
+          "inputs": 0.003424899998208275,
+          "shape": 0.002625350000016624,
+          "numeric": 0.009394699998665601
+        },
+        "resources": {
+          "metadata": [
+            "bundle:invocation.json"
+          ],
+          "outputs": [
+            "bundle:filtered.npy"
+          ],
+          "configuration": [
+            "bundle:invocation.json"
+          ],
+          "sources": [
+            "source:signal-000.npy",
+            "source:window.npy"
+          ],
+          "inputs": [
+            "source:signal-000.npy",
+            "source:window.npy"
+          ],
+          "shape": [
+            "bundle:filtered.npy"
+          ],
+          "numeric": [
+            "bundle:filtered.npy",
+            "source:signal-000.npy",
+            "source:window.npy"
+          ]
+        },
+        "resource_costs": {
+          "bundle:invocation.json": 0.00016845000027387869,
+          "bundle:filtered.npy": 0.0007660999999643536,
+          "source:signal-000.npy": 0.0005033999987062998,
+          "source:window.npy": 0.000200849999600905
+        },
+        "certificate_cost": {
+          "base": 0.0009282999981223838,
+          "actions": {
+            "metadata": 0.0009415500007889932,
+            "outputs": 0.002910100000008242,
+            "configuration": 0.0008306499985337723,
+            "sources": 0.002636700000948622,
+            "inputs": 0.0032179500012716744,
+            "shape": 0.0021361500021157553,
+            "numeric": 0.321442800001023
+          }
+        },
+        "rerun_s": 0.3406477500011533,
+        "reuse_s": 0.0011508000025060028
+      },
+      "file": {
+        "costs": {
+          "metadata": 0.000858050001625088,
+          "outputs": 0.002089650000925758,
+          "configuration": 0.0007106499997462379,
+          "sources": 0.0024780500007182127,
+          "inputs": 0.003424899998208275,
+          "shape": 0.002625350000016624,
+          "numeric": 0.009394699998665601
+        },
+        "resources": {
+          "metadata": [
+            "bundle:invocation.json"
+          ],
+          "outputs": [
+            "bundle:filtered.npy"
+          ],
+          "configuration": [
+            "bundle:invocation.json"
+          ],
+          "sources": [
+            "source:signal-000.npy",
+            "source:window.npy"
+          ],
+          "inputs": [
+            "source:signal-000.npy",
+            "source:window.npy"
+          ],
+          "shape": [
+            "bundle:filtered.npy"
+          ],
+          "numeric": [
+            "bundle:filtered.npy",
+            "source:signal-000.npy",
+            "source:window.npy"
+          ]
+        },
+        "resource_costs": {
+          "bundle:invocation.json": 0.00016845000027387869,
+          "bundle:filtered.npy": 0.0007660999999643536,
+          "source:signal-000.npy": 0.0005033999987062998,
+          "source:window.npy": 0.000200849999600905
+        },
+        "certificate_cost": {
+          "base": 0.00089664999723027,
+          "actions": {
+            "metadata": 0.00099804999990738,
+            "outputs": 0.002786200000628014,
+            "configuration": 0.0007657000005565351,
+            "sources": 0.002737150000029942,
+            "inputs": 0.0031279000013455516,
+            "shape": 0.0020884500027023023,
+            "numeric": 0.005453899999338319
+          }
+        },
+        "rerun_s": 0.3406477500011533,
+        "reuse_s": 0.0011508000025060028
+      }
+    },
+    "lowpass/n32768-w4096-f1/warm_inputs": {
+      "direct": {
+        "costs": {
+          "metadata": 0.0007107500005076872,
+          "outputs": 0.0009338999989267904,
+          "configuration": 0.0006519500002468703,
+          "sources": 0.001387750000503729,
+          "inputs": 0.002600349998829188,
+          "shape": 0.001096500000130618,
+          "numeric": 0.0030300500002340414
+        },
+        "resources": {
+          "metadata": [
+            "bundle:invocation.json"
+          ],
+          "outputs": [
+            "bundle:filtered.npy"
+          ],
+          "configuration": [
+            "bundle:invocation.json"
+          ],
+          "sources": [
+            "source:signal-000.npy",
+            "source:window.npy"
+          ],
+          "inputs": [
+            "source:signal-000.npy",
+            "source:window.npy"
+          ],
+          "shape": [
+            "bundle:filtered.npy"
+          ],
+          "numeric": [
+            "bundle:filtered.npy",
+            "source:signal-000.npy",
+            "source:window.npy"
+          ]
+        },
+        "resource_costs": {
+          "bundle:invocation.json": 0.00015000000166764949,
+          "bundle:filtered.npy": 0.00024915000176406465,
+          "source:signal-000.npy": 0.0,
+          "source:window.npy": 0.0
+        },
+        "certificate_cost": {
+          "base": 0.0007299999997485429,
+          "actions": {
+            "metadata": 0.0008401000013691373,
+            "outputs": 0.001153250001152628,
+            "configuration": 0.0008420499998464948,
+            "sources": 0.001813050001146621,
+            "inputs": 0.002694099999644095,
+            "shape": 0.0012581999999383697,
+            "numeric": 0.024316449998877943
+          }
+        },
+        "rerun_s": 0.03298184999948717,
+        "reuse_s": 0.0008979000012914184
+      },
+      "file": {
+        "costs": {
+          "metadata": 0.0007107500005076872,
+          "outputs": 0.0009338999989267904,
+          "configuration": 0.0006519500002468703,
+          "sources": 0.001387750000503729,
+          "inputs": 0.002600349998829188,
+          "shape": 0.001096500000130618,
+          "numeric": 0.0030300500002340414
+        },
+        "resources": {
+          "metadata": [
+            "bundle:invocation.json"
+          ],
+          "outputs": [
+            "bundle:filtered.npy"
+          ],
+          "configuration": [
+            "bundle:invocation.json"
+          ],
+          "sources": [
+            "source:signal-000.npy",
+            "source:window.npy"
+          ],
+          "inputs": [
+            "source:signal-000.npy",
+            "source:window.npy"
+          ],
+          "shape": [
+            "bundle:filtered.npy"
+          ],
+          "numeric": [
+            "bundle:filtered.npy",
+            "source:signal-000.npy",
+            "source:window.npy"
+          ]
+        },
+        "resource_costs": {
+          "bundle:invocation.json": 0.00015000000166764949,
+          "bundle:filtered.npy": 0.00024915000176406465,
+          "source:signal-000.npy": 0.0,
+          "source:window.npy": 0.0
+        },
+        "certificate_cost": {
+          "base": 0.0009382000007462921,
+          "actions": {
+            "metadata": 0.0009666999994806247,
+            "outputs": 0.0012107499969715718,
+            "configuration": 0.000642850000076578,
+            "sources": 0.0016709000010450836,
+            "inputs": 0.002689999999347492,
+            "shape": 0.001187400001072092,
+            "numeric": 0.003620249999585212
+          }
+        },
+        "rerun_s": 0.03298184999948717,
+        "reuse_s": 0.0008979000012914184
+      }
+    },
+    "lowpass/n2048-w256-f32/cold": {
+      "direct": {
+        "costs": {
+          "metadata": 0.0007978499997989275,
+          "outputs": 0.0007154999984777533,
+          "shape": 0.0009266000015486497,
+          "sources": 0.023475300002246513,
+          "numeric": 0.022205100000064704,
+          "configuration": 0.000726699998267577,
+          "inputs": 0.04385550000006333
+        },
+        "resources": {
+          "metadata": [
+            "bundle:invocation.json"
+          ],
+          "outputs": [
+            "bundle:filtered.npy"
+          ],
+          "shape": [
+            "bundle:filtered.npy"
+          ],
+          "sources": [
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ],
+          "numeric": [
+            "bundle:filtered.npy",
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ],
+          "configuration": [
+            "bundle:invocation.json"
+          ],
+          "inputs": [
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ]
+        },
+        "resource_costs": {
+          "bundle:invocation.json": 0.00015915000221866649,
+          "bundle:filtered.npy": 0.00014450000162469223,
+          "source:signal-000.npy": 0.00016629999845463317,
+          "source:signal-001.npy": 0.00015365000035671983,
+          "source:signal-002.npy": 0.0001468499995098682,
+          "source:signal-003.npy": 0.00014819999887549784,
+          "source:signal-004.npy": 0.00015884999993431848,
+          "source:signal-005.npy": 0.00017140000090876129,
+          "source:signal-006.npy": 0.00015565000103379134,
+          "source:signal-007.npy": 0.000152900000102818,
+          "source:signal-008.npy": 0.00014910000027157366,
+          "source:signal-009.npy": 0.00014820000069448724,
+          "source:signal-010.npy": 0.00014709999959450215,
+          "source:signal-011.npy": 0.0001513500010332791,
+          "source:signal-012.npy": 0.0001344500014965888,
+          "source:signal-013.npy": 0.00014075000217417255,
+          "source:signal-014.npy": 0.00013919999946665484,
+          "source:signal-015.npy": 0.000130899999930989,
+          "source:signal-016.npy": 0.00014605000069423113,
+          "source:signal-017.npy": 0.0001366500000585802,
+          "source:signal-018.npy": 0.00013795000086247455,
+          "source:signal-019.npy": 0.00014819999887549784,
+          "source:signal-020.npy": 0.00013839999883202836,
+          "source:signal-021.npy": 0.0001386499989166623,
+          "source:signal-022.npy": 0.00013939999917056412,
+          "source:signal-023.npy": 0.00013634999959322158,
+          "source:signal-024.npy": 0.00015024999993329402,
+          "source:signal-025.npy": 0.00013750000107393134,
+          "source:signal-026.npy": 0.0001650000012887176,
+          "source:signal-027.npy": 0.00017219999972439837,
+          "source:signal-028.npy": 0.00018844999794964679,
+          "source:signal-029.npy": 0.00016784999934316147,
+          "source:signal-030.npy": 0.00015720000010333024,
+          "source:signal-031.npy": 0.000158049999299692,
+          "source:window.npy": 0.00015449999955308158
+        },
+        "certificate_cost": {
+          "base": 0.00073569999767642,
+          "actions": {
+            "metadata": 0.0007843499988666736,
+            "outputs": 0.0008145499996317085,
+            "shape": 0.0006834500018157996,
+            "sources": 0.024289649998536333,
+            "numeric": 0.02024024999809626,
+            "configuration": 0.000615850001850049,
+            "inputs": 0.04046510000080161
+          }
+        },
+        "rerun_s": 0.016353799999706098,
+        "reuse_s": 0.0006614499998249812
+      },
+      "file": {
+        "costs": {
+          "metadata": 0.0007978499997989275,
+          "outputs": 0.0007154999984777533,
+          "shape": 0.0009266000015486497,
+          "sources": 0.023475300002246513,
+          "numeric": 0.022205100000064704,
+          "configuration": 0.000726699998267577,
+          "inputs": 0.04385550000006333
+        },
+        "resources": {
+          "metadata": [
+            "bundle:invocation.json"
+          ],
+          "outputs": [
+            "bundle:filtered.npy"
+          ],
+          "shape": [
+            "bundle:filtered.npy"
+          ],
+          "sources": [
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ],
+          "numeric": [
+            "bundle:filtered.npy",
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ],
+          "configuration": [
+            "bundle:invocation.json"
+          ],
+          "inputs": [
+            "source:signal-000.npy",
+            "source:signal-001.npy",
+            "source:signal-002.npy",
+            "source:signal-003.npy",
+            "source:signal-004.npy",
+            "source:signal-005.npy",
+            "source:signal-006.npy",
+            "source:signal-007.npy",
+            "source:signal-008.npy",
+            "source:signal-009.npy",
+            "source:signal-010.npy",
+            "source:signal-011.npy",
+            "source:signal-012.npy",
+            "source:signal-013.npy",
+            "source:signal-014.npy",
+            "source:signal-015.npy",
+            "source:signal-016.npy",
+            "source:signal-017.npy",
+            "source:signal-018.npy",
+            "source:signal-019.npy",
+            "source:signal-020.npy",
+            "source:signal-021.npy",
+            "source:signal-022.npy",
+            "source:signal-023.npy",
+            "source:signal-024.npy",
+            "source:signal-025.npy",
+            "source:signal-026.npy",
+            "source:signal-027.npy",
+            "source:signal-028.npy",
+            "source:signal-029.npy",
+            "source:signal-030.npy",
+            "source:signal-031.npy",
+            "source:window.npy"
+          ]
+        },
+        "resource_costs": {
+          "bundle:invocation.json": 0.00015915000221866649,
+          "bundle:filtered.npy": 0.00014450000162469223,
+          "source:signal-000.npy": 0.00016629999845463317,
+          "source:signal-001.npy": 0.00015365000035671983,
+          "source:signal-002.npy": 0.0001468499995098682,
+          "source:signal-003.npy": 0.00014819999887549784,
+          "source:signal-004.npy": 0.00015884999993431848,
+          "source:signal-005.npy": 0.00017140000090876129,
+          "source:signal-006.npy": 0.00015565000103379134,
+          "source:signal-007.npy": 0.000152900000102818,
+          "source:signal-008.npy": 0.00014910000027157366,
+          "source:signal-009.npy": 0.00014820000069448724,
+          "source:signal-010.npy": 0.00014709999959450215,
+          "source:signal-011.npy": 0.0001513500010332791,
+          "source:signal-012.npy": 0.0001344500014965888,
+          "source:signal-013.npy": 0.00014075000217417255,
+          "source:signal-014.npy": 0.00013919999946665484,
+          "source:signal-015.npy": 0.000130899999930989,
+          "source:signal-016.npy": 0.00014605000069423113,
+          "source:signal-017.npy": 0.0001366500000585802,
+          "source:signal-018.npy": 0.00013795000086247455,
+          "source:signal-019.npy": 0.00014819999887549784,
+          "source:signal-020.npy": 0.00013839999883202836,
+          "source:signal-021.npy": 0.0001386499989166623,
+          "source:signal-022.npy": 0.00013939999917056412,
+          "source:signal-023.npy": 0.00013634999959322158,
+          "source:signal-024.npy": 0.00015024999993329402,
+          "source:signal-025.npy": 0.00013750000107393134,
+          "source:signal-026.npy": 0.0001650000012887176,
+          "source:signal-027.npy": 0.00017219999972439837,
+          "source:signal-028.npy": 0.00018844999794964679,
+          "source:signal-029.npy": 0.00016784999934316147,
+          "source:signal-030.npy": 0.00015720000010333024,
+          "source:signal-031.npy": 0.000158049999299692,
+          "source:window.npy": 0.00015449999955308158
+        },
+        "certificate_cost": {
+          "base": 0.0007302500052901451,
+          "actions": {
+            "metadata": 0.0007566999993287027,
+            "outputs": 0.0007666000001336215,
+            "shape": 0.0006955499993637204,
+            "sources": 0.02621959999851242,
+            "numeric": 0.020730800000819727,
+            "configuration": 0.0006480999982159119,
+            "inputs": 0.04397714999868185
+          }
+        },
+        "rerun_s": 0.016353799999706098,
+        "reuse_s": 0.0006614499998249812
+      }
+    }
+  },
+  "fit_elapsed_s": 31.848757799998566,
+  "frozen_epoch": 1795673958.4827785
+}

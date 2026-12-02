@@ -1,0 +1,86 @@
+nextflow_function {
+    name "Artifact contract and output snapshot comparison"
+    script "./contracts.nf"
+
+    test("Freeze native output references") {
+        tag "reference"
+        function "fixture_cases"
+        when {
+            function { "input[0] = '${System.getenv('CONTRACT_MANIFEST')}'" }
+        }
+        then {
+            assert function.success
+            function.result.unique { it.entity }.each { row ->
+                def files = row.snapshot_files.collect { path("${System.getenv('STUDY_ROOT')}/${row.reference_bundle}/${it}") }
+                assert snapshot(files).match(row.entity)
+            }
+        }
+    }
+
+    test("Freeze configuration-specific output references") {
+        tag "reference-config"
+        function "fixture_cases"
+        when {
+            function { "input[0] = '${System.getenv('CONTRACT_MANIFEST')}'" }
+        }
+        then {
+            assert function.success
+            function.result.unique { it.configuration_key }.each { row ->
+                def files = row.snapshot_files.collect { path("${System.getenv('STUDY_ROOT')}/${row.configuration_reference}/${it}") }
+                assert snapshot(files).match(row.configuration_key)
+            }
+        }
+    }
+
+    test("Matching independent content assertions") {
+        tag "content"
+        function "contract_results"
+        when {
+            function {
+                """
+                input[0] = '${System.getenv('ASSERTION_PYTHON')}'
+                input[1] = '${System.getenv('STUDY_ROOT')}/paper/scripts/nftest_contract_assertions.py'
+                input[2] = '${System.getenv('CONTRACT_MANIFEST')}'
+                """
+            }
+        }
+        then {
+            assert function.success
+            def expected = new groovy.json.JsonSlurper().parse(new File(System.getenv('CONTRACT_MANIFEST'))).cases.collectEntries { [(it.id): it.expected_decision] }
+            new File(System.getenv('CONTRACT_OUTPUT') + '/content-results.json').text = groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson(function.result))
+            function.result.each { row -> assert row.decision == expected[row.id] }
+            assert function.result.size() == 110
+        }
+    }
+
+    test("Compare output snapshots without updating references") {
+        tag "snapshot"
+        function "fixture_cases"
+        when {
+            function { "input[0] = '${System.getenv('CONTRACT_MANIFEST')}'" }
+        }
+        then {
+            assert function.success
+            def observations = []
+            def compareSnapshot = { files, key ->
+                try {
+                    return snapshot(files).match(key)
+                } catch (RuntimeException exception) {
+                    if (!exception.message.startsWith('Different Snapshot:')) {
+                        throw exception
+                    }
+                    return false
+                }
+            }
+            function.result.each { row ->
+                def files = row.snapshot_files.collect { path("${System.getenv('STUDY_ROOT')}/${row.bundle}/${it}") }
+                def matched = compareSnapshot(files, row.id + '/snapshot/native')
+                def configMatched = compareSnapshot(files, row.id + '/snapshot/configuration')
+                observations.add([id: row.id, family: row.family, variant: row.variant, entity: row.entity,
+                                  output_snapshot_match: matched, configuration_snapshot_match: configMatched])
+            }
+            new File(System.getenv('CONTRACT_OUTPUT') + '/snapshot-results.json').text = groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson(observations))
+            assert observations.size() == 110
+        }
+    }
+}

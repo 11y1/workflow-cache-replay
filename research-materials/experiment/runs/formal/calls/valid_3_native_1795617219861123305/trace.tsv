@@ -1,0 +1,13 @@
+task_id	hash	name	status	workdir	duration
+2	dc/20aae3	CONSUME (case01)	COMPLETED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/dc/20aae3f994da8c6c4627e6af4e3de2	11.5s
+1	1b/96a3a2	CONSUME (case00)	COMPLETED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/1b/96a3a2c2dac2e31ba047255ac5abc6	4.8s
+4	4e/00d2ae	CONSUME (case03)	COMPLETED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/4e/00d2ae4f7139edc99aeaff39902319	2.4s
+3	3a/e066b8	CONSUME (case02)	COMPLETED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/3a/e066b8d9816f0823b8ccba9dee0d80	5.5s
+5	78/99b897	CONSUME (case04)	COMPLETED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/78/99b8976592a5fa9781a94b7ba6f702	4.8s
+6	5c/474a56	CONSUME (case05)	COMPLETED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/5c/474a56325f05aa1e9d0bbb11522318	7s
+7	ef/e7feac	CONSUME (case06)	COMPLETED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/ef/e7feac09fcd7138bcf0cc95d3633da	10.9s
+8	46/1919a3	CONSUME (case07)	COMPLETED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/46/1919a3f39491b3065dc7d6f0e0f62e	12.1s
+9	06/4864d9	CONSUME (case08)	COMPLETED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/06/4864d9770904be081766daa906702f	9.2s
+10	01/d88b0b	CONSUME (case09)	COMPLETED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/01/d88b0b359b980234af13de254ed206	6.8s
+11	6a/db8ee4	CONSUME (case10)	COMPLETED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/6a/db8ee4f58286386e4336d4ba14543e	4.3s
+12	cd/bef34c	CONSUME (case11)	COMPLETED	/mnt/d/SCI2/投稿/IEEE-Access/experiment/.runtime/workfs/formal/work/cd/bef34c035f5741e8238c29729da932	7.9s

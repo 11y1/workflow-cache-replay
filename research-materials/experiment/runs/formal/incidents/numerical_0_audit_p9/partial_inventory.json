@@ -1,0 +1,151 @@
+{
+  "variant": "numerical",
+  "repeat": 0,
+  "mode": "audit",
+  "session_uuid": "272e110a-4b4e-4225-85df-9ff941d5274e",
+  "call": "numerical_0_audit_1795615751800204777",
+  "exit_code": 1,
+  "completed_receipts": 11,
+  "status": "incomplete CLI invocation, excluded from the ninety complete timers",
+  "task_inventory": [
+    {
+      "key": "case00",
+      "status": "COMPLETED",
+      "trace_workdir": "/mnt/d/SCI2/\u6295\u7a3f/IEEE-Access/experiment/.runtime/workfs/formal/work/bd/ff449c64544ea3035fed14c669881a",
+      "entity": "lowpass/evaluate/n512-f1-s200",
+      "route": "native",
+      "files": [
+        "partial_deliveries/case00/receipt.json",
+        "partial_deliveries/case00/invocation.json",
+        "partial_deliveries/case00/filtered.npy"
+      ]
+    },
+    {
+      "key": "case01",
+      "status": "COMPLETED",
+      "trace_workdir": "/mnt/d/SCI2/\u6295\u7a3f/IEEE-Access/experiment/.runtime/workfs/formal/work/b7/472d3c0112628e963453c09549a8e3",
+      "entity": "lowpass/evaluate/n512-f1-s201",
+      "route": "native",
+      "files": [
+        "partial_deliveries/case01/receipt.json",
+        "partial_deliveries/case01/invocation.json",
+        "partial_deliveries/case01/filtered.npy"
+      ]
+    },
+    {
+      "key": "case02",
+      "status": "COMPLETED",
+      "trace_workdir": "/mnt/d/SCI2/\u6295\u7a3f/IEEE-Access/experiment/.runtime/workfs/formal/work/77/688c3256f7dce9f62aef9d5b879bf4",
+      "entity": "lowpass/evaluate/n512-f8-s202",
+      "route": "native",
+      "files": [
+        "partial_deliveries/case02/receipt.json",
+        "partial_deliveries/case02/invocation.json",
+        "partial_deliveries/case02/filtered.npy"
+      ]
+    },
+    {
+      "key": "case03",
+      "status": "COMPLETED",
+      "trace_workdir": "/mnt/d/SCI2/\u6295\u7a3f/IEEE-Access/experiment/.runtime/workfs/formal/work/2d/1f386147d41a6635fb668b6133b726",
+      "entity": "lowpass/evaluate/n512-f8-s203",
+      "route": "native",
+      "files": [
+        "partial_deliveries/case03/receipt.json",
+        "partial_deliveries/case03/invocation.json",
+        "partial_deliveries/case03/filtered.npy"
+      ]
+    },
+    {
+      "key": "case04",
+      "status": "COMPLETED",
+      "trace_workdir": "/mnt/d/SCI2/\u6295\u7a3f/IEEE-Access/experiment/.runtime/workfs/formal/work/8a/6abb6675377e9e96e586709faf6822",
+      "entity": "lowpass/evaluate/n512-f32-s204",
+      "route": "native",
+      "files": [
+        "partial_deliveries/case04/receipt.json",
+        "partial_deliveries/case04/invocation.json",
+        "partial_deliveries/case04/filtered.npy"
+      ]
+    },
+    {
+      "key": "case05",
+      "status": "COMPLETED",
+      "trace_workdir": "/mnt/d/SCI2/\u6295\u7a3f/IEEE-Access/experiment/.runtime/workfs/formal/work/ec/350765a1eb10d6b2c51f85adca77ba",
+      "entity": "lowpass/evaluate/n512-f32-s205",
+      "route": "native",
+      "files": [
+        "partial_deliveries/case05/receipt.json",
+        "partial_deliveries/case05/invocation.json",
+        "partial_deliveries/case05/filtered.npy"
+      ]
+    },
+    {
+      "key": "case07",
+      "status": "COMPLETED",
+      "trace_workdir": "/mnt/d/SCI2/\u6295\u7a3f/IEEE-Access/experiment/.runtime/workfs/formal/work/fd/22894c4393a26707db38fd3ba9d655",
+      "entity": "lowpass/evaluate/n2048-f1-s207",
+      "route": "native",
+      "files": [
+        "partial_deliveries/case07/receipt.json",
+        "partial_deliveries/case07/invocation.json",
+        "partial_deliveries/case07/filtered.npy"
+      ]
+    },
+    {
+      "key": "case06",
+      "status": "COMPLETED",
+      "trace_workdir": "/mnt/d/SCI2/\u6295\u7a3f/IEEE-Access/experiment/.runtime/workfs/formal/work/ea/a2052256d62a75f296277740605aa7",
+      "entity": "lowpass/evaluate/n2048-f1-s206",
+      "route": "native",
+      "files": [
+        "partial_deliveries/case06/receipt.json",
+        "partial_deliveries/case06/invocation.json",
+        "partial_deliveries/case06/filtered.npy"
+      ]
+    },
+    {
+      "key": "case08",
+      "status": "COMPLETED",
+      "trace_workdir": "/mnt/d/SCI2/\u6295\u7a3f/IEEE-Access/experiment/.runtime/workfs/formal/work/0c/6c216d5583f7dd187e72cb3cb656e8",
+      "entity": "lowpass/evaluate/n2048-f8-s208",
+      "route": "native",
+      "files": [
+        "partial_deliveries/case08/receipt.json",
+        "partial_deliveries/case08/invocation.json",
+        "partial_deliveries/case08/filtered.npy"
+      ]
+    },
+    {
+      "key": "case09",
+      "status": "COMPLETED",
+      "trace_workdir": "/mnt/d/SCI2/\u6295\u7a3f/IEEE-Access/experiment/.runtime/workfs/formal/work/99/55aedd1a2ea1b88eb1ee107a66380a",
+      "entity": "lowpass/evaluate/n2048-f8-s209",
+      "route": "native",
+      "files": [
+        "partial_deliveries/case09/receipt.json",
+        "partial_deliveries/case09/invocation.json",
+        "partial_deliveries/case09/filtered.npy"
+      ]
+    },
+    {
+      "key": "case11",
+      "status": "COMPLETED",
+      "trace_workdir": "/mnt/d/SCI2/\u6295\u7a3f/IEEE-Access/experiment/.runtime/workfs/formal/work/5c/72a2c7668c8789d11f0ecd2540e61a",
+      "entity": "lowpass/evaluate/n2048-f32-s211",
+      "route": "native",
+      "files": [
+        "partial_deliveries/case11/receipt.json",
+        "partial_deliveries/case11/invocation.json",
+        "partial_deliveries/case11/filtered.npy"
+      ]
+    },
+    {
+      "key": "case10",
+      "status": "ABORTED",
+      "trace_workdir": "/mnt/d/SCI2/\u6295\u7a3f/IEEE-Access/experiment/.runtime/workfs/formal/work/19/8593454a26c21d4f1c31196e0e5154",
+      "receipt_present": false
+    }
+  ],
+  "recovery": "Repeat the entire block on the original registration, with identical workload, environment and timer."
+}

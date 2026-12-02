@@ -1,0 +1,20 @@
+{\footnotesize\setlength{\tabcolsep}{2pt}%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrr@{}}
+\toprule
+& & \multicolumn{2}{c}{Unchecked receipts (of 36)} & \multicolumn{5}{c}{Mean time per 12-request batch (s)} \\
+\cmidrule(lr){3-4}\cmidrule(l){5-9}
+Engine & Candidate & Correct & Summary match & Recompute & Unchecked & Fixed audit & Economic fixed & Adaptive \\
+\midrule
+Nextflow & Valid & 36 & 36 & 41.87 & 23.98 & 25.76 & 29.65 & 23.86 \\
+ & Cutoff \(+1\) & 0 & 36 & 39.98 & 21.83 & 38.93 & 42.07 & 54.45 \\
+ & Sample \(+1\) & 0 & 0 & 41.49 & 32.20 & 41.84 & 42.18 & 44.14 \\
+\midrule
+Pegasus & Valid & 36 & 36 & 48.94 & 33.89 & 49.77 & 42.21 & 40.39 \\
+ & Cutoff \(+1\) & 0 & 36 & 155.85 & 99.22 & 105.07 & 166.52 & 148.75 \\
+ & Sample \(+1\) & 0 & 0 & 44.70 & 32.40 & 55.18 & 56.71 & 45.96 \\
+\midrule
+Galaxy & Valid & 36 & 36 & 58.80 & 53.17 & 54.98 & 54.21 & 55.08 \\
+ & Cutoff \(+1\) & 0 & 36 & 57.73 & 53.62 & 58.14 & 58.39 & 58.34 \\
+ & Sample \(+1\) & 0 & 0 & 59.79 & 55.08 & 60.00 & 58.56 & 58.69 \\
+\bottomrule
+\end{tabular*}}
